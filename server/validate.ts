@@ -52,6 +52,8 @@ export function validateBatch(input:unknown): {exercises:Exercise[]; errors:stri
     }
     for (const block of item.blocks) if (block.type==='table' && block.rows.some(row=>row.length!==block.headers.length)) error('/blocks table rows must match the header width');
     if (item.format==='correspondence' && (questions!==6 || replies!==1 || blanks!==5)) error('Correspondence requires six standalone questions and one reply with five blanks');
+    const required = {diagram:8,information:9,viewpoints:10}[item.format as 'diagram'];
+    if (required && item.items.length!==required) error('A '+item.format+' set requires exactly '+required+' items');
     if (item.format==='bonus' && item.items.length!==1) error('A standalone bonus must have exactly one item');
   }
   return {exercises,errors};

@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {bank,readingBank,writingBank} from '../shared/bank';
 import {validateBatch} from './validate';
+import {loadPacks} from './packs';
 import {createApp,publicExercise} from './app';
 
 test('seed validates with the requested split and exact totals',()=>{
@@ -40,4 +41,14 @@ test('admin API rejects unauthenticated requests and validates login shape',asyn
     assert.equal((await app.inject({method:'POST',url:'/api/admin/import/save',payload:{content:bank}})).statusCode,401);
     assert.equal((await app.inject({method:'POST',url:'/api/admin/login',payload:{email:'test@example.test'}})).statusCode,400);
   } finally {await app.close();}
+});
+test('shipped content packs validate and do not collide with the seed bank',()=>{
+  const packs=loadPacks();
+  assert.deepEqual(validateBatch([...bank,...packs]).errors,[]);
+  assert.equal(packs.length,20);
+});
+test('diagram, information and viewpoints sets must have the exact item count',()=>{
+  const short=structuredClone(readingBank.find(set=>set.format==='diagram')!);
+  short.items.pop();
+  assert.ok(validateBatch(short).errors.some(error=>error.includes('requires exactly 8 items')));
 });
