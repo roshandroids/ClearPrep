@@ -1,0 +1,41 @@
+{
+  "name": "clearprep",
+  "version": "1.0.0",
+  "description": "Local-first CELPIP Reading and Writing practice",
+  "scripts": {
+    "test": "tsx --test server/*.test.ts",
+    "dev": "vite",
+    "dev:api": "tsx watch server/index.ts",
+    "migrate": "tsx server/setup.ts migrate",
+    "seed": "tsx server/setup.ts seed",
+    "build": "tsc && vite build",
+    "start": "tsx server/index.ts --production",
+    "start:local": "node --import tsx server/local.ts"
+  },
+  "type": "module",
+  "dependencies": {
+    "@electric-sql/pglite": "^0.6.1",
+    "@electric-sql/pglite-socket": "^0.3.1",
+    "@fastify/cookie": "^11.1.5",
+    "@fastify/static": "^11.0.0",
+    "ajv": "^8.20.0",
+    "fastify": "^5.12.8",
+    "pg": "^8.23.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}
