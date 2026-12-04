@@ -1,0 +1,462 @@
+[
+  {
+    "id": "speaking-11",
+    "title": "Life in an apartment building",
+    "tasks": [
+      {
+        "part": 1,
+        "prompt": "Your new neighbour plays loud music late at night. Give practical advice for solving the problem politely."
+      },
+      {
+        "part": 2,
+        "prompt": "Talk about a time a neighbour helped you with something unexpected."
+      },
+      {
+        "part": 3,
+        "prompt": "Describe the scene to a friend who cannot see it.",
+        "visualDescription": "In an apartment lobby, a delivery driver is holding a very large box that blocks the elevator door. A man in slippers is checking his mailbox, and a young girl is pressing the elevator button over and over. A sign on the wall says the elevator is out of service, and a cleaner is mopping the floor near the stairs."
+      },
+      {
+        "part": 4,
+        "prompt": "Think about the apartment lobby in Task 3. What will probably happen next? Explain the clues behind your predictions."
+      },
+      {
+        "part": 5,
+        "prompt": "Your tenants' group wants to use a small shared room in the building. Choose one use to recommend.",
+        "options": [
+          "Laundry room upgrade: $2,500, two new machines, open 24 hours.",
+          "Bike storage: $1,800, space for 20 bikes, secured by key fob.",
+          "Residents' lounge: $3,000, sofas and a kettle, open until 10 p.m."
+        ],
+        "persuasionPrompt": "The building manager prefers the third option. Speak to the manager and explain why your choice works better."
+      },
+      {
+        "part": 6,
+        "prompt": "Your neighbour asks you to hold a package at home all day Friday, but your landlord needs you to let a repair person into your own flat at the same time. Speak to one of them and explain your decision."
+      },
+      {
+        "part": 7,
+        "prompt": "Is it better to rent or to buy a home? Explain your opinion."
+      },
+      {
+        "part": 8,
+        "prompt": "Call a friend and describe the unusual door you saw in your building. Ask whether they would like to see it.",
+        "visualDescription": "On the ground floor there is a tiny door only about one metre tall, painted bright blue with a brass knocker shaped like a mouse. A small welcome mat lies in front of it, and a tiny window beside it has lace curtains."
+      }
+    ]
+  },
+  {
+    "id": "speaking-12",
+    "title": "Fixing things at home",
+    "tasks": [
+      {
+        "part": 1,
+        "prompt": "Your friend has a leaky kitchen tap and a small budget. Give practical advice for dealing with the repair."
+      },
+      {
+        "part": 2,
+        "prompt": "Talk about a time you tried to fix something yourself."
+      },
+      {
+        "part": 3,
+        "prompt": "Describe the scene to a friend who cannot see it.",
+        "visualDescription": "In a living room, a man stands on a wobbly ladder holding a paint roller above a window. A woman below is holding a can of white paint and looking at the drips on the floor. A sheet of plastic covers the sofa, and the family cat is walking toward the wet paint on the baseboard."
+      },
+      {
+        "part": 4,
+        "prompt": "Think about the living room in Task 3. What will probably happen next? Explain the clues behind your predictions."
+      },
+      {
+        "part": 5,
+        "prompt": "You need to repair a damaged bathroom floor. Choose one option to recommend.",
+        "options": [
+          "Do it yourself: $250 in materials, takes two weekends, needs basic tools.",
+          "Hire a handyman: $700, takes two days, one-year guarantee.",
+          "Hire a renovation company: $1,400, takes one week, includes new fixtures."
+        ],
+        "persuasionPrompt": "Your spouse prefers the third option. Speak to your spouse and explain why your choice works better."
+      },
+      {
+        "part": 6,
+        "prompt": "A friend asks for help moving a couch on Saturday, but you promised your partner you would finish painting a bedroom that day. Speak to one of them and explain your decision."
+      },
+      {
+        "part": 7,
+        "prompt": "Should people learn basic home repairs or hire professionals? Explain your opinion."
+      },
+      {
+        "part": 8,
+        "prompt": "Call a friend and describe the unusual lamp you found at a garage sale. Ask whether they would like to see it.",
+        "visualDescription": "At a garage sale you find a floor lamp shaped like a tall giraffe, about two metres high. The shade is an upside-down yellow hat on its head, and its spotted neck bends toward you. The cord is wrapped around its legs."
+      }
+    ]
+  },
+  {
+    "id": "speaking-13",
+    "title": "At the farmers' market",
+    "tasks": [
+      {
+        "part": 1,
+        "prompt": "Your friend wants to buy local food on a tight budget. Give practical advice for shopping at a farmers' market."
+      },
+      {
+        "part": 2,
+        "prompt": "Talk about a time you bought something from a small local seller."
+      },
+      {
+        "part": 3,
+        "prompt": "Describe the scene to a friend who cannot see it.",
+        "visualDescription": "At a farmers' market, a vendor is stacking baskets of strawberries on a table under a striped awning. A man with a large bag of corn is arguing cheerfully about the price. A small boy has let go of a red balloon, and it is floating up toward the awning. Grey clouds are moving over the market square."
+      },
+      {
+        "part": 4,
+        "prompt": "Think about the farmers' market scene in Task 3. What will probably happen next? Explain the clues behind your predictions."
+      },
+      {
+        "part": 5,
+        "prompt": "You want to buy vegetables for a community potluck. Choose one source to recommend.",
+        "options": [
+          "Farmers' market: about $60, fresh and local, open only Saturday morning.",
+          "Large supermarket: about $45, open every day, has a wide selection.",
+          "Farm pick-up box: about $55, delivered on Thursday, vegetables chosen for you."
+        ],
+        "persuasionPrompt": "The potluck organizer prefers the third option. Speak to the organizer and explain why your choice works better."
+      },
+      {
+        "part": 6,
+        "prompt": "You promised to sell tickets at a school fair on Saturday, but a coworker asks you to cover a weekend shift at the market stall where you both work part-time. Speak to one of them and explain your decision."
+      },
+      {
+        "part": 7,
+        "prompt": "Is it worth paying more for locally grown food? Explain your opinion."
+      },
+      {
+        "part": 8,
+        "prompt": "Call a friend and describe the unusual stall you saw at the market. Ask whether they would like to go next week.",
+        "visualDescription": "One stall sells only square watermelons, stacked in a pyramid about as tall as a man. Each one has a small hand-painted face, and a sign in front says 'Fits in your fridge'. The seller wears a green apron with a watermelon print."
+      }
+    ]
+  },
+  {
+    "id": "speaking-14",
+    "title": "Pets and animals",
+    "tasks": [
+      {
+        "part": 1,
+        "prompt": "Your coworker is adopting a puppy for the first time. Give practical advice for the first few weeks."
+      },
+      {
+        "part": 2,
+        "prompt": "Talk about a time an animal surprised you."
+      },
+      {
+        "part": 3,
+        "prompt": "Describe the scene to a friend who cannot see it.",
+        "visualDescription": "In a dog park, a large brown dog is running with a tennis ball while a smaller white dog chases it. A woman on a bench is reading with her sunglasses pushed up on her head. A gate at the edge of the park is partly open, and a toddler in a yellow hat is reaching toward it."
+      },
+      {
+        "part": 4,
+        "prompt": "Think about the dog park in Task 3. What will probably happen next? Explain the clues behind your predictions."
+      },
+      {
+        "part": 5,
+        "prompt": "Your family wants to get a pet. Choose one to recommend.",
+        "options": [
+          "Cat: about $40 a month, stays indoors, happy alone during the day.",
+          "Medium-sized dog: about $120 a month, needs two walks daily, good with children.",
+          "Pair of rabbits: about $60 a month, need a large outdoor pen, quiet."
+        ],
+        "persuasionPrompt": "Your teenage son prefers the third option. Speak to your son and explain why your choice works better."
+      },
+      {
+        "part": 6,
+        "prompt": "You promised to look after a friend's dog for the weekend, but your parents ask you to visit them out of town. Speak to one of them and explain your decision."
+      },
+      {
+        "part": 7,
+        "prompt": "Should pets be allowed in restaurants and shops? Explain your opinion."
+      },
+      {
+        "part": 8,
+        "prompt": "Call a friend and describe the unusual dog you saw on your walk. Ask whether they would like to meet it.",
+        "visualDescription": "On your walk you see a very small dog wearing a bright red raincoat and tiny blue boots. It is pulling a toy wagon that holds a stuffed bear. Its owner walks behind carrying a large umbrella, although it is not raining."
+      }
+    ]
+  },
+  {
+    "id": "speaking-15",
+    "title": "Travelling by train",
+    "tasks": [
+      {
+        "part": 1,
+        "prompt": "Your friend is taking a long train trip for the first time. Give practical advice for travelling comfortably."
+      },
+      {
+        "part": 2,
+        "prompt": "Talk about a memorable journey you took."
+      },
+      {
+        "part": 3,
+        "prompt": "Describe the scene to a friend who cannot see it.",
+        "visualDescription": "At a small train station, a conductor is blowing a whistle and looking at a pocket watch. A man in a long coat is running along the platform with a briefcase in one hand and a coffee in the other. An older woman sits on a bench with a suitcase, still reading a newspaper. A train is slowly pulling away from the far end of the platform."
+      },
+      {
+        "part": 4,
+        "prompt": "Think about the train station in Task 3. What will probably happen next? Explain the clues behind your predictions."
+      },
+      {
+        "part": 5,
+        "prompt": "You need to travel to another city for a weekend conference. Choose one way to get there.",
+        "options": [
+          "Train: $85 return, 3 hours, you can work on the way.",
+          "Bus: $45 return, 5 hours, leaves from near your home.",
+          "Rental car: $140 for the weekend plus fuel, 3.5 hours, flexible schedule."
+        ],
+        "persuasionPrompt": "Your supervisor prefers the third option. Speak to your supervisor and explain why your choice works better."
+      },
+      {
+        "part": 6,
+        "prompt": "You have one ticket left for a popular train excursion. Your brother and your best friend both want to come. Speak to one of them and explain your decision."
+      },
+      {
+        "part": 7,
+        "prompt": "Should governments spend more on trains than on highways? Explain your opinion."
+      },
+      {
+        "part": 8,
+        "prompt": "Call a friend and describe the unusual train car you saw. Ask whether they would like to ride in it.",
+        "visualDescription": "At the station there is an old train car painted like a giant banana, bright yellow with a brown stripe at each end. It has round windows, and a small sign on the side says 'Fruit Express'. Inside, the seats look like orange slices."
+      }
+    ]
+  },
+  {
+    "id": "speaking-16",
+    "title": "Running a small business",
+    "tasks": [
+      {
+        "part": 1,
+        "prompt": "Your friend wants to open a small bakery but is worried about the cost. Give practical advice for getting started."
+      },
+      {
+        "part": 2,
+        "prompt": "Talk about a time you dealt with a difficult customer or a difficult service provider."
+      },
+      {
+        "part": 3,
+        "prompt": "Describe the scene to a friend who cannot see it.",
+        "visualDescription": "In a small flower shop, a florist is tying a ribbon around a large bouquet of red roses. A customer in a business suit keeps checking his watch, and a delivery boy is waiting beside a van with its engine running outside. A tall vase of tulips has been knocked close to the edge of the counter by a swinging bag."
+      },
+      {
+        "part": 4,
+        "prompt": "Think about the flower shop in Task 3. What will probably happen next? Explain the clues behind your predictions."
+      },
+      {
+        "part": 5,
+        "prompt": "A new coffee shop needs to attract customers in its first month. Choose one promotion to recommend.",
+        "options": [
+          "Free coffee day: costs about $300, one Saturday, up to 200 cups.",
+          "Loyalty card: costs about $50 to print, runs all month, every sixth drink is free.",
+          "Local band night: costs about $200, one Friday evening, brings in about 60 guests."
+        ],
+        "persuasionPrompt": "The shop owner prefers the third option. Speak to the owner and explain why your choice works better."
+      },
+      {
+        "part": 6,
+        "prompt": "A regular customer asks you to deliver a large order tonight, but your daughter is performing in a school play at the same time. Speak to one of them and explain your decision."
+      },
+      {
+        "part": 7,
+        "prompt": "Is it better to work for a company or to run your own business? Explain your opinion."
+      },
+      {
+        "part": 8,
+        "prompt": "Call a friend and describe the unusual shop sign you saw. Ask whether they would like to go see it.",
+        "visualDescription": "Above a small hardware store hangs a sign shaped like an enormous wrench, about three metres long. It is painted gold and has the shop's name in blue letters. Underneath it a mechanical bird pops out of a tiny door every hour."
+      }
+    ]
+  },
+  {
+    "id": "speaking-17",
+    "title": "The public library",
+    "tasks": [
+      {
+        "part": 1,
+        "prompt": "Your nephew does not enjoy reading. Give practical advice for helping him find books he likes."
+      },
+      {
+        "part": 2,
+        "prompt": "Talk about a time you used a library or a quiet public space."
+      },
+      {
+        "part": 3,
+        "prompt": "Describe the scene to a friend who cannot see it.",
+        "visualDescription": "In a quiet library, a librarian is placing a sign that says 'Closing in ten minutes' on a desk. A student sits surrounded by open books and a laptop with a low battery light. A man is carrying a tall stack of books toward the check-out desk, and a group of children is still laughing quietly at a story-time corner."
+      },
+      {
+        "part": 4,
+        "prompt": "Think about the library scene in Task 3. What will probably happen next? Explain the clues behind your predictions."
+      },
+      {
+        "part": 5,
+        "prompt": "A neighbourhood library has money to improve one area. Choose one improvement to recommend.",
+        "options": [
+          "Children's reading corner: $4,000, soft chairs and 200 new books, serves ages 3 to 8.",
+          "Computer lab: $6,000, ten new computers, open to all ages.",
+          "Quiet study rooms: $5,000, four small rooms, bookable for two-hour periods."
+        ],
+        "persuasionPrompt": "The head librarian prefers the third option. Speak to the head librarian and explain why your choice works better."
+      },
+      {
+        "part": 6,
+        "prompt": "A friend asks to borrow the library book you need for your own report, but your professor expects the report on Friday. Speak to one of them and explain your decision."
+      },
+      {
+        "part": 7,
+        "prompt": "Will libraries still be important in twenty years? Explain your opinion."
+      },
+      {
+        "part": 8,
+        "prompt": "Call a friend and describe the unusual book you found at the library. Ask whether they would like to read it.",
+        "visualDescription": "On a bottom shelf you find a book as wide as a car door, with a purple leather cover and a brass lock. When you open it, a small paper bird folds out of the first page, and every page is printed in a different colour of ink."
+      }
+    ]
+  },
+  {
+    "id": "speaking-18",
+    "title": "Technology at home",
+    "tasks": [
+      {
+        "part": 1,
+        "prompt": "Your grandmother has just received her first smartphone. Give practical advice for learning to use it."
+      },
+      {
+        "part": 2,
+        "prompt": "Talk about a time technology did not work when you needed it."
+      },
+      {
+        "part": 3,
+        "prompt": "Describe the scene to a friend who cannot see it.",
+        "visualDescription": "In a living room, a father is kneeling behind the television holding a handful of cables. His daughter stands on the sofa holding a game controller, and the screen shows the word 'No signal'. A small robot vacuum is moving across the carpet toward the loose cables, and a pizza box is sitting on the table."
+      },
+      {
+        "part": 4,
+        "prompt": "Think about the living room in Task 3. What will probably happen next? Explain the clues behind your predictions."
+      },
+      {
+        "part": 5,
+        "prompt": "Your family needs a new device for video calls with relatives overseas. Choose one to recommend.",
+        "options": [
+          "Tablet: $350, large screen, battery lasts ten hours.",
+          "Laptop: $700, includes a keyboard, also useful for work.",
+          "Smart display: $200, stays on a kitchen counter, answers voice commands."
+        ],
+        "persuasionPrompt": "Your brother prefers the third option. Speak to your brother and explain why your choice works better."
+      },
+      {
+        "part": 6,
+        "prompt": "A friend asks you to help set up his computer tonight, but your sister needs help with her resumé for a job interview tomorrow. Speak to one of them and explain your decision."
+      },
+      {
+        "part": 7,
+        "prompt": "Do smartphones make life easier or more stressful? Explain your opinion."
+      },
+      {
+        "part": 8,
+        "prompt": "Call a friend and describe the unusual gadget you saw at an electronics store. Ask whether they would like to try it.",
+        "visualDescription": "At the store there is a robot about the size of a toaster, shaped like a white egg with two big blue eyes. It rolls on tiny wheels, folds laundry on a small tray, and hums a song while it works."
+      }
+    ]
+  },
+  {
+    "id": "speaking-19",
+    "title": "Community sports",
+    "tasks": [
+      {
+        "part": 1,
+        "prompt": "Your friend is coaching a children's soccer team for the first time. Give practical advice for keeping the kids interested."
+      },
+      {
+        "part": 2,
+        "prompt": "Talk about a time you played in or watched a sports game that you remember well."
+      },
+      {
+        "part": 3,
+        "prompt": "Describe the scene to a friend who cannot see it.",
+        "visualDescription": "At a community soccer field, a boy in a blue jersey is about to kick the ball toward an open goal. The goalkeeper is lying on the grass tying his shoe, and a coach is waving his arms from the sideline. Parents in the stands are holding umbrellas, and a dark cloud is moving over the field."
+      },
+      {
+        "part": 4,
+        "prompt": "Think about the soccer field in Task 3. What will probably happen next? Explain the clues behind your predictions."
+      },
+      {
+        "part": 5,
+        "prompt": "Your adult recreation league needs a new activity for winter. Choose one to recommend.",
+        "options": [
+          "Indoor soccer: $90 per player, Tuesday nights, 12 teams.",
+          "Curling: $75 per player, Thursday evenings, equipment provided.",
+          "Pickleball: $50 per player, Sunday mornings, 20 courts available."
+        ],
+        "persuasionPrompt": "The league's organizer prefers the third option. Speak to the organizer and explain why your choice works better."
+      },
+      {
+        "part": 6,
+        "prompt": "Your team captain needs you for an important playoff game, but your boss wants you at a work dinner the same night. Speak to one of them and explain your decision."
+      },
+      {
+        "part": 7,
+        "prompt": "Should schools put more emphasis on sports or on arts programs? Explain your opinion."
+      },
+      {
+        "part": 8,
+        "prompt": "Call a friend and describe the unusual mascot at a game. Ask whether they would like to see it at the next match.",
+        "visualDescription": "The team mascot is a giant purple turtle costume, almost three metres tall. It has a shell covered with flashing lights, and it dances on a skateboard around the track. A long green tail drags behind it and sweeps the cheerleaders' pom-poms."
+      }
+    ]
+  },
+  {
+    "id": "speaking-20",
+    "title": "Birthday celebrations",
+    "tasks": [
+      {
+        "part": 1,
+        "prompt": "Your friend wants to throw a surprise party for her husband. Give practical advice for keeping it secret."
+      },
+      {
+        "part": 2,
+        "prompt": "Talk about a birthday or celebration that you will always remember."
+      },
+      {
+        "part": 3,
+        "prompt": "Describe the scene to a friend who cannot see it.",
+        "visualDescription": "In a decorated living room, a group of guests is crouching behind a sofa with party hats on. A girl is peeking through the window and whispering, and a large chocolate cake with unlit candles sits at the edge of the table. A dog is sniffing the cake while the front door handle begins to turn."
+      },
+      {
+        "part": 4,
+        "prompt": "Think about the living room in Task 3. What will probably happen next? Explain the clues behind your predictions."
+      },
+      {
+        "part": 5,
+        "prompt": "You are choosing a gift for a coworker who is retiring. Choose one gift to recommend.",
+        "options": [
+          "Framed photo of the team: $40, signed by everyone, ready this week.",
+          "Gift card for a spa: $100, can be used any time, easy to wrap.",
+          "Garden tools set: $80, a good fit for a new hobby, needs ordering by Friday."
+        ],
+        "persuasionPrompt": "Your manager prefers the third option. Speak to your manager and explain why your choice works better."
+      },
+      {
+        "part": 6,
+        "prompt": "Two friends have birthday parties at the same time on Saturday and both expect you to come. Speak to one of them and explain your decision."
+      },
+      {
+        "part": 7,
+        "prompt": "Is it better to give gifts or to spend time together on a special day? Explain your opinion."
+      },
+      {
+        "part": 8,
+        "prompt": "Call a friend and describe the unusual piñata at a party. Ask whether they would like to come to the next one.",
+        "visualDescription": "At the party hangs a piñata in the shape of a giant pineapple, about as large as a kitchen stool. It is covered in yellow and green paper fringe and wears small round sunglasses. A little silver bell hangs from its top leaves."
+      }
+    ]
+  }
+]

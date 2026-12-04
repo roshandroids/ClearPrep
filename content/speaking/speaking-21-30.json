@@ -1,0 +1,462 @@
+[
+  {
+    "id": "speaking-21",
+    "title": "Finding a place to rent",
+    "tasks": [
+      {
+        "part": 1,
+        "prompt": "Your friend is looking for her first apartment and is worried about scams. Give practical advice for finding a safe rental."
+      },
+      {
+        "part": 2,
+        "prompt": "Talk about a time you moved to a new home or room."
+      },
+      {
+        "part": 3,
+        "prompt": "Describe the scene to a friend who cannot see it.",
+        "visualDescription": "In an empty apartment, a landlord with a clipboard is pointing at a stain on the ceiling. A young couple is measuring a window with a tape measure, and a boy is sliding on the bare wooden floor in his socks. A stack of cardboard boxes stands by the door, and a moving truck is parked outside with its back open."
+      },
+      {
+        "part": 4,
+        "prompt": "Think about the empty apartment in Task 3. What will probably happen next? Explain the clues behind your predictions."
+      },
+      {
+        "part": 5,
+        "prompt": "You are choosing an apartment to rent with a roommate. Choose one to recommend.",
+        "options": [
+          "Downtown studio: $1,350 a month, five minutes from work, no laundry.",
+          "Two-bedroom in the suburbs: $1,600 a month, 40 minutes from work, free parking.",
+          "Basement suite: $1,100 a month, 20 minutes from work, private entrance."
+        ],
+        "persuasionPrompt": "Your roommate prefers the third option. Speak to your roommate and explain why your choice works better."
+      },
+      {
+        "part": 6,
+        "prompt": "Your landlord asks you to move your car by 7 a.m. for repairs, but your supervisor expects you at an early shift. Speak to one of them and explain your decision."
+      },
+      {
+        "part": 7,
+        "prompt": "Should young adults live with their parents to save money? Explain your opinion."
+      },
+      {
+        "part": 8,
+        "prompt": "Call a friend and describe the unusual apartment you saw. Ask whether they would like to see it with you.",
+        "visualDescription": "The apartment is inside an old water tower, round, with a spiral staircase in the middle. The kitchen is a small blue cabinet hung from the wall, and a round window near the ceiling looks out over the roofs. The bed is a hammock stretched between two iron pipes."
+      }
+    ]
+  },
+  {
+    "id": "speaking-22",
+    "title": "A part-time job",
+    "tasks": [
+      {
+        "part": 1,
+        "prompt": "Your younger cousin is applying for her first part-time job. Give practical advice for making a good impression."
+      },
+      {
+        "part": 2,
+        "prompt": "Talk about a time you had a job or task that was harder than you expected."
+      },
+      {
+        "part": 3,
+        "prompt": "Describe the scene to a friend who cannot see it.",
+        "visualDescription": "At a busy ice cream shop, a young server is scooping a triple cone while a line of customers reaches the door. A man at the counter is holding up a credit card that the machine keeps refusing. A fan on the ceiling is spinning, and a tray of melting scoops has been left on the counter."
+      },
+      {
+        "part": 4,
+        "prompt": "Think about the ice cream shop in Task 3. What will probably happen next? Explain the clues behind your predictions."
+      },
+      {
+        "part": 5,
+        "prompt": "A student needs a summer job. Choose one to recommend.",
+        "options": [
+          "Camp counsellor: $16 an hour, outdoors, 40 hours a week.",
+          "Grocery cashier: $17 an hour, indoors, flexible 20-hour weeks.",
+          "Dog walker: $22 an hour, self-employed, about 15 hours a week."
+        ],
+        "persuasionPrompt": "The student's father prefers the third option. Speak to the father and explain why your choice works better."
+      },
+      {
+        "part": 6,
+        "prompt": "Your manager asks you to work an extra shift, but your study partner needs your help preparing for tomorrow's final exam. Speak to one of them and explain your decision."
+      },
+      {
+        "part": 7,
+        "prompt": "Should teenagers have part-time jobs while they are in school? Explain your opinion."
+      },
+      {
+        "part": 8,
+        "prompt": "Phone a friend and describe the unusual uniform you have to wear at work. Ask whether they would like to see a photo.",
+        "visualDescription": "The uniform is a bright orange jumpsuit with a huge round collar like a sunflower. It has large green leaf-shaped pockets and a matching hat with a bouncing spring on top."
+      }
+    ]
+  },
+  {
+    "id": "speaking-23",
+    "title": "A summer festival",
+    "tasks": [
+      {
+        "part": 1,
+        "prompt": "Your friend is attending a large music festival for the first time. Give practical advice for staying safe and comfortable."
+      },
+      {
+        "part": 2,
+        "prompt": "Talk about a time you went to a festival, fair, or parade."
+      },
+      {
+        "part": 3,
+        "prompt": "Describe the scene to a friend who cannot see it.",
+        "visualDescription": "At a summer street festival, a band is setting up on a small stage with a banner behind it. A man in a chef's apron is carrying a tray of skewers through the crowd. A girl holding a huge cotton candy is looking up at a juggler, and a thunderstorm warning is flashing on a phone in the stage manager's hand."
+      },
+      {
+        "part": 4,
+        "prompt": "Think about the street festival in Task 3. What will probably happen next? Explain the clues behind your predictions."
+      },
+      {
+        "part": 5,
+        "prompt": "Your neighbourhood is planning a festival. Choose one main attraction to recommend.",
+        "options": [
+          "Live music stage: $1,500, local bands, runs all afternoon.",
+          "Food truck row: $800, eight trucks, open from noon to 8 p.m.",
+          "Kids' carnival: $1,200, games and a bouncy castle, open from 10 a.m. to 4 p.m."
+        ],
+        "persuasionPrompt": "The festival committee chair prefers the third option. Speak to the chair and explain why your choice works better."
+      },
+      {
+        "part": 6,
+        "prompt": "A friend wants you to join her at a festival booth on Saturday, but your landlord has scheduled a building inspection that same day. Speak to one of them and explain your decision."
+      },
+      {
+        "part": 7,
+        "prompt": "Should cities spend public money on festivals? Explain your opinion."
+      },
+      {
+        "part": 8,
+        "prompt": "Call a friend and describe the unusual float in the parade. Ask whether they would like to see it next year.",
+        "visualDescription": "A parade float looks like a huge teapot as big as a bus. Steam rises from the spout, and people dressed as teacups wave from the lid. Painted blue flowers cover the sides, and a long ribbon trails behind it."
+      }
+    ]
+  },
+  {
+    "id": "speaking-24",
+    "title": "A visit to the clinic",
+    "tasks": [
+      {
+        "part": 1,
+        "prompt": "Your friend is anxious about a visit to the dentist. Give practical advice for feeling calmer."
+      },
+      {
+        "part": 2,
+        "prompt": "Talk about a time you waited a long time for something important."
+      },
+      {
+        "part": 3,
+        "prompt": "Describe the scene to a friend who cannot see it.",
+        "visualDescription": "In a clinic waiting room, a nurse calls a name from a clipboard. A man with a bandaged hand is checking his phone, and a mother is trying to calm a crying baby. An elderly woman has fallen asleep with her purse on her lap, and a sign on the wall says the doctor is running 45 minutes late."
+      },
+      {
+        "part": 4,
+        "prompt": "Think about the waiting room in Task 3. What will probably happen next? Explain the clues behind your predictions."
+      },
+      {
+        "part": 5,
+        "prompt": "You need a family doctor for your new neighbourhood. Choose one clinic to recommend.",
+        "options": [
+          "Walk-in clinic: no appointment needed, open until 9 p.m., waits of up to two hours.",
+          "Family health team: booked visits, includes a nurse and a pharmacist, open weekdays only.",
+          "Online clinic: video visits, answers within an hour, cannot do physical exams."
+        ],
+        "persuasionPrompt": "Your spouse prefers the third option. Speak to your spouse and explain why your choice works better."
+      },
+      {
+        "part": 6,
+        "prompt": "Your parent has a medical appointment that you promised to attend, but your supervisor needs you to help with a client presentation the same morning. Speak to one of them and explain your decision."
+      },
+      {
+        "part": 7,
+        "prompt": "Should everyone get a medical check-up every year? Explain your opinion."
+      },
+      {
+        "part": 8,
+        "prompt": "Call a friend and describe the unusual poster in the clinic. Ask whether they would like to see it.",
+        "visualDescription": "On the clinic wall hangs a poster of a smiling tooth wearing sunglasses, about the height of a door. It is holding a giant toothbrush like a surfboard, and the background is bright turquoise with white waves."
+      }
+    ]
+  },
+  {
+    "id": "speaking-25",
+    "title": "A road trip",
+    "tasks": [
+      {
+        "part": 1,
+        "prompt": "Your friends are planning a 10-hour drive together. Give practical advice for making the trip enjoyable."
+      },
+      {
+        "part": 2,
+        "prompt": "Talk about a time you travelled somewhere by car."
+      },
+      {
+        "part": 3,
+        "prompt": "Describe the scene to a friend who cannot see it.",
+        "visualDescription": "At a roadside gas station, a driver is opening the hood of a car with steam coming from it. A teenage girl is holding a paper map upside down, and a boy is eating a hot dog beside the pumps. A tow truck is parked across the road, and the sun is setting behind a row of dark hills."
+      },
+      {
+        "part": 4,
+        "prompt": "Think about the roadside gas station in Task 3. What will probably happen next? Explain the clues behind your predictions."
+      },
+      {
+        "part": 5,
+        "prompt": "Your group needs to choose a place to stay overnight. Choose one to recommend.",
+        "options": [
+          "Motel on the highway: $95, free breakfast, ready at 3 p.m.",
+          "Campground: $35, tent site by a lake, quiet after 10 p.m.",
+          "Bed and breakfast: $140, home-cooked breakfast, 20 minutes off the route."
+        ],
+        "persuasionPrompt": "Your travelling partner prefers the third option. Speak to your partner and explain why your choice works better."
+      },
+      {
+        "part": 6,
+        "prompt": "On a trip, a friend wants to take a long detour to see a famous landmark, but another friend wants to arrive early to rest. Speak to one of them and explain your decision."
+      },
+      {
+        "part": 7,
+        "prompt": "Is driving or flying better for a family trip? Explain your opinion."
+      },
+      {
+        "part": 8,
+        "prompt": "Call a friend and describe the unusual building you saw beside the highway. Ask whether they would like to stop there next time.",
+        "visualDescription": "Beside the highway stands a gift shop shaped like a giant orange cat about ten metres tall. The door is between its front paws, and the eyes are two round windows. A pink tail curls up above the roof as a sign."
+      }
+    ]
+  },
+  {
+    "id": "speaking-26",
+    "title": "Caring for the environment",
+    "tasks": [
+      {
+        "part": 1,
+        "prompt": "Your neighbour wants to reduce the garbage her family produces. Give practical advice for changing daily habits."
+      },
+      {
+        "part": 2,
+        "prompt": "Talk about a time you took part in cleaning or protecting a place."
+      },
+      {
+        "part": 3,
+        "prompt": "Describe the scene to a friend who cannot see it.",
+        "visualDescription": "At a lakeside beach, a group of students in orange vests is picking up bottles and cans. A teacher is holding a large garbage bag open, and a boy has found an old tire half buried in the sand. A seagull is dragging a plastic bag toward the water, and a long line of dark clouds hangs over the far shore."
+      },
+      {
+        "part": 4,
+        "prompt": "Think about the beach cleanup in Task 3. What will probably happen next? Explain the clues behind your predictions."
+      },
+      {
+        "part": 5,
+        "prompt": "Your workplace wants to cut waste. Choose one change to recommend.",
+        "options": [
+          "Reusable dishes in the kitchen: $300 to start, staff must wash up, removes about 100 cups a day.",
+          "Compost bins: $600 for bins, collected weekly, handles food scraps.",
+          "Paper-free meetings: costs nothing, uses laptops and screens, saves about 2,000 sheets a month."
+        ],
+        "persuasionPrompt": "The office manager prefers the third option. Speak to the office manager and explain why your choice works better."
+      },
+      {
+        "part": 6,
+        "prompt": "Your friend invites you to a weekend river cleanup, but your child's coach needs you to drive the team to a tournament. Speak to one of them and explain your decision."
+      },
+      {
+        "part": 7,
+        "prompt": "Should plastic bags be banned in stores? Explain your opinion."
+      },
+      {
+        "part": 8,
+        "prompt": "Call a friend and describe the unusual recycling bin you saw. Ask whether they would like to come and see it.",
+        "visualDescription": "In the park there is a recycling bin shaped like a giant green frog with a wide-open mouth. Bottles go in the mouth, and the eyes are two round lights that glow when something is dropped inside. Painted lily pads surround the base."
+      }
+    ]
+  },
+  {
+    "id": "speaking-27",
+    "title": "Music lessons",
+    "tasks": [
+      {
+        "part": 1,
+        "prompt": "Your friend wants to learn the guitar as an adult. Give practical advice for practising regularly."
+      },
+      {
+        "part": 2,
+        "prompt": "Talk about a time you performed in front of other people."
+      },
+      {
+        "part": 3,
+        "prompt": "Describe the scene to a friend who cannot see it.",
+        "visualDescription": "In a school auditorium, a girl in a long blue dress sits at a piano with her hands over the keys. A boy in the front row is holding a bouquet of flowers, and a man behind the curtain is whispering into a headset. The stage lights suddenly dim, and the girl's sheet music has slipped off the stand onto the floor."
+      },
+      {
+        "part": 4,
+        "prompt": "Think about the auditorium scene in Task 3. What will probably happen next? Explain the clues behind your predictions."
+      },
+      {
+        "part": 5,
+        "prompt": "Your child wants to learn music. Choose one option to recommend.",
+        "options": [
+          "Private piano lessons: $40 a lesson, weekly, requires a keyboard at home.",
+          "School band: $60 a term, two practices a week, instrument rented.",
+          "Online violin class: $25 a lesson, flexible times, parent must help set up."
+        ],
+        "persuasionPrompt": "Your child's grandmother prefers the third option. Speak to the grandmother and explain why your choice works better."
+      },
+      {
+        "part": 6,
+        "prompt": "Your music teacher asks you to practise for a concert, but your friend needs help moving on the same weekend. Speak to one of them and explain your decision."
+      },
+      {
+        "part": 7,
+        "prompt": "Should every child learn to play an instrument? Explain your opinion."
+      },
+      {
+        "part": 8,
+        "prompt": "Call a friend and describe the unusual instrument you saw at a street performance. Ask whether they would like to hear it.",
+        "visualDescription": "A street musician plays an instrument made from garden hoses, shaped like a huge spiral about two metres wide. Each hose ends in a bright funnel, and he plays it by squeezing a rubber ball. A small sign says 'Please feed the hose'."
+      }
+    ]
+  },
+  {
+    "id": "speaking-28",
+    "title": "A weekend at the cottage",
+    "tasks": [
+      {
+        "part": 1,
+        "prompt": "Your friends are visiting a lake cottage for the first time. Give practical advice for packing and preparing."
+      },
+      {
+        "part": 2,
+        "prompt": "Talk about a time you spent a weekend away from the city."
+      },
+      {
+        "part": 3,
+        "prompt": "Describe the scene to a friend who cannot see it.",
+        "visualDescription": "On a wooden dock beside a lake, a man is sitting with a fishing rod and a bucket. A woman in a canoe is paddling away from the shore, and two children are carrying a cooler toward the dock. A canoe paddle floats near the dock's edge, and a loon is calling from the far side as the wind picks up."
+      },
+      {
+        "part": 4,
+        "prompt": "Think about the lake dock in Task 3. What will probably happen next? Explain the clues behind your predictions."
+      },
+      {
+        "part": 5,
+        "prompt": "Your friends are planning a weekend away. Choose one place to recommend.",
+        "options": [
+          "Rented cottage: $350 for two nights, sleeps 8, a two-hour drive.",
+          "Provincial park campsite: $60 for two nights, bring your own tents, 90 minutes away.",
+          "City hotel with pool: $280 for two nights, sleeps 4, in town."
+        ],
+        "persuasionPrompt": "Your friend Sam prefers the third option. Speak to Sam and explain why your choice works better."
+      },
+      {
+        "part": 6,
+        "prompt": "You were invited to a friend's cottage for the long weekend, but your sibling needs you to take care of her children. Speak to one of them and explain your decision."
+      },
+      {
+        "part": 7,
+        "prompt": "Is it better to spend a vacation relaxing or doing activities? Explain your opinion."
+      },
+      {
+        "part": 8,
+        "prompt": "Call a friend and describe the unusual cottage you rented. Ask whether they would like to visit.",
+        "visualDescription": "The cottage is built inside a giant overturned boat, with the hull as a roof, painted dark red. It has a round door and a tiny chimney, and a rope ladder leads to a bed under the highest beam."
+      }
+    ]
+  },
+  {
+    "id": "speaking-29",
+    "title": "Grocery shopping",
+    "tasks": [
+      {
+        "part": 1,
+        "prompt": "Your roommate spends too much on groceries. Give practical advice for saving money without eating poorly."
+      },
+      {
+        "part": 2,
+        "prompt": "Talk about a time you made a mistake while shopping."
+      },
+      {
+        "part": 3,
+        "prompt": "Describe the scene to a friend who cannot see it.",
+        "visualDescription": "In a supermarket, a shopper pushes a cart so full of food that a loaf of bread has slipped off the top. A cashier is calling for a price check on a jar of olives, and a man behind is holding only a single carton of milk. A child in the cart is waving a banana like a telephone, and a sign above the register says 'Express lane closed'."
+      },
+      {
+        "part": 4,
+        "prompt": "Think about the supermarket in Task 3. What will probably happen next? Explain the clues behind your predictions."
+      },
+      {
+        "part": 5,
+        "prompt": "Your household needs a way to shop for groceries. Choose one option to recommend.",
+        "options": [
+          "Large discount store: $120 a week, a 20-minute drive, big packs.",
+          "Online delivery: $135 a week including a $7 delivery fee, arrives in two hours.",
+          "Corner market: $150 a week, a five-minute walk, fresh daily."
+        ],
+        "persuasionPrompt": "Your partner prefers the third option. Speak to your partner and explain why your choice works better."
+      },
+      {
+        "part": 6,
+        "prompt": "A friend asks you to drive her to the store, but your sister arrives with her family in an hour and you have not finished cooking. Speak to one of them and explain your decision."
+      },
+      {
+        "part": 7,
+        "prompt": "Should supermarkets be allowed to throw away food that is still good? Explain your opinion."
+      },
+      {
+        "part": 8,
+        "prompt": "Call a friend and describe the unusual vegetable you saw at the store. Ask whether they would like to taste it.",
+        "visualDescription": "In the produce section lies a carrot as long as a baseball bat, twisted into a perfect spiral. It is dark purple outside and bright yellow inside, and a label says it is grown in a greenhouse in the north."
+      }
+    ]
+  },
+  {
+    "id": "speaking-30",
+    "title": "Working from home",
+    "tasks": [
+      {
+        "part": 1,
+        "prompt": "Your friend has started working from home and finds it hard to stop working in the evening. Give practical advice for separating work and home life."
+      },
+      {
+        "part": 2,
+        "prompt": "Talk about a time you had to solve a problem while working alone."
+      },
+      {
+        "part": 3,
+        "prompt": "Describe the scene to a friend who cannot see it.",
+        "visualDescription": "In a small home office, a woman is typing quickly on a laptop with a headset on. Her toddler is quietly pulling a stack of papers off the desk, and a cat is asleep on the keyboard tray. A video call window on the screen shows five colleagues, and a pot of soup is boiling over on the stove visible through the doorway."
+      },
+      {
+        "part": 4,
+        "prompt": "Think about the home office in Task 3. What will probably happen next? Explain the clues behind your predictions."
+      },
+      {
+        "part": 5,
+        "prompt": "You are setting up a workspace at home. Choose one option to recommend.",
+        "options": [
+          "Desk in the bedroom: $150, quiet, small space.",
+          "Dining table: free, large surface, must be cleared every evening.",
+          "Co-working space nearby: $200 a month, fast internet, open 24 hours."
+        ],
+        "persuasionPrompt": "Your partner prefers the third option. Speak to your partner and explain why your choice works better."
+      },
+      {
+        "part": 6,
+        "prompt": "Your team lead has called a video meeting at 3 p.m., but your child's teacher asks you to pick her up early the same afternoon. Speak to one of them and explain your decision."
+      },
+      {
+        "part": 7,
+        "prompt": "Does working from home make people more productive? Explain your opinion."
+      },
+      {
+        "part": 8,
+        "prompt": "Call a coworker and describe the unusual chair you bought. Ask whether they would like to see it on the next video call.",
+        "visualDescription": "Your new chair is shaped like a giant yellow lemon slice, about the width of a bean bag. It rolls on four wheels, has a small cup holder shaped like a leaf, and spins in a slow circle if you lean to one side."
+      }
+    ]
+  }
+]

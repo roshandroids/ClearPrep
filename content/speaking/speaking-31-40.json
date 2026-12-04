@@ -1,0 +1,462 @@
+[
+  {
+    "id": "speaking-31",
+    "title": "Learning a new language",
+    "tasks": [
+      {
+        "part": 1,
+        "prompt": "Your coworker is learning English and feels shy about speaking. Give practical advice for building confidence."
+      },
+      {
+        "part": 2,
+        "prompt": "Talk about a time you misunderstood something because of a language difference."
+      },
+      {
+        "part": 3,
+        "prompt": "Describe the scene to a friend who cannot see it.",
+        "visualDescription": "In an evening language class, a teacher is writing a long word on the whiteboard. A student in the back row is holding a dictionary upside down, and two men near the window are laughing together over a phone. A woman at the front has her hand raised, and the clock above the door shows five minutes to nine."
+      },
+      {
+        "part": 4,
+        "prompt": "Think about the language class in Task 3. What will probably happen next? Explain the clues behind your predictions."
+      },
+      {
+        "part": 5,
+        "prompt": "You want to improve your French this year. Choose one way to learn it.",
+        "options": [
+          "Evening class: $240 for ten weeks, Tuesday nights, 15 students.",
+          "Language app: $10 a month, 15 minutes a day, no teacher.",
+          "Conversation group: free, Saturday mornings at a café, up to 10 people."
+        ],
+        "persuasionPrompt": "Your friend Marie prefers the third option. Speak to Marie and explain why your choice works better."
+      },
+      {
+        "part": 6,
+        "prompt": "Your teacher invites you to a class presentation night, but your cousin has asked you to come to her engagement dinner the same evening. Speak to one of them and explain your decision."
+      },
+      {
+        "part": 7,
+        "prompt": "Is it necessary to speak more than one language in today's world? Explain your opinion."
+      },
+      {
+        "part": 8,
+        "prompt": "Call a friend and describe the unusual sign you saw in a shop window. Ask whether they would like to go and see it.",
+        "visualDescription": "In a shop window hangs a sign written in a dozen languages, each in a different colour, shaped like a large circle. At the centre a tiny robot parrot repeats 'welcome' every minute. Under the sign sits a basket of free stickers."
+      }
+    ]
+  },
+  {
+    "id": "speaking-32",
+    "title": "Childcare and families",
+    "tasks": [
+      {
+        "part": 1,
+        "prompt": "Your friend is returning to work after parental leave and feels guilty about leaving her baby. Give practical advice for the transition."
+      },
+      {
+        "part": 2,
+        "prompt": "Talk about a time you looked after a child or a younger person."
+      },
+      {
+        "part": 3,
+        "prompt": "Describe the scene to a friend who cannot see it.",
+        "visualDescription": "In a daycare playroom, a teacher is reading a picture book to children sitting on a rug. A boy is building a tall tower of blocks that leans to one side, and a girl is holding a paintbrush over a white wall. A bin of paint pots sits open near her feet, and the bell for snack time is about to ring."
+      },
+      {
+        "part": 4,
+        "prompt": "Think about the daycare playroom in Task 3. What will probably happen next? Explain the clues behind your predictions."
+      },
+      {
+        "part": 5,
+        "prompt": "Your family needs childcare for two children. Choose one option to recommend.",
+        "options": [
+          "Daycare centre: $1,200 a month, open 7 a.m. to 6 p.m., 12 children per room.",
+          "Home daycare: $900 a month, open 8 a.m. to 5 p.m., 5 children.",
+          "Nanny share: $1,100 a month, flexible hours, split with another family."
+        ],
+        "persuasionPrompt": "Your mother-in-law prefers the third option. Speak to your mother-in-law and explain why your choice works better."
+      },
+      {
+        "part": 6,
+        "prompt": "Your child's teacher asks you to volunteer at a field trip, but your supervisor has scheduled an important training on the same day. Speak to one of them and explain your decision."
+      },
+      {
+        "part": 7,
+        "prompt": "Should schools start later in the morning? Explain your opinion."
+      },
+      {
+        "part": 8,
+        "prompt": "Call a friend and describe the unusual playground you saw. Ask whether they would like to take their children there.",
+        "visualDescription": "The playground is built like a giant wooden ship with a rope net for sails. A slide shaped like a long green tongue runs from the deck to the sand, and a small bell hangs from a tall mast. A sign says 'Captains must be under ten'."
+      }
+    ]
+  },
+  {
+    "id": "speaking-33",
+    "title": "Camping trip",
+    "tasks": [
+      {
+        "part": 1,
+        "prompt": "Your brother is planning his first camping trip with his children. Give practical advice for staying safe and having fun."
+      },
+      {
+        "part": 2,
+        "prompt": "Talk about a time you spent a night outdoors."
+      },
+      {
+        "part": 3,
+        "prompt": "Describe the scene to a friend who cannot see it.",
+        "visualDescription": "At a campsite, a man is trying to put up a tent that is flapping in the wind. A woman beside a smoky campfire is holding a skillet with burnt pancakes, and two children are running toward a pile of firewood. Dark clouds are moving over the hills, and a tent peg is rolling toward the lake."
+      },
+      {
+        "part": 4,
+        "prompt": "Think about the campsite in Task 3. What will probably happen next? Explain the clues behind your predictions."
+      },
+      {
+        "part": 5,
+        "prompt": "Your group of six is planning a camping weekend. Choose one campsite to recommend.",
+        "options": [
+          "Lakeview Campground: $45 a night, showers and a beach, 2 hours away.",
+          "Backcountry site: free, a five-kilometre hike, no facilities.",
+          "Forest Park: $30 a night, flush toilets, 45 minutes away."
+        ],
+        "persuasionPrompt": "Your friend Dana prefers the third option. Speak to Dana and explain why your choice works better."
+      },
+      {
+        "part": 6,
+        "prompt": "Your friends want to leave for the camping trip on Friday afternoon, but your boss asks you to work until 6 p.m. Speak to one of them and explain your decision."
+      },
+      {
+        "part": 7,
+        "prompt": "Is camping a good holiday for families? Explain your opinion."
+      },
+      {
+        "part": 8,
+        "prompt": "Call a friend and describe the unusual tent you saw at the campsite. Ask whether they would like to try it.",
+        "visualDescription": "A neighbour's tent looks like a giant mushroom with a red cap covered in white dots, about three metres wide. The door is a round flap at the stem, and a string of tiny lights circles the cap's edge."
+      }
+    ]
+  },
+  {
+    "id": "speaking-34",
+    "title": "Moving day",
+    "tasks": [
+      {
+        "part": 1,
+        "prompt": "Your colleague is moving across the city next weekend. Give practical advice for packing and organizing the day."
+      },
+      {
+        "part": 2,
+        "prompt": "Talk about a time you helped a friend move or lifted something very heavy."
+      },
+      {
+        "part": 3,
+        "prompt": "Describe the scene to a friend who cannot see it.",
+        "visualDescription": "In front of an apartment building, two men are carrying a large sofa down a narrow staircase. A woman on the sidewalk is holding a box labelled 'Fragile' and a ringing phone. A rented truck is parked beside a fire hydrant, and a police officer is walking slowly toward it, writing in a notebook."
+      },
+      {
+        "part": 4,
+        "prompt": "Think about the moving scene in Task 3. What will probably happen next? Explain the clues behind your predictions."
+      },
+      {
+        "part": 5,
+        "prompt": "You need to move to a new home. Choose one way to move.",
+        "options": [
+          "Professional movers: $600, four hours, insured.",
+          "Rental truck with friends: $120 for the truck, a full day, plus pizza for helpers.",
+          "Container service: $450, packed over a weekend, delivered in three days."
+        ],
+        "persuasionPrompt": "Your brother prefers the third option. Speak to your brother and explain why your choice works better."
+      },
+      {
+        "part": 6,
+        "prompt": "Two friends are moving on the same Saturday and both have asked for your help. Speak to one of them and explain your decision."
+      },
+      {
+        "part": 7,
+        "prompt": "Is it better to live in the same place for many years or to move often? Explain your opinion."
+      },
+      {
+        "part": 8,
+        "prompt": "Call a friend and describe the unusual item you found in a moving box. Ask whether they would like to see it.",
+        "visualDescription": "At the bottom of a box you find a small wooden chest with a tiny brass key. Inside is a silver pocket watch, with a face as blue as the sky and a hand shaped like a feather. The back is engraved with a map."
+      }
+    ]
+  },
+  {
+    "id": "speaking-35",
+    "title": "Neighbourhood safety",
+    "tasks": [
+      {
+        "part": 1,
+        "prompt": "Your neighbour feels unsafe walking home after dark. Give practical advice for staying safe."
+      },
+      {
+        "part": 2,
+        "prompt": "Talk about a time you felt safe or unsafe in a public place."
+      },
+      {
+        "part": 3,
+        "prompt": "Describe the scene to a friend who cannot see it.",
+        "visualDescription": "At a busy intersection at dusk, a crossing guard in a yellow vest is holding up a stop sign. A cyclist without a light is approaching quickly from the left, and a woman is crossing with a stroller. One streetlight is flickering above the corner, and a car is turning slowly with its signal on."
+      },
+      {
+        "part": 4,
+        "prompt": "Think about the intersection in Task 3. What will probably happen next? Explain the clues behind your predictions."
+      },
+      {
+        "part": 5,
+        "prompt": "Your community wants to make a dark park safer. Choose one improvement to recommend.",
+        "options": [
+          "New street lights: $8,000, installed in six weeks, covers the main path.",
+          "Volunteer evening patrol: free, starts next month, needs 12 volunteers.",
+          "Security cameras: $5,000, installed in four weeks, monitored by the city."
+        ],
+        "persuasionPrompt": "The city councillor prefers the third option. Speak to the councillor and explain why your choice works better."
+      },
+      {
+        "part": 6,
+        "prompt": "Your neighbour asks you to attend a safety meeting tonight, but your sister asks you to come over because she is feeling unwell. Speak to one of them and explain your decision."
+      },
+      {
+        "part": 7,
+        "prompt": "Should neighbours know each other better? Explain your opinion."
+      },
+      {
+        "part": 8,
+        "prompt": "Call a friend and describe the unusual mural on the wall of the community centre. Ask whether they would like to see it.",
+        "visualDescription": "The mural covers a whole wall, about ten metres wide, and shows a giant eye made of hundreds of small photographs. Each photo is a different neighbour. A painted blue river runs across the bottom, and a small door hides in the pupil."
+      }
+    ]
+  },
+  {
+    "id": "speaking-36",
+    "title": "At the coffee shop",
+    "tasks": [
+      {
+        "part": 1,
+        "prompt": "Your friend needs a quiet place to study for an exam. Give practical advice for choosing a good spot."
+      },
+      {
+        "part": 2,
+        "prompt": "Talk about a time you had an interesting conversation with a stranger."
+      },
+      {
+        "part": 3,
+        "prompt": "Describe the scene to a friend who cannot see it.",
+        "visualDescription": "In a busy coffee shop, a barista is calling out a name while holding two steaming cups. A man in a grey coat has put his laptop beside a full cup of coffee, and a woman behind him is reaching across to grab a napkin. A student near the window is asleep with a book on his chest, and a line of customers has reached the door."
+      },
+      {
+        "part": 4,
+        "prompt": "Think about the coffee shop in Task 3. What will probably happen next? Explain the clues behind your predictions."
+      },
+      {
+        "part": 5,
+        "prompt": "You are meeting a client for a business conversation. Choose one place to recommend.",
+        "options": [
+          "Quiet café: $10 for coffee, tables far apart, open until 6 p.m.",
+          "Hotel lobby: free seating, comfortable chairs, can be noisy.",
+          "Your office meeting room: free, has a screen, 20 minutes from the client."
+        ],
+        "persuasionPrompt": "Your manager prefers the third option. Speak to your manager and explain why your choice works better."
+      },
+      {
+        "part": 6,
+        "prompt": "Your friend asks you to meet for coffee at noon to talk about a problem, but your supervisor has called a team lunch at the same time. Speak to one of them and explain your decision."
+      },
+      {
+        "part": 7,
+        "prompt": "Should cafés allow people to stay for hours with a single drink? Explain your opinion."
+      },
+      {
+        "part": 8,
+        "prompt": "Call a friend and describe the unusual coffee cup you were served. Ask whether they would like to try the café.",
+        "visualDescription": "Your coffee arrives in a cup shaped like a tall boot, bright red with a black sole. A small cookie is balanced on the heel, and the saucer is a flat wooden shoe."
+      }
+    ]
+  },
+  {
+    "id": "speaking-37",
+    "title": "The seniors' centre",
+    "tasks": [
+      {
+        "part": 1,
+        "prompt": "Your grandfather feels lonely since he retired. Give practical advice for meeting new people."
+      },
+      {
+        "part": 2,
+        "prompt": "Talk about a time you learned something from an older person."
+      },
+      {
+        "part": 3,
+        "prompt": "Describe the scene to a friend who cannot see it.",
+        "visualDescription": "In a seniors' centre, a group is playing cards at a long table covered with coins. A man in a cardigan is reaching for the last piece of cake, and a woman is helping a friend with a tablet. A volunteer is carrying a tray of cups toward the table, and the clock shows that the bus home leaves in ten minutes."
+      },
+      {
+        "part": 4,
+        "prompt": "Think about the seniors' centre in Task 3. What will probably happen next? Explain the clues behind your predictions."
+      },
+      {
+        "part": 5,
+        "prompt": "A seniors' centre wants to add one weekly activity. Choose one to recommend.",
+        "options": [
+          "Gentle exercise class: $5 a session, Monday mornings, space for 20.",
+          "Computer help: free, Wednesday afternoons, volunteer teens, space for 10.",
+          "Choir: $3 a session, Friday evenings, no experience required."
+        ],
+        "persuasionPrompt": "The centre's director prefers the third option. Speak to the director and explain why your choice works better."
+      },
+      {
+        "part": 6,
+        "prompt": "Your grandmother wants you to drive her to a bingo night, but your partner has planned a surprise dinner for the same evening. Speak to one of them and explain your decision."
+      },
+      {
+        "part": 7,
+        "prompt": "Should young people and older people share more community spaces? Explain your opinion."
+      },
+      {
+        "part": 8,
+        "prompt": "Call a friend and describe the unusual hat worn by a man at the centre. Ask whether they would like to meet him.",
+        "visualDescription": "A man at the centre wears a tall hat made from a pink teapot. Small paper flowers circle the brim, and the spout holds a feather. He says he has worn it every Friday for twenty years."
+      }
+    ]
+  },
+  {
+    "id": "speaking-38",
+    "title": "The photography club",
+    "tasks": [
+      {
+        "part": 1,
+        "prompt": "Your friend wants to improve her phone photos. Give practical advice for taking better pictures."
+      },
+      {
+        "part": 2,
+        "prompt": "Talk about a photograph or a place that is important to you."
+      },
+      {
+        "part": 3,
+        "prompt": "Describe the scene to a friend who cannot see it.",
+        "visualDescription": "On a rocky hillside, a photographer is crouching with a camera on a tripod aimed at the sunset. A woman beside him is holding a reflector, and a man is carrying a heavy bag up the path. A strong wind is bending the long grass, and the tripod is leaning slightly toward the edge of the cliff."
+      },
+      {
+        "part": 4,
+        "prompt": "Think about the hillside in Task 3. What will probably happen next? Explain the clues behind your predictions."
+      },
+      {
+        "part": 5,
+        "prompt": "Your club needs a venue for an annual photo exhibit. Choose one to recommend.",
+        "options": [
+          "Public library hall: free, open weekdays, space for 40 photos.",
+          "Art gallery: $300, opening-night reception, space for 60 photos.",
+          "Café walls: $50, open all day, space for 20 photos."
+        ],
+        "persuasionPrompt": "The club treasurer prefers the third option. Speak to the treasurer and explain why your choice works better."
+      },
+      {
+        "part": 6,
+        "prompt": "Your club asks you to photograph its charity gala on Saturday evening, but your cousin has asked you to take photos at her graduation the same day. Speak to one of them and explain your decision."
+      },
+      {
+        "part": 7,
+        "prompt": "Does taking photos all the time spoil the experience of an event? Explain your opinion."
+      },
+      {
+        "part": 8,
+        "prompt": "Call a friend and describe the unusual camera you found at a market. Ask whether they would like to see it.",
+        "visualDescription": "At the market you find a camera as big as a suitcase, covered with brown leather. It has a long brass lens like a telescope, and a black cloth hangs from the back. A red button on top is the size of a plum."
+      }
+    ]
+  },
+  {
+    "id": "speaking-39",
+    "title": "Preparing for a job interview",
+    "tasks": [
+      {
+        "part": 1,
+        "prompt": "Your friend has a job interview next week and is very nervous. Give practical advice for preparing."
+      },
+      {
+        "part": 2,
+        "prompt": "Talk about a time you had to prove your skills to someone."
+      },
+      {
+        "part": 3,
+        "prompt": "Describe the scene to a friend who cannot see it.",
+        "visualDescription": "In an office reception area, a young man in a new suit is holding a folder and checking his reflection in a window. A receptionist is on the phone and holding up one finger, and a woman beside him is practising answers quietly under her breath. A cup of coffee on the table has started to tip toward the edge, and a door behind the desk is opening."
+      },
+      {
+        "part": 4,
+        "prompt": "Think about the reception area in Task 3. What will probably happen next? Explain the clues behind your predictions."
+      },
+      {
+        "part": 5,
+        "prompt": "You have two job offers. Choose one to recommend.",
+        "options": [
+          "Large company: $52,000, 45-minute commute, good benefits.",
+          "Small firm: $48,000, ten-minute walk, flexible hours.",
+          "Remote contract: $55,000, work from home, no benefits."
+        ],
+        "persuasionPrompt": "Your mother prefers the third option. Speak to your mother and explain why your choice works better."
+      },
+      {
+        "part": 6,
+        "prompt": "Your current manager asks you to stay for a big project, but your new employer wants you to start in two weeks. Speak to one of them and explain your decision."
+      },
+      {
+        "part": 7,
+        "prompt": "Is it better to stay with one company for many years or to change jobs often? Explain your opinion."
+      },
+      {
+        "part": 8,
+        "prompt": "Call a friend and describe the unusual office you visited. Ask whether they would like to work there.",
+        "visualDescription": "The office is built inside a large old greenhouse. Desks stand among tall plants, and a small waterfall runs through the centre. A slide connects the second floor to the lobby."
+      }
+    ]
+  },
+  {
+    "id": "speaking-40",
+    "title": "A charity run",
+    "tasks": [
+      {
+        "part": 1,
+        "prompt": "Your friend has signed up for a 5-kilometre charity run but has never run before. Give practical advice for training."
+      },
+      {
+        "part": 2,
+        "prompt": "Talk about a time you raised money or supported a cause."
+      },
+      {
+        "part": 3,
+        "prompt": "Describe the scene to a friend who cannot see it.",
+        "visualDescription": "At the starting line of a charity run, hundreds of runners in bright yellow shirts are lined up behind a banner. A man with a megaphone is counting down, and a girl is still tying her shoe near the front. Volunteers hold water cups at a long table, and a cold rain has just begun to fall."
+      },
+      {
+        "part": 4,
+        "prompt": "Think about the starting line in Task 3. What will probably happen next? Explain the clues behind your predictions."
+      },
+      {
+        "part": 5,
+        "prompt": "Your group wants to raise money for a children's hospital. Choose one fundraiser to recommend.",
+        "options": [
+          "Charity run: $20 entry, one Sunday morning, expects 200 runners.",
+          "Silent auction: tickets $15, a Friday evening, expects 80 guests.",
+          "Car wash: $10 per car, one Saturday, expects 120 cars."
+        ],
+        "persuasionPrompt": "The group's leader prefers the third option. Speak to the leader and explain why your choice works better."
+      },
+      {
+        "part": 6,
+        "prompt": "The charity run is on the same morning as your cousin's baby shower. Your running partner and your cousin both expect you. Speak to one of them and explain your decision."
+      },
+      {
+        "part": 7,
+        "prompt": "Is giving time better than giving money? Explain your opinion."
+      },
+      {
+        "part": 8,
+        "prompt": "Call a friend and describe the unusual costume you saw at the race. Ask whether they would like to join next year.",
+        "visualDescription": "One runner is dressed as a giant strawberry, with a red body covered in tiny black seeds. A green leafy hat sits on his head, and a sign on his back says 'Last year I was a banana'. He is running with a small wagon of water bottles."
+      }
+    ]
+  }
+]

@@ -1,0 +1,462 @@
+[
+  {
+    "id": "speaking-41",
+    "title": "At the airport",
+    "tasks": [
+      {
+        "part": 1,
+        "prompt": "Your friend is flying alone for the first time. Give practical advice for getting through the airport smoothly."
+      },
+      {
+        "part": 2,
+        "prompt": "Talk about a time your travel plans were delayed or changed."
+      },
+      {
+        "part": 3,
+        "prompt": "Describe the scene to a friend who cannot see it.",
+        "visualDescription": "In an airport terminal, a family is sitting on the floor beside a pile of suitcases. A man at the check-in counter is arguing quietly with an agent, and a departures board above them shows 'Delayed' in red. A girl is chasing a rolling suitcase across the floor, and a woman is running toward a gate with a boarding pass in her hand."
+      },
+      {
+        "part": 4,
+        "prompt": "Think about the airport terminal in Task 3. What will probably happen next? Explain the clues behind your predictions."
+      },
+      {
+        "part": 5,
+        "prompt": "You are choosing a flight home for the holidays. Choose one to recommend.",
+        "options": [
+          "Direct flight: $520, 3 hours, leaves at 6 a.m.",
+          "One-stop flight: $380, 7 hours, leaves at 10 a.m.",
+          "Overnight flight: $430, 5 hours, arrives at 7 a.m."
+        ],
+        "persuasionPrompt": "Your sister prefers the third option. Speak to your sister and explain why your choice works better."
+      },
+      {
+        "part": 6,
+        "prompt": "A friend asks you to drive her to the airport at 5 a.m., but your supervisor expects you at a training session the same morning. Speak to one of them and explain your decision."
+      },
+      {
+        "part": 7,
+        "prompt": "Should people take fewer flights to protect the environment? Explain your opinion."
+      },
+      {
+        "part": 8,
+        "prompt": "Call a friend and describe the unusual luggage you saw at the airport. Ask whether they would like to see a photo.",
+        "visualDescription": "A traveller is pulling a suitcase shaped like a large pink pig, with a curly tail and floppy ears. The wheels are the pig's hooves, and a small sign on the handle says 'Please do not feed'."
+      }
+    ]
+  },
+  {
+    "id": "speaking-42",
+    "title": "Managing money",
+    "tasks": [
+      {
+        "part": 1,
+        "prompt": "Your younger brother has just received his first pay cheque and spends it quickly. Give practical advice for managing money."
+      },
+      {
+        "part": 2,
+        "prompt": "Talk about a time you saved for something special."
+      },
+      {
+        "part": 3,
+        "prompt": "Describe the scene to a friend who cannot see it.",
+        "visualDescription": "In a bank branch, a young woman is filling in a form at a counter while a clerk waits. A man in the line is counting coins from a jar, and a security guard is opening a door for an older couple. A sign says the machine is out of order, and a child is sitting on the floor drawing on the back of a leaflet."
+      },
+      {
+        "part": 4,
+        "prompt": "Think about the bank branch in Task 3. What will probably happen next? Explain the clues behind your predictions."
+      },
+      {
+        "part": 5,
+        "prompt": "Your friend has $2,000 in savings and needs advice on how to use it. Choose one suggestion to recommend.",
+        "options": [
+          "Emergency fund: keep it in a savings account, earns about $60 a year, available at any time.",
+          "Pay off a credit card: saves about $300 a year in interest, reduces stress.",
+          "Take a class: costs $1,500, may lead to a raise, takes six months."
+        ],
+        "persuasionPrompt": "Your friend's father prefers the third option. Speak to the father and explain why your choice works better."
+      },
+      {
+        "part": 6,
+        "prompt": "Your friend asks to borrow $300, but your landlord's rent is due in a few days and you are short on cash. Speak to one of them and explain your decision."
+      },
+      {
+        "part": 7,
+        "prompt": "Should schools teach students how to manage money? Explain your opinion."
+      },
+      {
+        "part": 8,
+        "prompt": "Call a friend and describe the unusual piggy bank you bought. Ask whether they would like to see it.",
+        "visualDescription": "The piggy bank is a ceramic elephant, about the size of a football, painted bright gold with blue dots. Coins go into its trunk, and a small door under its belly opens with a tiny key. A sign around its neck says 'Feed me daily'."
+      }
+    ]
+  },
+  {
+    "id": "speaking-43",
+    "title": "Car trouble",
+    "tasks": [
+      {
+        "part": 1,
+        "prompt": "Your friend's car has broken down twice this month. Give practical advice for deciding whether to repair it or replace it."
+      },
+      {
+        "part": 2,
+        "prompt": "Talk about a time something broke at a bad moment."
+      },
+      {
+        "part": 3,
+        "prompt": "Describe the scene to a friend who cannot see it.",
+        "visualDescription": "In a repair garage, a mechanic is leaning under the hood of a blue car, with a flashlight in his teeth. A customer is pacing by the counter holding a phone, and a young apprentice is carrying a heavy tire toward the lift. A puddle of oil is spreading from beneath another car, and a price list on the wall shows a repair estimate of $900."
+      },
+      {
+        "part": 4,
+        "prompt": "Think about the repair garage in Task 3. What will probably happen next? Explain the clues behind your predictions."
+      },
+      {
+        "part": 5,
+        "prompt": "You need a car for the next five years. Choose one to recommend.",
+        "options": [
+          "Used compact car: $9,000, 120,000 kilometres, cheap insurance.",
+          "New small car: $24,000, warranty included, low fuel cost.",
+          "Car-share membership: $30 a month plus $12 an hour, no maintenance, no ownership."
+        ],
+        "persuasionPrompt": "Your spouse prefers the third option. Speak to your spouse and explain why your choice works better."
+      },
+      {
+        "part": 6,
+        "prompt": "Your mechanic says your car will be ready only if you pick it up before 5 p.m., but your supervisor wants you to stay late for an urgent task. Speak to one of them and explain your decision."
+      },
+      {
+        "part": 7,
+        "prompt": "Do people in cities really need to own cars? Explain your opinion."
+      },
+      {
+        "part": 8,
+        "prompt": "Call a friend and describe the unusual car you saw in a parking lot. Ask whether they would like to see it.",
+        "visualDescription": "In the parking lot sits a tiny car shaped like a bright green shoebox on four wheels. It has a round door on the roof, and a flower sticks out of the exhaust pipe. The licence plate reads 'HOP IN'."
+      }
+    ]
+  },
+  {
+    "id": "speaking-44",
+    "title": "A hobby club",
+    "tasks": [
+      {
+        "part": 1,
+        "prompt": "Your neighbour wants to join a knitting group but feels shy. Give practical advice for the first meeting."
+      },
+      {
+        "part": 2,
+        "prompt": "Talk about a hobby you started and how it began."
+      },
+      {
+        "part": 3,
+        "prompt": "Describe the scene to a friend who cannot see it.",
+        "visualDescription": "In a church hall, a chess tournament is under way at rows of small tables. A boy in a striped shirt is smiling at his board while his opponent holds his head in his hands. A referee is walking between the tables, and a man at the back is quietly eating a sandwich with a clock timer ticking beside him."
+      },
+      {
+        "part": 4,
+        "prompt": "Think about the chess tournament in Task 3. What will probably happen next? Explain the clues behind your predictions."
+      },
+      {
+        "part": 5,
+        "prompt": "Your hobby club wants to find a new meeting space. Choose one to recommend.",
+        "options": [
+          "School classroom: free, available Thursday evenings, seats 20.",
+          "Church hall: $30 a night, includes a kitchen, seats 40.",
+          "Pub back room: free with food orders, noisy, seats 15."
+        ],
+        "persuasionPrompt": "The club's secretary prefers the third option. Speak to the secretary and explain why your choice works better."
+      },
+      {
+        "part": 6,
+        "prompt": "Your club asks you to lead a workshop on Saturday afternoon, but your daughter has asked you to come to her swimming meet. Speak to one of them and explain your decision."
+      },
+      {
+        "part": 7,
+        "prompt": "Is it better to have one serious hobby or many different interests? Explain your opinion."
+      },
+      {
+        "part": 8,
+        "prompt": "Call a friend and describe the unusual chess set you saw. Ask whether they would like to play on it.",
+        "visualDescription": "At a flea market you find a chess set with pieces shaped like vegetables. The kings are tall carrots, the queens are red peppers, and the pawns are small green peas. The board is a wooden tray painted yellow and orange."
+      }
+    ]
+  },
+  {
+    "id": "speaking-45",
+    "title": "Planning a wedding",
+    "tasks": [
+      {
+        "part": 1,
+        "prompt": "Your cousin is planning a wedding on a small budget. Give practical advice for saving money without spoiling the day."
+      },
+      {
+        "part": 2,
+        "prompt": "Talk about a wedding or a big family celebration that you attended."
+      },
+      {
+        "part": 3,
+        "prompt": "Describe the scene to a friend who cannot see it.",
+        "visualDescription": "In a garden before a wedding, a florist is arranging white flowers along an arch. A man in a black suit is checking his watch, and two children in matching outfits are chasing each other around the chairs. A photographer is looking up at a sky that is turning grey, and the wind has lifted a corner of the white tent."
+      },
+      {
+        "part": 4,
+        "prompt": "Think about the wedding garden in Task 3. What will probably happen next? Explain the clues behind your predictions."
+      },
+      {
+        "part": 5,
+        "prompt": "A couple needs a venue for 80 guests. Choose one to recommend.",
+        "options": [
+          "Banquet hall: $3,500, indoors, includes tables and chairs.",
+          "Garden park: $600, outdoors, needs a tent rental of $800.",
+          "Family farm: $200, outdoors, bring all your own supplies."
+        ],
+        "persuasionPrompt": "The bride's mother prefers the third option. Speak to the bride's mother and explain why your choice works better."
+      },
+      {
+        "part": 6,
+        "prompt": "Your best friend's wedding is on the same weekend as your own sister's graduation. Speak to one of them and explain your decision."
+      },
+      {
+        "part": 7,
+        "prompt": "Should couples spend a lot of money on weddings? Explain your opinion."
+      },
+      {
+        "part": 8,
+        "prompt": "Call a friend and describe the unusual wedding cake you saw. Ask whether they would like to see the photos.",
+        "visualDescription": "The wedding cake is shaped like a tall lighthouse, five layers high, with white and blue stripes. A tiny sugar couple stands on the balcony, and a small light blinks on top. Chocolate waves surround the base."
+      }
+    ]
+  },
+  {
+    "id": "speaking-46",
+    "title": "A snowstorm at home",
+    "tasks": [
+      {
+        "part": 1,
+        "prompt": "Your friend's power has gone out during a winter storm. Give practical advice for staying warm and safe."
+      },
+      {
+        "part": 2,
+        "prompt": "Talk about a time bad weather made an ordinary day unusual."
+      },
+      {
+        "part": 3,
+        "prompt": "Describe the scene to a friend who cannot see it.",
+        "visualDescription": "In a living room during a power outage, a family is sitting around a candle on the coffee table. A father is wrapping a blanket around his daughter while a boy is shining a flashlight under his chin. The window is covered with frost, and a neighbour's flashlight is bobbing up the path outside the front door."
+      },
+      {
+        "part": 4,
+        "prompt": "Think about the living room in Task 3. What will probably happen next? Explain the clues behind your predictions."
+      },
+      {
+        "part": 5,
+        "prompt": "Your building needs a plan for power outages. Choose one to recommend.",
+        "options": [
+          "Backup generator: $6,000, powers the lobby and elevator, needs yearly service.",
+          "Emergency kits for each flat: $40 each, includes flashlights and blankets, ready this month.",
+          "Warm-up room in the basement: $500 for heaters, open to all residents, seats 30."
+        ],
+        "persuasionPrompt": "The landlord prefers the third option. Speak to the landlord and explain why your choice works better."
+      },
+      {
+        "part": 6,
+        "prompt": "A storm is coming. Your mother wants you to stay with her, but your neighbour has asked you to help check on elderly residents in the building. Speak to one of them and explain your decision."
+      },
+      {
+        "part": 7,
+        "prompt": "Should schools and offices close whenever there is a heavy snowfall? Explain your opinion."
+      },
+      {
+        "part": 8,
+        "prompt": "Call a friend and describe the unusual snowman in your yard. Ask whether they would like to come and see it.",
+        "visualDescription": "In your yard stands a snowman three metres tall, with a scarf made from a long red curtain. Its nose is a carrot as large as a baseball bat, and its arms are two tree branches holding a snow shovel and a broom."
+      }
+    ]
+  },
+  {
+    "id": "speaking-47",
+    "title": "At the museum",
+    "tasks": [
+      {
+        "part": 1,
+        "prompt": "Your friend is bringing two young children to a museum for the first time. Give practical advice for making the visit enjoyable."
+      },
+      {
+        "part": 2,
+        "prompt": "Talk about a time you visited a historical place or a museum."
+      },
+      {
+        "part": 3,
+        "prompt": "Describe the scene to a friend who cannot see it.",
+        "visualDescription": "In a museum hall, a guide is leading a school group past a huge dinosaur skeleton. A boy at the back is reaching toward a glass case marked 'Do not touch', and a guard is walking slowly in his direction. A woman is taking a photograph with a flash, and a sign says photography is not permitted."
+      },
+      {
+        "part": 4,
+        "prompt": "Think about the museum hall in Task 3. What will probably happen next? Explain the clues behind your predictions."
+      },
+      {
+        "part": 5,
+        "prompt": "Your class is planning a field trip. Choose one place to recommend.",
+        "options": [
+          "Science centre: $15 per student, hands-on exhibits, a one-hour bus ride.",
+          "History museum: $8 per student, guided tour, a 20-minute bus ride.",
+          "Local farm: $10 per student, animals and a hayride, a 40-minute bus ride."
+        ],
+        "persuasionPrompt": "The school principal prefers the third option. Speak to the principal and explain why your choice works better."
+      },
+      {
+        "part": 6,
+        "prompt": "Your friend invites you to a museum opening on Friday night, but your boss asks you to host a client dinner on the same evening. Speak to one of them and explain your decision."
+      },
+      {
+        "part": 7,
+        "prompt": "Should museums be free for everyone? Explain your opinion."
+      },
+      {
+        "part": 8,
+        "prompt": "Call a friend and describe the unusual exhibit you saw. Ask whether they would like to go to the museum with you.",
+        "visualDescription": "In the centre of a room stands a giant clock about four metres tall, made of old keys and spoons. Its pendulum is a silver teapot, and every hour a small wooden bird pops out, wearing a tiny crown."
+      }
+    ]
+  },
+  {
+    "id": "speaking-48",
+    "title": "Sorting recycling and waste",
+    "tasks": [
+      {
+        "part": 1,
+        "prompt": "Your roommate often puts the wrong items in the recycling bin. Give practical advice for sorting waste correctly."
+      },
+      {
+        "part": 2,
+        "prompt": "Talk about a time you gave away or reused something instead of throwing it out."
+      },
+      {
+        "part": 3,
+        "prompt": "Describe the scene to a friend who cannot see it.",
+        "visualDescription": "At a neighbourhood swap day in a parking lot, tables are covered with books, lamps, and winter coats. A man in a hat is carrying a chair above his head, and a woman is holding a toaster up to the light. A volunteer with a clipboard is waving at a truck that is backing in too close, and a dark cloud has covered the sun."
+      },
+      {
+        "part": 4,
+        "prompt": "Think about the swap day in Task 3. What will probably happen next? Explain the clues behind your predictions."
+      },
+      {
+        "part": 5,
+        "prompt": "Your neighbourhood wants to reduce clutter. Choose one event to recommend.",
+        "options": [
+          "Swap day: free, one Saturday, people trade items on tables.",
+          "Garage sale weekend: $20 permit, two days, each household sells at home.",
+          "Donation drive: free, a week long, a truck collects items from the curb."
+        ],
+        "persuasionPrompt": "The community association's president prefers the third option. Speak to the president and explain why your choice works better."
+      },
+      {
+        "part": 6,
+        "prompt": "A friend wants you to help with a swap day on Saturday morning, but your supervisor has asked you to come to a short work event the same morning. Speak to one of them and explain your decision."
+      },
+      {
+        "part": 7,
+        "prompt": "Is it better to repair old things or to buy new ones? Explain your opinion."
+      },
+      {
+        "part": 8,
+        "prompt": "Call a friend and describe the unusual chair at the swap day. Ask whether they would like to see it.",
+        "visualDescription": "At the swap table sits a chair made from an old bicycle. The seat is a leather saddle, the back is a wheel painted purple, and the legs are four metal handlebars. A small bell is attached to the arm."
+      }
+    ]
+  },
+  {
+    "id": "speaking-49",
+    "title": "A retirement party",
+    "tasks": [
+      {
+        "part": 1,
+        "prompt": "Your coworker is about to retire and feels uncertain about the change. Give practical advice for the first few months."
+      },
+      {
+        "part": 2,
+        "prompt": "Talk about a time you said goodbye to someone you worked or studied with."
+      },
+      {
+        "part": 3,
+        "prompt": "Describe the scene to a friend who cannot see it.",
+        "visualDescription": "In an office meeting room, a group of coworkers is gathered around a table with a large sheet cake. A woman at the front is holding a microphone and a folded piece of paper. A man is lifting a camera, and a balloon has floated up and stuck to a ceiling light. The guest of honour is standing in the doorway with her coat on, looking surprised."
+      },
+      {
+        "part": 4,
+        "prompt": "Think about the office party in Task 3. What will probably happen next? Explain the clues behind your predictions."
+      },
+      {
+        "part": 5,
+        "prompt": "Your team wants to celebrate a retiring colleague. Choose one celebration to recommend.",
+        "options": [
+          "Office lunch: $15 per person, a Friday at noon, 30 guests.",
+          "Dinner at a restaurant: $50 per person, a Saturday evening, 20 guests.",
+          "Picnic in the park: $10 per person, a Sunday afternoon, 40 guests."
+        ],
+        "persuasionPrompt": "Your department head prefers the third option. Speak to the department head and explain why your choice works better."
+      },
+      {
+        "part": 6,
+        "prompt": "Your coworker's retirement party is on the same night as your daughter's birthday. Your coworker and your daughter both expect you. Speak to one of them and explain your decision."
+      },
+      {
+        "part": 7,
+        "prompt": "Should people retire earlier, or work for as long as they can? Explain your opinion."
+      },
+      {
+        "part": 8,
+        "prompt": "Call a friend and describe the unusual gift the team gave. Ask whether they would like to see a photo.",
+        "visualDescription": "The team gave her a rocking chair made of garden hoses, as wide as an armchair, coiled in green and yellow. A small wooden sign on the back says 'Time to rest', and a cushion shaped like a giant tulip sits on the seat."
+      }
+    ]
+  },
+  {
+    "id": "speaking-50",
+    "title": "Starting the new year",
+    "tasks": [
+      {
+        "part": 1,
+        "prompt": "Your friend wants to make a New Year's resolution but has failed before. Give practical advice for keeping it."
+      },
+      {
+        "part": 2,
+        "prompt": "Talk about a time you set a goal and achieved it."
+      },
+      {
+        "part": 3,
+        "prompt": "Describe the scene to a friend who cannot see it.",
+        "visualDescription": "In a town square at night, a crowd is looking at a large clock on a tower. A man is holding a child on his shoulders, and a street vendor is selling paper hats near a fountain. A band is waiting on a stage, and fireworks are being set up by two workers in orange vests behind a fence. The clock shows two minutes to midnight."
+      },
+      {
+        "part": 4,
+        "prompt": "Think about the town square in Task 3. What will probably happen next? Explain the clues behind your predictions."
+      },
+      {
+        "part": 5,
+        "prompt": "Your friends want to celebrate New Year's Eve together. Choose one plan to recommend.",
+        "options": [
+          "Downtown fireworks: free, large crowd, a 30-minute walk from home.",
+          "House party: $20 each, cosy, seats up to 15 guests.",
+          "Dinner and a movie: $45 each, a quiet evening, ends before midnight."
+        ],
+        "persuasionPrompt": "Your friend Jordan prefers the third option. Speak to Jordan and explain why your choice works better."
+      },
+      {
+        "part": 6,
+        "prompt": "Your family wants you home for New Year's Eve, but your friends have planned a trip to the mountains. Speak to one of them and explain your decision."
+      },
+      {
+        "part": 7,
+        "prompt": "Is the start of a new year a good time to change your habits? Explain your opinion."
+      },
+      {
+        "part": 8,
+        "prompt": "Call a friend and describe the unusual decoration you saw in a shop window. Ask whether they would like to see it.",
+        "visualDescription": "In a shop window stands a giant clock made of balloons, about three metres across. Each number is a different colour, and the hands are two long silver balloons. At midnight a hidden machine releases confetti from the top."
+      }
+    ]
+  }
+]

@@ -1,0 +1,462 @@
+[
+  {
+    "id": "speaking-01",
+    "title": "Settling into a new town",
+    "tasks": [
+      {
+        "part": 1,
+        "prompt": "Your cousin has just moved to a small town and does not know anyone. Give practical advice for meeting people in the first month."
+      },
+      {
+        "part": 2,
+        "prompt": "Talk about a time you got lost while visiting an unfamiliar place."
+      },
+      {
+        "part": 3,
+        "prompt": "Describe the scene to a friend who cannot see it.",
+        "visualDescription": "At a bus stop on a rainy morning, a woman holds a large umbrella over an elderly man with a cane. A teenager in a green raincoat checks a phone while a bus turns the corner two blocks away. A small dog tied to the bench pulls its leash toward a deep puddle."
+      },
+      {
+        "part": 4,
+        "prompt": "Think about the bus stop scene in Task 3. What will probably happen next? Explain the clues behind your predictions."
+      },
+      {
+        "part": 5,
+        "prompt": "Your book club needs a monthly meeting place. Choose one location to recommend.",
+        "options": [
+          "Café back room: $15 per booking, quiet after 7 p.m., seats 12.",
+          "Library meeting room: free, closes at 8 p.m., seats 15.",
+          "Member's living room: free, snacks provided, seats 8."
+        ],
+        "persuasionPrompt": "The club's treasurer prefers the third option. Speak to the treasurer and explain why your choice works better."
+      },
+      {
+        "part": 6,
+        "prompt": "Your manager asks you to stay late on the evening you promised to attend a friend's citizenship ceremony. Speak to one of them and explain your decision."
+      },
+      {
+        "part": 7,
+        "prompt": "Is it better to live in a small town or a large city? Explain your opinion."
+      },
+      {
+        "part": 8,
+        "prompt": "Call a friend and describe the unusual item you found. Ask whether they would like to see it.",
+        "visualDescription": "At a flea market you find a wooden mailbox shaped like a red lighthouse, about one metre tall. A small bulb on top still blinks, and the mail slot is a round porthole."
+      }
+    ]
+  },
+  {
+    "id": "speaking-02",
+    "title": "Routines at work",
+    "tasks": [
+      {
+        "part": 1,
+        "prompt": "Your coworker keeps missing deadlines because of constant email interruptions. Give practical advice for staying focused."
+      },
+      {
+        "part": 2,
+        "prompt": "Talk about a time you learned a new skill quickly at work or school."
+      },
+      {
+        "part": 3,
+        "prompt": "Describe the scene to a colleague who cannot see it.",
+        "visualDescription": "In a busy office kitchen, a man pours coffee into a paper cup that is already full. A woman beside him carries a stack of files and a plate with a half-eaten sandwich. The wall clock shows five minutes before a meeting, and a conference room door across the hall is propped open."
+      },
+      {
+        "part": 4,
+        "prompt": "Think about the office kitchen in Task 3. What will probably happen next? Explain the clues behind your predictions."
+      },
+      {
+        "part": 5,
+        "prompt": "Your team needs a place for its quarterly planning day. Choose one option to recommend.",
+        "options": [
+          "Hotel meeting room: $400, projector included, seats 20.",
+          "Company boardroom: free, no windows, seats 12.",
+          "Lakeside lodge: $650, a 40-minute drive, seats 25."
+        ],
+        "persuasionPrompt": "Your director prefers the third option. Speak to the director and explain why your choice works better."
+      },
+      {
+        "part": 6,
+        "prompt": "A coworker asks you to review their report today, but your supervisor wants your own report finished by the same afternoon. Speak to one of them and explain your decision."
+      },
+      {
+        "part": 7,
+        "prompt": "Should employees be allowed to work from home every day? Explain your opinion."
+      },
+      {
+        "part": 8,
+        "prompt": "Phone a coworker and describe the unusual object on your desk. Ask whether they would like to see it.",
+        "visualDescription": "On your desk sits a silver stapler the size of a toaster. Its handle is bright orange, and a small brass plaque on the side reads 'Employee of the Decade'. It is attached to the desk by a long coiled chain."
+      }
+    ]
+  },
+  {
+    "id": "speaking-03",
+    "title": "The community garden",
+    "tasks": [
+      {
+        "part": 1,
+        "prompt": "Your friend wants to grow vegetables on a small balcony. Give practical advice for the first season."
+      },
+      {
+        "part": 2,
+        "prompt": "Talk about a time you worked with a group of people to finish a project outdoors."
+      },
+      {
+        "part": 3,
+        "prompt": "Describe the scene to a friend who cannot see it.",
+        "visualDescription": "In a community garden, an older man kneels beside a row of tomato plants tied to wooden stakes. Two children carry a full watering can between them, spilling water on the path. A wheelbarrow of soil sits tipped on its side near the gate, and a hose lies stretched across the path toward a tap."
+      },
+      {
+        "part": 4,
+        "prompt": "Think about the garden scene in Task 3. What will probably happen next? Explain the clues behind your predictions."
+      },
+      {
+        "part": 5,
+        "prompt": "Your garden club wants to raise money for new tools. Choose one fundraiser to recommend.",
+        "options": [
+          "Plant sale: needs 10 volunteers, takes place Saturday morning, expected to raise $500.",
+          "Bake sale: needs 5 volunteers, takes place at the farmers' market, expected to raise $300.",
+          "Garden tour: needs 15 volunteers, takes place on a Sunday afternoon, expected to raise $700."
+        ],
+        "persuasionPrompt": "The club president prefers the third option. Speak to the president and explain why your choice works better."
+      },
+      {
+        "part": 6,
+        "prompt": "You promised to water a neighbour's garden this weekend, but a relative has invited you on a day trip. Speak to one of them and explain your decision."
+      },
+      {
+        "part": 7,
+        "prompt": "Should cities turn empty lots into community gardens? Explain your opinion."
+      },
+      {
+        "part": 8,
+        "prompt": "Call a friend and describe the unusual vegetable you grew. Ask whether they would like to see it.",
+        "visualDescription": "In your garden a pumpkin has grown into the shape of a huge pear, almost as tall as a kitchen chair. It is pale blue-grey with bright orange stripes, and a thick curly stem twists over the top like a handle."
+      }
+    ]
+  },
+  {
+    "id": "speaking-04",
+    "title": "Family gatherings",
+    "tasks": [
+      {
+        "part": 1,
+        "prompt": "Your sister is hosting dinner for 20 relatives for the first time. Give practical advice for planning the meal."
+      },
+      {
+        "part": 2,
+        "prompt": "Talk about a time a family event did not go as planned."
+      },
+      {
+        "part": 3,
+        "prompt": "Describe the scene to a friend who cannot see it.",
+        "visualDescription": "In a backyard, a long table is covered with a white cloth and plates of food. A boy in a party hat is sneaking a cupcake while his grandmother talks to a neighbour. A man at the barbecue is turning burgers, and grey smoke is blowing toward the table. A girl stands on a chair holding a pot of balloons."
+      },
+      {
+        "part": 4,
+        "prompt": "Think about the backyard scene in Task 3. What will probably happen next? Explain the clues behind your predictions."
+      },
+      {
+        "part": 5,
+        "prompt": "Your family is choosing a place for a grandparent's 80th birthday party. Choose one place to recommend.",
+        "options": [
+          "Restaurant private room: $45 per person, wheelchair accessible, seats 25.",
+          "Family cottage: free, a two-hour drive, sleeps 14.",
+          "Community centre hall: $200 rental, bring your own food, seats 60."
+        ],
+        "persuasionPrompt": "Your aunt prefers the third option. Speak to your aunt and explain why your choice works better."
+      },
+      {
+        "part": 6,
+        "prompt": "Your parents want you home for a holiday weekend, but your friends have invited you to a long-planned trip. Speak to one of them and explain your decision."
+      },
+      {
+        "part": 7,
+        "prompt": "Is it better to celebrate holidays at home or to travel? Explain your opinion."
+      },
+      {
+        "part": 8,
+        "prompt": "Call a relative and describe the unusual cake at a party. Ask whether they would like to see a photo.",
+        "visualDescription": "At a party you see a cake in the shape of a three-storey house, about the size of a suitcase. It has green candy shutters, a chocolate door, and a tiny sugar family waving from the windows. A thin line of white icing on the roof looks like snow."
+      }
+    ]
+  },
+  {
+    "id": "speaking-05",
+    "title": "Starting at a new school",
+    "tasks": [
+      {
+        "part": 1,
+        "prompt": "Your friend's daughter is nervous about starting at a new high school. Give practical advice for the first week."
+      },
+      {
+        "part": 2,
+        "prompt": "Talk about a time you had to introduce yourself to a group of strangers."
+      },
+      {
+        "part": 3,
+        "prompt": "Describe the scene to a friend who cannot see it.",
+        "visualDescription": "In a school hallway, a tall boy carries a huge cardboard model of a volcano. A girl with a heavy backpack is struggling to open her locker. A teacher at the end of the hall is pointing at the clock, and the bell above the doors has just started to ring. A small crowd of students is hurrying toward the stairs."
+      },
+      {
+        "part": 4,
+        "prompt": "Think about the hallway scene in Task 3. What will probably happen next? Explain the clues behind your predictions."
+      },
+      {
+        "part": 5,
+        "prompt": "Your parent council needs a place to hold a school fundraising dinner. Choose one option to recommend.",
+        "options": [
+          "School gym: free, folding tables provided, seats 120.",
+          "Local restaurant: $18 per guest, set menu, seats 60.",
+          "Church basement: $100 rental, kitchen available, seats 90."
+        ],
+        "persuasionPrompt": "The council chair prefers the third option. Speak to the chair and explain why your choice works better."
+      },
+      {
+        "part": 6,
+        "prompt": "Your teacher asks you to help organize the school concert, but a close friend needs your help studying for a big exam on the same evening. Speak to one of them and explain your decision."
+      },
+      {
+        "part": 7,
+        "prompt": "Should students wear uniforms at school? Explain your opinion."
+      },
+      {
+        "part": 8,
+        "prompt": "Call a friend and describe the unusual trophy in the school display case. Ask whether they would like to see it.",
+        "visualDescription": "In the display case at your school stands a gold trophy shaped like a giant sneaker, as tall as a bowling pin. A tiny silver ladder runs up the heel, and the base is covered with small plastic shoelaces."
+      }
+    ]
+  },
+  {
+    "id": "speaking-06",
+    "title": "Winter in the city",
+    "tasks": [
+      {
+        "part": 1,
+        "prompt": "Your colleague is moving from a warm country and has never driven in snow. Give practical advice for the first winter."
+      },
+      {
+        "part": 2,
+        "prompt": "Talk about a time cold weather changed your plans."
+      },
+      {
+        "part": 3,
+        "prompt": "Describe the scene to a friend who cannot see it.",
+        "visualDescription": "On a snowy street, a man in a yellow jacket is pushing a car whose back wheels are spinning. A woman in a red scarf stands behind him holding a shovel and a bag of sand. A delivery van is waiting at the corner with its flashers on, and a plow is coming slowly up the street from the other direction."
+      },
+      {
+        "part": 4,
+        "prompt": "Think about the snowy street in Task 3. What will probably happen next? Explain the clues behind your predictions."
+      },
+      {
+        "part": 5,
+        "prompt": "Your building needs a company to clear snow this winter. Choose one to recommend.",
+        "options": [
+          "Northside Plowing: $900 per season, arrives before 7 a.m., also salts the stairs.",
+          "Maple Lawn Care: $650 per season, arrives by noon, shovels walkways only.",
+          "Resident volunteers: free, a rotating schedule, tools must be bought for $200."
+        ],
+        "persuasionPrompt": "The building's landlord prefers the third option. Speak to the landlord and explain why your choice works better."
+      },
+      {
+        "part": 6,
+        "prompt": "Your neighbour asks you to drive her to the airport at dawn, but a snowstorm warning says to avoid the roads, and your boss wants you at work. Speak to one of them and explain your decision."
+      },
+      {
+        "part": 7,
+        "prompt": "Is winter the best season of the year? Explain your opinion."
+      },
+      {
+        "part": 8,
+        "prompt": "Call a friend and describe the unusual snow sculpture in the park. Ask whether they would like to see it.",
+        "visualDescription": "In the park you see a snow sculpture of a giant whale, about the length of a school bus. It has blue-tinted ice for its eyes, and the tail curls above a bench. A row of coloured lanterns glows along its back."
+      }
+    ]
+  },
+  {
+    "id": "speaking-07",
+    "title": "A weekend of volunteering",
+    "tasks": [
+      {
+        "part": 1,
+        "prompt": "A teenager in your family wants to start volunteering but has little free time. Give practical advice for choosing a role."
+      },
+      {
+        "part": 2,
+        "prompt": "Talk about a time you helped a group or organization."
+      },
+      {
+        "part": 3,
+        "prompt": "Describe the scene to a friend who cannot see it.",
+        "visualDescription": "At a food bank, a volunteer in an apron is stacking cans on a high shelf from a wobbly step stool. Two other volunteers are sorting boxes of apples, and a long line of people waits at the door. A small child is holding a paper bag that has begun to tear along the bottom."
+      },
+      {
+        "part": 4,
+        "prompt": "Think about the food bank scene in Task 3. What will probably happen next? Explain the clues behind your predictions."
+      },
+      {
+        "part": 5,
+        "prompt": "Your volunteer group needs a way to recruit new members. Choose one approach to recommend.",
+        "options": [
+          "Information booth at the mall: costs $50, runs on a Saturday, reaches about 300 shoppers.",
+          "Social media campaign: costs nothing, runs for two weeks, reaches about 1,000 people online.",
+          "School presentations: costs $20 for printing, takes three mornings, reaches about 150 students."
+        ],
+        "persuasionPrompt": "The group's coordinator prefers the third option. Speak to the coordinator and explain why your choice works better."
+      },
+      {
+        "part": 6,
+        "prompt": "The food bank asks you to work a Saturday shift, but your sister has asked you to attend her recital the same day. Speak to one of them and explain your decision."
+      },
+      {
+        "part": 7,
+        "prompt": "Should high school students be required to volunteer before they graduate? Explain your opinion."
+      },
+      {
+        "part": 8,
+        "prompt": "Call a friend and describe the unusual donation that arrived at the food bank. Ask whether they would like to see it.",
+        "visualDescription": "A box left at the door holds a life-sized scarecrow made entirely of knitted scarves. It has button eyes, a hat made from a colander, and a sign around its neck that says 'Please share me'. It is as tall as a door."
+      }
+    ]
+  },
+  {
+    "id": "speaking-08",
+    "title": "Cooking and food",
+    "tasks": [
+      {
+        "part": 1,
+        "prompt": "Your roommate wants to eat healthier but dislikes cooking. Give practical advice for easy weeknight meals."
+      },
+      {
+        "part": 2,
+        "prompt": "Talk about a time you tried a food that was new to you."
+      },
+      {
+        "part": 3,
+        "prompt": "Describe the scene to a friend who cannot see it.",
+        "visualDescription": "In a small restaurant kitchen, a chef in a tall white hat is flipping a pancake high in the air. A young assistant is chopping onions while wiping her eyes with her sleeve. A pot on the stove is beginning to boil over, and a waiter is waiting at the counter with four empty plates."
+      },
+      {
+        "part": 4,
+        "prompt": "Think about the restaurant kitchen in Task 3. What will probably happen next? Explain the clues behind your predictions."
+      },
+      {
+        "part": 5,
+        "prompt": "You are choosing a restaurant for your coworker's farewell lunch. Choose one to recommend.",
+        "options": [
+          "Noodle House: $14 per person, five minutes' walk, seats 20 in the back.",
+          "Harbour Grill: $28 per person, a ten-minute drive, patio seating for 18.",
+          "Pizza Corner: $11 per person, next door to the office, seats 12."
+        ],
+        "persuasionPrompt": "Your team lead prefers the third option. Speak to the team lead and explain why your choice works better."
+      },
+      {
+        "part": 6,
+        "prompt": "You promised to cook dinner for a sick friend, but your family has planned a birthday outing for the same evening. Speak to one of them and explain your decision."
+      },
+      {
+        "part": 7,
+        "prompt": "Is it better to cook at home or to eat at restaurants? Explain your opinion."
+      },
+      {
+        "part": 8,
+        "prompt": "Call a friend and describe the unusual sandwich you saw at a food truck. Ask whether they would like to try it.",
+        "visualDescription": "A food truck sells a sandwich as long as a baseball bat, wrapped in red paper. It is layered with purple cabbage, green sauce, and bright yellow cheese, and a small paper flag on a toothpick sticks out of the top."
+      }
+    ]
+  },
+  {
+    "id": "speaking-09",
+    "title": "Getting around",
+    "tasks": [
+      {
+        "part": 1,
+        "prompt": "Your friend is switching from driving to taking public transit. Give practical advice for the first month."
+      },
+      {
+        "part": 2,
+        "prompt": "Talk about a time your journey took much longer than expected."
+      },
+      {
+        "part": 3,
+        "prompt": "Describe the scene to a friend who cannot see it.",
+        "visualDescription": "On a crowded subway platform, a man in a suit is running toward a train whose doors are beginning to close. A mother with a stroller waits near the yellow line, and a security guard is speaking into a radio. A tourist is staring at a large map and holding a suitcase, and a sign above her says that the next train is delayed."
+      },
+      {
+        "part": 4,
+        "prompt": "Think about the subway platform in Task 3. What will probably happen next? Explain the clues behind your predictions."
+      },
+      {
+        "part": 5,
+        "prompt": "Your office is deciding how to help staff commute. Choose one benefit to recommend.",
+        "options": [
+          "Monthly transit pass: $120 per person, works on all city buses and trains, covers 40 staff.",
+          "Bike storage room: $3,000 one-time cost, holds 30 bikes, includes a repair stand.",
+          "Carpool programme: $50 per person, reserved parking for 15 cars, matches riders by neighbourhood."
+        ],
+        "persuasionPrompt": "The office manager prefers the third option. Speak to the office manager and explain why your choice works better."
+      },
+      {
+        "part": 6,
+        "prompt": "A friend asks you for a ride to a job interview, but your manager has asked you to open the office early on the same morning. Speak to one of them and explain your decision."
+      },
+      {
+        "part": 7,
+        "prompt": "Should public transit be free for everyone? Explain your opinion."
+      },
+      {
+        "part": 8,
+        "prompt": "Call a friend and describe the unusual bus you saw downtown. Ask whether they would like to ride it with you.",
+        "visualDescription": "A city bus is painted to look like a giant green caterpillar, with round yellow wheels and long antennae on the roof. Each window is shaped like a circle, and the driver wears a matching green hat."
+      }
+    ]
+  },
+  {
+    "id": "speaking-10",
+    "title": "Health and fitness",
+    "tasks": [
+      {
+        "part": 1,
+        "prompt": "Your uncle has been told by his doctor to walk more but finds it boring. Give practical advice for building the habit."
+      },
+      {
+        "part": 2,
+        "prompt": "Talk about a time you tried to start a new exercise routine."
+      },
+      {
+        "part": 3,
+        "prompt": "Describe the scene to a friend who cannot see it.",
+        "visualDescription": "In a park at sunrise, a group of people is stretching on yoga mats near a fountain. A jogger in an orange shirt is tying his shoe on a bench, and a woman is holding a leash while two large dogs pull in opposite directions. A water bottle is rolling down the path toward the pond."
+      },
+      {
+        "part": 4,
+        "prompt": "Think about the park scene in Task 3. What will probably happen next? Explain the clues behind your predictions."
+      },
+      {
+        "part": 5,
+        "prompt": "Your neighbourhood association wants to offer a weekly fitness activity. Choose one to recommend.",
+        "options": [
+          "Walking group: free, meets at 7 a.m., suits all ages.",
+          "Dance class: $8 per session, meets in the community hall at 6 p.m., limited to 25 people.",
+          "Outdoor boot camp: $5 per session, meets in the park at 8 a.m., limited to 15 people."
+        ],
+        "persuasionPrompt": "The association's president prefers the third option. Speak to the president and explain why your choice works better."
+      },
+      {
+        "part": 6,
+        "prompt": "Your doctor's only available appointment this month is on the day of a big team meeting, and your supervisor wants you there. Speak to one of them and explain your decision."
+      },
+      {
+        "part": 7,
+        "prompt": "Is it better to exercise alone or with other people? Explain your opinion."
+      },
+      {
+        "part": 8,
+        "prompt": "Call a friend and describe the unusual exercise machine at the gym. Ask whether they would like to try it with you.",
+        "visualDescription": "At the gym there is an exercise machine shaped like a giant hamster wheel, about three metres tall. It is painted bright purple, has a small step on the side, and a tablet screen shows a pink hamster running."
+      }
+    ]
+  }
+]

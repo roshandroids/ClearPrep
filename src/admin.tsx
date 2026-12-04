@@ -1,4 +1,6 @@
-import {useEffect,useState} from 'react';
+import {FileJson,LayoutDashboard,ListChecks,LogOut,UploadCloud} from 'lucide-react';
+import {Dropdown} from './dropdown';
+import {useEffect,useRef,useState} from 'react';
 import {Link,NavLink,Route,Routes,useParams} from 'react-router-dom';
 import {labels,readingFormats,writingFormats,type Exercise} from '../shared/content';
 import {api,useApi} from './api';
@@ -36,10 +38,16 @@ export function Admin() {
       catch(failure) {setError(message(failure));}
     }}><label>Email<input name="email" type="email" autoComplete="username" required/></label>
       <label>Password<input name="password" type="password" autoComplete="current-password" required/></label><button>Sign in</button></form><ErrorMessage error={error}/></section>;
-  return <><header className="page-heading"><h1>Content admin</h1></header><nav className="toolbar admin-nav" aria-label="Admin navigation">
-    <NavLink to="/admin" end>Overview</NavLink><NavLink to="/admin/questions">Question bank</NavLink><NavLink to="/admin/import">Import JSON</NavLink>
-    <button className="secondary" onClick={async()=>{try {await api('/admin/logout',{method:'POST',csrf});setCsrf(undefined);setError('');} catch(failure){setError(message(failure));}}}>Sign out</button>
-    </nav><ErrorMessage error={error}/><Routes><Route index element={<Bank overview/>}/><Route path="questions" element={<Bank/>}/>
+  return <><header className="page-heading"><h1>Content admin</h1></header><div className="admin-navigation">
+    <nav className="admin-nav" aria-label="Admin navigation">
+      <NavLink to="/admin" end><LayoutDashboard size={17} aria-hidden="true"/>Overview</NavLink>
+      <NavLink to="/admin/questions"><ListChecks size={17} aria-hidden="true"/>Question bank</NavLink>
+      <NavLink to="/admin/import"><FileJson size={17} aria-hidden="true"/>Import JSON</NavLink>
+    </nav>
+    <button className="secondary" onClick={async()=>{try {await api('/admin/logout',{method:'POST',csrf});setCsrf(undefined);setError('');} catch(failure){setError(message(failure));}}}>
+      <LogOut size={16} aria-hidden="true"/>Sign out
+    </button>
+    </div><ErrorMessage error={error}/><Routes><Route index element={<Bank overview/>}/><Route path="questions" element={<Bank/>}/>
       <Route path="import" element={<Import csrf={csrf}/>}/><Route path="questions/:id" element={<Edit csrf={csrf}/>}/>
       <Route path="*" element={<p>Admin page unavailable.</p>}/></Routes></>;
 }
@@ -61,52 +69,147 @@ function Bank({overview=false}:{overview?:boolean}) {
   const filters=[['Skill',skill,setSkill,['reading','writing']],['Format',format,setFormat,[...readingFormats,...writingFormats]],['Status',status,setStatus,['draft','published','archived']]] as const;
   const results=data.filter(item=>(item.title+' '+item.id).toLowerCase().includes(search.toLowerCase())&&(!skill||skill===item.skill)&&(!format||format===item.format)&&(!status||status===item.status));
   return <><div className="toolbar filters"><label>Search<input value={search} onChange={event=>setSearch(event.target.value)} placeholder="Title or exercise ID"/></label>
-    {filters.map(([name,value,setValue,choices])=><label key={name}>{name}<select value={value} onChange={event=>setValue(event.target.value)}><option value="">All</option>{choices.map(choice=><option key={choice} value={choice}>{labels[choice]??choice}</option>)}</select></label>)}</div>
+    {filters.map(([name,value,setValue,choices])=><div className="dropdown-field" key={name}>
+      <label htmlFor={'bank-'+name}>{name}</label>
+      <Dropdown id={'bank-'+name} value={value} onChange={setValue}
+        options={[{value:'',label:'All'},...choices.map(choice=>({value:choice,label:labels[choice]??choice}))]}/>
+    </div>)}</div>
     {results.length?<div className="table-scroll"><table><thead><tr><th scope="col">Exercise</th><th scope="col">Skill</th><th scope="col">Format</th><th scope="col">Status</th><th scope="col">Version</th></tr></thead>
       <tbody>{results.map(item=><tr key={item.id}><td><Link to={'/admin/questions/'+item.id}>{item.title}</Link></td><td>{item.skill}</td><td>{labels[item.format]}</td><td>{item.status}{item.published_version!==null&&item.version>item.published_version?' · Draft edit':''}</td><td>{item.version}</td></tr>)}</tbody></table></div>:<p>No matching exercises.</p>}</>;
 }
+type ImportValidation = {text:string; exercises:Exercise[]; error?:string};
+
 function Import({csrf}:{csrf:string}) {
   const [text,setText]=useState('');
-  const [preview,setPreview]=useState<Exercise[]>([]);
+  const [fileName,setFileName]=useState('');
+  const [validation,setValidation]=useState<ImportValidation>();
   const [selected,setSelected]=useState(0);
   const [error,setError]=useState('');
   const [notice,setNotice]=useState('');
-  const [pending,setPending]=useState(false);
+  const [saving,setSaving]=useState(false);
+  const [readingFile,setReadingFile]=useState(false);
+  const [dragging,setDragging]=useState(false);
   const [generator,setGenerator]=useState<'reading'|'writing'>('reading');
   const [prompt,setPrompt]=useState(false);
-  const update=(value:string)=>{setText(value);setPreview([]);setSelected(0);setNotice('');setError('');};
-  const run=async (mode:'validate'|'save')=>{
-    setError('');setNotice('');setPending(true);
+  const [templateNotice,setTemplateNotice]=useState('');
+  const fileInput=useRef<HTMLInputElement>(null);
+  const loadingFile=useRef(false);
+  const savingDrafts=useRef(false);
+  const current=validation?.text===text?validation:undefined;
+  const preview=current?.exercises??[];
+  const checking=Boolean(text.trim())&&!current;
+  const readingCount=preview.filter(exercise=>exercise.skill==='reading').length;
+  const writingCount=preview.length-readingCount;
+
+  function update(value:string,source='') {
+    if(value!==text) setValidation(undefined);
+    setText(value);
+    setFileName(source);
+    setSelected(0);
+    setNotice('');
+    setError('');
+  }
+
+  useEffect(()=>{
+    if(!text.trim()) return;
+    let active=true;
+    const timer=window.setTimeout(async()=>{
+      try {
+        let content:unknown;
+        try {content=JSON.parse(text);} catch(failure){throw Error('Invalid JSON. '+message(failure));}
+        if(new TextEncoder().encode(JSON.stringify({content})).length>1024*1024) throw Error('JSON exceeds the 1 MB import limit.');
+        const result=await api<{exercises:Exercise[]}>('/admin/import/validate',{method:'POST',body:{content},csrf});
+        if(active) setValidation({text,exercises:result.exercises});
+      } catch(failure) {
+        if(active) setValidation({text,exercises:[],error:message(failure)});
+      }
+    },350);
+    return ()=>{active=false;window.clearTimeout(timer);};
+  },[text,csrf]);
+
+  async function loadFile(files:FileList|null) {
+    if(loadingFile.current||savingDrafts.current||!files?.length) return;
+    setError('');
+    setNotice('');
+    if(files.length!==1) {setError('Choose one JSON file. It can contain a batch of exercises.');return;}
+    const file=files[0];
+    if(!/\.json$/i.test(file.name)) {setError('Choose a file with a .json extension.');return;}
+    if(file.size>1024*1024) {setError('File exceeds the 1 MB import limit.');return;}
+    loadingFile.current=true;
+    setReadingFile(true);
+    try {update(await file.text(),file.name);}
+    catch(failure) {setError(message(failure));}
+    finally {loadingFile.current=false;setReadingFile(false);}
+  }
+
+  async function save() {
+    if(savingDrafts.current||loadingFile.current||!preview.length) return;
+    savingDrafts.current=true;
+    setSaving(true);setError('');setNotice('');
     try {
-      let content:unknown;
-      try {content=JSON.parse(text);} catch(failure){throw Error('Invalid JSON. '+message(failure));}
-      const data=await api<{exercises:Exercise[]}>('/admin/import/'+mode,{method:'POST',body:{content},csrf});
-      if(mode==='validate') {setPreview(data.exercises);setSelected(0);}
-      else {update('');setNotice('Saved '+data.exercises.length+' draft exercise(s).');}
-    } catch(failure) {setPreview([]);setError(message(failure));}
-    finally{setPending(false);}
-  };
+      const result=await api<{exercises:Exercise[]}>('/admin/import/save',{method:'POST',body:{content:preview},csrf});
+      update('');
+      setNotice('Saved '+result.exercises.length+(result.exercises.length===1?' draft.':' drafts.'));
+    } catch(failure) {
+      setError(message(failure));
+    } finally {savingDrafts.current=false;setSaving(false);}
+  }
+
   const template=pretty(templates[generator]);
   const generation=description[generator]+'\n\nExample:\n'+template;
-  return <><h2>Import exercises</h2><div className="toolbar">
-    <label>Template <select value={generator} onChange={event=>setGenerator(event.target.value as typeof generator)}><option value="reading">Reading</option><option value="writing">Writing</option></select></label>
-    <a className="button secondary" download={'clearprep-'+generator+'.json'} href={'data:application/json;charset=utf-8,'+encodeURIComponent(template)}>Download JSON</a>
-    <button className="secondary" onClick={async()=>{try {await navigator.clipboard.writeText(generation);setNotice('Generation prompt copied.');} catch {setPrompt(true);setNotice('Select and copy the generation prompt below.');}}}>Copy generation prompt</button>
-    <button className="secondary" onClick={()=>setPrompt(!prompt)}>{prompt?'Hide':'Show'} generation prompt</button></div>
-    {prompt&&<textarea readOnly aria-label="AI generation prompt" value={generation} onFocus={event=>event.target.select()}/>}
-    <label>Upload a JSON file<input type="file" accept=".json,application/json" disabled={pending} onChange={async event=>{
-      const file=event.target.files?.[0];if(!file)return;
-      if(file.size>1024*1024){update('');setError('File exceeds the 1 MB limit.');return;}
-      try{update(await file.text());}catch(failure){setError(message(failure));}
-    }}/></label>
-    <label>Exercise JSON<textarea className="json" value={text} disabled={pending} spellCheck={false} onChange={event=>update(event.target.value)}/></label>
-    <div className="toolbar"><button disabled={pending||!text.trim()} onClick={()=>void run('validate')}>Validate and preview</button>
-      <button disabled={pending||!preview.length} onClick={()=>void run('save')}>Save drafts</button></div>
-    <ErrorMessage error={error}/>{notice&&<p role="status">{notice}</p>}
-    {preview.length>0&&<><label>Preview exercise<select value={selected} onChange={event=>setSelected(Number(event.target.value))}>
-      {preview.map((exercise,index)=><option key={exercise.id} value={index}>{exercise.title}</option>)}</select></label><Preview key={preview[selected].id} exercise={preview[selected]}/></>}
+  return <>
+    <h2>Import exercises</h2>
+    <section className={'import-source'+(dragging?' is-dragging':'')} aria-label="Exercise JSON source"
+      onDragOver={event=>{if(!event.dataTransfer.types.includes('Files'))return;event.preventDefault();setDragging(true);}}
+      onDragLeave={event=>{if(!event.currentTarget.contains(event.relatedTarget as Node|null))setDragging(false);}}
+      onDrop={event=>{if(!event.dataTransfer.files.length)return;event.preventDefault();setDragging(false);void loadFile(event.dataTransfer.files);}}>
+      <div className="dropzone-heading">
+        <UploadCloud size={24} aria-hidden="true"/>
+        <div><strong>Drop a JSON file here</strong><span>{fileName||'Or paste JSON below. Reading and Writing are detected automatically.'}</span></div>
+        <button className="secondary" disabled={saving||readingFile} onClick={()=>fileInput.current?.click()}>Pick JSON file</button>
+        <input ref={fileInput} type="file" accept=".json,application/json" hidden onChange={event=>{
+          void loadFile(event.target.files);
+          event.target.value='';
+        }}/>
+      </div>
+      <label htmlFor="exercise-json">Exercise JSON</label>
+      <textarea id="exercise-json" className="json" value={text} placeholder="Paste an exercise object or an array of exercises"
+        disabled={saving||readingFile} spellCheck={false} onChange={event=>update(event.target.value)}/>
+    </section>
+    <div className="import-status">
+      <div role="status">{readingFile?'Reading file…':checking?'Validating JSON…':preview.length?
+        'Ready to save · '+[readingCount?readingCount+' Reading':'',writingCount?writingCount+' Writing':''].filter(Boolean).join(' · '):
+        notice||(!text.trim()?'Add JSON to preview exercises.':'')}</div>
+      <button disabled={saving||readingFile||!preview.length} onClick={()=>void save()}>
+        {saving?'Saving…':preview.length===1?'Save 1 draft':preview.length?'Save '+preview.length+' drafts':'Save drafts'}
+      </button>
+    </div>
+    <ErrorMessage error={error||current?.error}/>
+    {preview.length>0&&<section className="import-preview" aria-label="Import preview"><div className="dropdown-field">
+      <label htmlFor="import-preview">Preview exercise</label>
+      <Dropdown id="import-preview" value={String(selected)} onChange={value=>setSelected(Number(value))}
+        options={preview.map((exercise,index)=>({value:String(index),label:labels[exercise.format]+' · '+exercise.title}))}/>
+    </div><Preview key={preview[selected].id} exercise={preview[selected]}/></section>}
+    <details className="import-templates">
+      <summary>JSON templates and generation prompts</summary>
+      <div className="template-tools">
+        <div className="dropdown-field"><label htmlFor="import-template">Template type</label>
+          <Dropdown id="import-template" value={generator} onChange={value=>setGenerator(value as typeof generator)}
+            options={[{value:'reading',label:'Reading'},{value:'writing',label:'Writing'}]}/>
+        </div>
+        <a className="button secondary" download={'clearprep-'+generator+'.json'} href={'data:application/json;charset=utf-8,'+encodeURIComponent(template)}>Download template</a>
+        <button className="secondary" onClick={async()=>{
+          try {await navigator.clipboard.writeText(generation);setTemplateNotice('Generation prompt copied.');}
+          catch {setPrompt(true);setTemplateNotice('Select and copy the generation prompt below.');}
+        }}>Copy prompt</button>
+        <button className="secondary" onClick={()=>setPrompt(!prompt)}>{prompt?'Hide':'View'} prompt</button>
+      </div>
+      {prompt&&<textarea readOnly aria-label="AI generation prompt" value={generation} onFocus={event=>event.target.select()}/>}
+      {templateNotice&&<p role="status">{templateNotice}</p>}
+    </details>
   </>;
 }
+
 type Detail={content:Exercise;version:number;status:string;published_version:number|null};
 function Edit({csrf}:{csrf:string}) {
   const {id}=useParams();

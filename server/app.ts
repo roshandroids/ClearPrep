@@ -74,7 +74,7 @@ export async function createApp(serveStatic=false) {
         await client.query('DELETE FROM admin_sessions WHERE expires_at<=NOW() OR token_hash=$1',[digest(request.cookies[cookieName]??'')]);
         await client.query("INSERT INTO admin_sessions VALUES($1,$2,$3,NOW()+INTERVAL '8 hours')",[digest(session),email,csrf]);
       });
-      reply.setCookie(cookieName,session,{httpOnly:true,secure:request.protocol==='https',sameSite:'strict',path:'/api/admin',maxAge:28800});
+      reply.setCookie(cookieName,session,{httpOnly:true,secure:process.env.COOKIE_SECURE==='true'||request.protocol==='https',sameSite:'strict',path:'/api/admin',maxAge:28800});
       return {csrf};
     });
     await admin.register(async secured=>{

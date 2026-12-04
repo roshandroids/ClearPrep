@@ -1,0 +1,46 @@
+{
+  "id": "neighbourhood",
+  "title": "Around the neighbourhood",
+  "tasks": [
+    {
+      "part": 1,
+      "prompt": "Your neighbour wants to start cycling to work but is nervous about traffic. Give practical advice for getting started."
+    },
+    {
+      "part": 2,
+      "prompt": "Talk about a time when you helped someone feel welcome in a new place."
+    },
+    {
+      "part": 3,
+      "prompt": "Describe the scene to a friend who cannot see it.",
+      "visualDescription": "At a library courtyard, two volunteers carry a folding table. A child reaches for a paper kite caught in a low branch. A librarian wheels a cart toward the entrance. Dark clouds gather above the courtyard."
+    },
+    {
+      "part": 4,
+      "prompt": "What will probably happen next? Explain the clues behind your predictions."
+    },
+    {
+      "part": 5,
+      "prompt": "Your residents’ group wants a venue for a skill-sharing day. Choose one venue to recommend.",
+      "options": [
+        "Library room: free, indoors, seats 30.",
+        "Park pavilion: $60, outdoors, seats 60.",
+        "Community hall: $120, has a kitchen, seats 80."
+      ],
+      "persuasionPrompt": "Your group prefers the alternative below. Speak to the organizer and explain why your choice works better."
+    },
+    {
+      "part": 6,
+      "prompt": "You promised to help a neighbour move, but your supervisor has asked you to cover the same shift. Speak to one of them and explain your decision."
+    },
+    {
+      "part": 7,
+      "prompt": "Should cities replace some street parking with protected bike lanes? Explain your opinion."
+    },
+    {
+      "part": 8,
+      "prompt": "Call a friend and describe the unusual item. Ask whether they would like to see it.",
+      "visualDescription": "At a yard sale you find a bicycle shaped like a giant yellow duck. Its handlebars look like wings and its bell makes a quacking sound."
+    }
+  ]
+}

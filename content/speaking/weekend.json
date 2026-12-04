@@ -1,0 +1,46 @@
+{
+  "id": "weekend",
+  "title": "Making weekend plans",
+  "tasks": [
+    {
+      "part": 1,
+      "prompt": "A friend wants to explore a nearby town without a car. Give advice on planning a day trip."
+    },
+    {
+      "part": 2,
+      "prompt": "Talk about a time a change of plans turned out better than you expected."
+    },
+    {
+      "part": 3,
+      "prompt": "Describe what is happening at the community market.",
+      "visualDescription": "At an outdoor market, a vendor stacks apples beside a tilted display. A shopper pushes a stroller toward a stand selling bread. A dog stands beside a fallen paper bag. One vendor is reaching up to secure a loose corner of a canopy."
+    },
+    {
+      "part": 4,
+      "prompt": "Predict what will happen next at the market. Explain which details support your predictions."
+    },
+    {
+      "part": 5,
+      "prompt": "Your friends want to take a weekend class together. Choose one class to recommend.",
+      "options": [
+        "Pottery: $45 per person, two hours, materials included.",
+        "Cooking: $65 per person, three hours, includes a meal.",
+        "Photography: free, outdoors, bring a phone or camera."
+      ],
+      "persuasionPrompt": "Your group prefers the alternative below. Speak to the organizer and explain why your choice works better."
+    },
+    {
+      "part": 6,
+      "prompt": "Two friends want to celebrate at different restaurants, and you agreed to make the booking. Explain your decision to one of them and suggest a compromise."
+    },
+    {
+      "part": 7,
+      "prompt": "Should public libraries lend tools and equipment as well as books? Explain your opinion."
+    },
+    {
+      "part": 8,
+      "prompt": "Describe the unusual object to a colleague by phone and explain why it caught your attention.",
+      "visualDescription": "In a shop window, a desk lamp looks like an upside-down umbrella. The handle is its base and tiny lights hang from each rib like raindrops."
+    }
+  ]
+}

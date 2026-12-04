@@ -1,11 +1,16 @@
-import {useCallback,useEffect,useRef,useState} from 'react';
+import {ArrowLeft,BookOpen,ChevronUp,ListChecks,PenLine,Timer} from 'lucide-react';
+import {Dropdown} from './dropdown';
+import {useCallback,useEffect,useId,useRef,useState} from 'react';
 import {Link,useParams,useSearchParams} from 'react-router-dom';
 import {labels,placeholderPattern,type Exercise,type PublicExercise,type Review} from '../shared/content';
 import {api,getAttempt,saveAttempt,useApi,type Attempt} from './api';
 
-export function Split({left,right,leftTitle,rightTitle}:{left:React.ReactNode;right:React.ReactNode;leftTitle:string;rightTitle:string}) {
-  return <><nav className="jump" aria-label="Practice panes"><a href="#source-pane">{leftTitle}</a><a href="#work-pane">{rightTitle}</a></nav>
-    <div className="split"><section aria-labelledby="source-pane" tabIndex={0}><h2 id="source-pane" tabIndex={-1}>{leftTitle}</h2>{left}</section>
+export function Split({left,right,leftTitle,rightTitle,reading=false}:{reading?:boolean;left:React.ReactNode;right:React.ReactNode;leftTitle:string;rightTitle:string}) {
+  return <><nav className="jump" aria-label="Practice panes">
+    <a href="#source-pane"><BookOpen size={17} aria-hidden="true"/>{leftTitle}</a>
+    <a href="#work-pane">{reading?<ListChecks size={17} aria-hidden="true"/>:<PenLine size={17} aria-hidden="true"/>}{rightTitle}</a>
+  </nav>
+    <div className={reading?'split reading-split':'split'}><section aria-labelledby="source-pane" tabIndex={0}><h2 id="source-pane" tabIndex={-1}>{leftTitle}</h2>{left}</section>
     <section aria-labelledby="work-pane" tabIndex={0}><h2 id="work-pane" tabIndex={-1}>{rightTitle}</h2>{right}</section></div></>;
 }
 type DisplayExercise=Exercise|PublicExercise;
@@ -17,35 +22,142 @@ export function TaskSource({exercise}:{exercise:DisplayExercise}) {
     : <div className="table-scroll" key={index}><table><thead><tr>{block.headers.map((header,i)=><th key={i} scope="col">{header}</th>)}</tr></thead>
         <tbody>{block.rows.map((row,i)=><tr key={i}>{row.map((cell,j)=><td key={j}>{cell}</td>)}</tr>)}</tbody></table></div>)}</>;
 }
-export function QuestionPane({exercise,answers={},onAnswer,review,disabled=false}:{exercise:Extract<DisplayExercise,{skill:'reading'}>;answers?:Record<string,string>;onAnswer:(id:string,value:string)=>void;review?:Review;disabled?:boolean}) {
-  const itemMap=new Map(exercise.items.map(item=>[item.id,item]));
-  return <>{exercise.groups.map((group,index)=>{
-    const matches=[...group.template.matchAll(placeholderPattern)];
-    let offset=0;
-    const parts=matches.map(match=>{
-      const before=group.template.slice(offset,match.index);
-      offset=match.index+match[0].length;
-      const item=itemMap.get(match[1])!;
-      const number=exercise.items.findIndex(candidate=>candidate.id===item.id)+1;
-      return <span key={item.id}>{before}<select aria-label={group.kind==='question'?'Question '+number+': '+group.template.replace(placeholderPattern,'').trim():'Reply blank '+number}
-        value={Object.hasOwn(answers,item.id)?answers[item.id]:''} disabled={disabled||!!review} onChange={event=>onAnswer(item.id,event.target.value)}>
-        <option value="">Choose an answer</option>{item.options.map(option=><option key={option.id} value={option.id}>{option.label}</option>)}</select></span>;
-    });
-    return <div className={'question '+group.kind} key={index}>{group.kind==='reply'&&<h3>Complete the reply</h3>}{parts}{group.template.slice(offset)}</div>;
-  })}
-  {review&&<ol className="review">{review.items.map(item=>{
-    const options=itemMap.get(item.id)?.options??[];
-    const correct=item.selected===item.correct;
-    return <li key={item.id} className={correct?'correct':'incorrect'}>
-      <strong>{correct?'Correct':item.selected?'Incorrect':'Unanswered'}</strong>
-      <div>Your answer: {options.find(option=>option.id===item.selected)?.label??'Unanswered'}</div>
-      <div>Correct answer: {options.find(option=>option.id===item.correct)?.label}</div><p>{item.explanation}</p></li>;
-  })}</ol>}</>;
+type ReadingExercise=Extract<DisplayExercise,{skill:'reading'}>;
+type ReadingState={prefix:string; exercise:ReadingExercise; answers:Record<string,string>; review?:Review; disabled?:boolean};
+
+function questionIds(exercise:ReadingExercise) {
+  return exercise.groups.flatMap(group=>Array.from(group.template.matchAll(placeholderPattern),match=>match[1]));
 }
+function questionTarget(prefix:string,id:string,review:boolean) {
+  return prefix+(review?'-review-':'-answer-')+id;
+}
+function ReadingProgress({prefix,exercise,answers,review,disabled,compact=false}:ReadingState&{compact?:boolean}) {
+  const orderedIds=questionIds(exercise);
+  const reviewMap=new Map(review?.items.map(item=>[item.id,item]));
+  const answered=orderedIds.filter(id=>Object.hasOwn(answers,id)&&answers[id]).length;
+  const disclosure=useRef<HTMLDetailsElement>(null);
+  const summary=useRef<HTMLElement>(null);
+  const progressLabel=review?review.score+' of '+orderedIds.length+' correct':answered+' of '+orderedIds.length+' answered';
+  const panel=<section className="reading-progress" aria-label="Reading progress">
+      <div className="reading-progress-summary" role="status">
+        <strong>{progressLabel}</strong>
+        <span>{orderedIds.length-answered} unanswered</span>
+      </div>
+      <progress aria-label={review?'Reading score':'Reading questions answered'} max={orderedIds.length}
+        value={review?review.score:answered}/>
+      <nav className="question-jump" aria-label={review?'Jump to an answer review':'Jump to a question'}>
+        {orderedIds.map((id,index)=>{
+          const result=reviewMap.get(id);
+          const state=result?.selected?(result.selected===result.correct?'correct':'incorrect'):
+            !review&&Object.hasOwn(answers,id)&&answers[id]?'answered':'unanswered';
+          return <button type="button" key={id} className={state}
+            disabled={disabled&&!review}
+            aria-label={'Question '+(index+1)+', '+state}
+            onClick={()=>{
+              if(disclosure.current) disclosure.current.open=false;
+              const target=document.getElementById(questionTarget(prefix,id,!!review));
+              target?.focus({preventScroll:true});
+              target?.scrollIntoView({block:'center'});
+            }}>{index+1}</button>;
+        })}
+      </nav>
+    </section>;
+  return compact?<details className="reading-tracker" ref={disclosure}
+    onBlur={event=>{
+      if(!event.currentTarget.contains(event.relatedTarget)) event.currentTarget.open=false;
+    }}
+    onKeyDown={event=>{
+      if(event.key==='Escape'&&event.currentTarget.open){
+        event.currentTarget.open=false;
+        summary.current?.focus();
+      }
+    }}>
+    <summary ref={summary} aria-label={progressLabel}>
+      <span role="status">{review?review.score:answered}/{orderedIds.length} <span className="tracker-caption">{review?'correct':'answered'}</span></span>
+      <ChevronUp size={15} aria-hidden="true"/>
+    </summary>
+    {panel}
+  </details>:panel;
+}
+
+function QuestionPane({prefix,exercise,answers,onAnswer,review,disabled}:ReadingState&{onAnswer:(id:string,value:string)=>void}) {
+  const orderedIds=questionIds(exercise);
+  const itemMap=new Map(exercise.items.map(item=>[item.id,item]));
+  const reviewMap=new Map(review?.items.map(item=>[item.id,item]));
+  return <>
+    {exercise.groups.map((group,index)=>{
+      const matches=[...group.template.matchAll(placeholderPattern)];
+      const reply=group.kind==='reply';
+      const [first]=matches;
+      const standalone=!reply&&!group.template.slice(first.index+first[0].length).trim();
+      const control=(id:string,inline:boolean)=>{
+        const item=itemMap.get(id)!;
+        const number=orderedIds.indexOf(id)+1;
+        const value=Object.hasOwn(answers,id)?answers[id]:'';
+        return <Dropdown id={questionTarget(prefix,id,false)}
+          label={reply?'Reply blank '+number:!standalone?group.template.replace(placeholderPattern,'').trim():undefined}
+          placeholder={inline?String(number):'Select answer'} clearLabel="Clear answer"
+          options={item.options.map(option=>({value:option.id,label:option.label}))}
+          value={value} disabled={disabled||!!review} onChange={answer=>onAnswer(id,answer)}/>;
+      };
+      if (standalone) {
+        const id=first[1];
+        return <div className="standalone-question" key={index}>
+          <span className="question-number" aria-hidden="true">{orderedIds.indexOf(id)+1}</span>
+          <label htmlFor={questionTarget(prefix,id,false)}>{group.template.slice(0,first.index).trim()}</label>
+          {control(id,false)}
+        </div>;
+      }
+      let offset=0;
+      const parts=matches.map(match=>{
+        const before=group.template.slice(offset,match.index);
+        offset=match.index+match[0].length;
+        return <span key={match[1]}>{before}{control(match[1],true)}</span>;
+      });
+      return <div className="reply" key={index}>
+        {reply&&<h3>Complete the reply</h3>}
+        <div className="reply-text">{parts}{group.template.slice(offset)}</div>
+      </div>;
+    })}
+    {review&&<ol className="review reading-review" aria-label="Answer review">{orderedIds.map((id,index)=>{
+      const item=reviewMap.get(id)!;
+      const options=itemMap.get(id)?.options??[];
+      const correct=item.selected===item.correct;
+      return <li key={id} id={questionTarget(prefix,id,true)} tabIndex={-1} className={correct?'correct':item.selected?'incorrect':'unanswered'}>
+        <div className="review-heading"><span>Question {index+1}</span>
+          <strong>{correct?'✓ Correct':item.selected?'× Incorrect':'– Unanswered'}</strong></div>
+        <div>Your answer: {options.find(option=>option.id===item.selected)?.label??'Unanswered'}</div>
+        <div>Correct answer: {options.find(option=>option.id===item.correct)?.label}</div><p>{item.explanation}</p>
+      </li>;
+    })}</ol>}
+  </>;
+}
+
 export function Preview({exercise}:{exercise:Exercise}) {
   const [answers,setAnswers]=useState<Record<string,string>>({});
-  return <Split leftTitle={exercise.skill==='reading'?'Passage':'Writing task'} rightTitle={exercise.skill==='reading'?'Questions':'Response'}
-    left={<TaskSource exercise={exercise}/>} right={exercise.skill==='reading'?<QuestionPane exercise={exercise} answers={answers} onAnswer={(id,value)=>setAnswers({...answers,[id]:value})}/>:<textarea aria-label="Practice response" placeholder="Write your response here"/>}/>;
+  const prefix=useId();
+  const reading=exercise.skill==='reading';
+  return <>{reading&&<ReadingProgress prefix={prefix} exercise={exercise} answers={answers}/>}<Split reading={reading} leftTitle={exercise.skill==='reading'?'Passage':'Writing task'} rightTitle={exercise.skill==='reading'?'Questions':'Response'}
+    left={<TaskSource exercise={exercise}/>} right={exercise.skill==='reading'?<QuestionPane prefix={prefix} exercise={exercise} answers={answers} onAnswer={(id,value)=>setAnswers({...answers,[id]:value})}/>:<textarea aria-label="Practice response" placeholder="Write your response here"/>}/></>;
+}
+function WritingResponse({exercise,value,readOnly,onChange}:{exercise:Extract<PublicExercise,{skill:'writing'}>;value:string;readOnly:boolean;onChange:(value:string)=>void}) {
+  const guidance=exercise.instructions.join(' ').match(/(\d+)\s*(?:[-–—]|to)\s*(\d+)\s+words?\b/i);
+  const [min,max]=guidance&&Number(guidance[1])<=Number(guidance[2])?[Number(guidance[1]),Number(guidance[2])]:[150,200];
+  const count=value.trim().split(/\s+/).filter(Boolean).length;
+  const inRange=count>=min&&count<=max;
+  const status=count<min?'Below target':count>max?'Above target':'In range';
+  const descriptionId=useId();
+  return <div className="writing-editor">
+    <div className="editor-meta" id={descriptionId}>
+      <span>Target {min}–{max} words</span>
+      <strong className={inRange?'word-count in-range':'word-count out-of-range'}>
+        {count} {count===1?'word':'words'} <span>· {status}</span>
+      </strong>
+    </div>
+    <textarea className="editor" aria-label="Your response" aria-describedby={descriptionId}
+      placeholder="Write your response here" value={value} readOnly={readOnly}
+      onChange={event=>onChange(event.target.value)}/>
+  </div>;
 }
 function initialAttempt(exercise:PublicExercise):Attempt {
   return {exercise,answers:{},response:'',deadline:null,updated:Date.now()};
@@ -61,6 +173,7 @@ export function ExercisePage({skill}:{skill:'reading'|'writing'}) {
   return <Practice key={exercise.id+'/'+exercise.version} exercise={exercise}/>;
 }
 function Practice({exercise}:{exercise:PublicExercise}) {
+  const prefix=useId();
   const [attempt,setAttempt]=useState(()=>getAttempt(exercise.id,exercise.version)??initialAttempt(exercise));
   const [clock,setClock]=useState(Date.now);
   const [error,setError]=useState('');
@@ -114,23 +227,46 @@ function Practice({exercise}:{exercise:PublicExercise}) {
     try {await navigator.clipboard.writeText(text);setNotice('Copied for practice feedback.');}
     catch {setFallback(text);setNotice('Select and copy the feedback packet below.');}
   };
+  const startTimer=()=>{
+    if(!exercise.minutes) return;
+    const now=Date.now();
+    setClock(now);
+    persist({...attempt,deadline:now+exercise.minutes*60000});
+  };
   const reading=exercise.skill==='reading';
-  const answered=Object.values(attempt.answers).filter(Boolean).length;
-  return <><Link className="back" to={reading?'/reading':'/writing'}>All {reading?'Reading sets':'Writing prompts'}</Link>
+  return <><Link className="back" to={reading?'/reading':'/writing'}><ArrowLeft size={17} aria-hidden="true"/>All {reading?'Reading sets':'Writing prompts'}</Link>
     <header className="exercise-heading"><div><p className="eyebrow">{labels[exercise.format]}</p><h1>{exercise.title}</h1></div></header>
-    <div className="toolbar">
-      {attempt.review?<><strong role="status">Score {attempt.review.score} / {attempt.review.total}</strong><button onClick={retry}>Retry</button></>:<>
-        <span className="timer">{remaining===null?'Untimed':expired?'Time expired':Math.floor(remaining/60)+':'+String(remaining%60).padStart(2,'0')}</span>
-        {remaining===null&&exercise.minutes&&<button className="secondary" disabled={pending} onClick={()=>{const now=Date.now();setClock(now);persist({...attempt,deadline:now+exercise.minutes!*60000});}}>Start {exercise.minutes}-min timer</button>}
-        {reading?<><span>{answered} / {exercise.items.length} answered</span><button disabled={pending} onClick={()=>void grade()}>{pending?'Grading…':'Submit answers'}</button></>
-          :<><span>{attempt.response.trim().split(/\s+/).filter(Boolean).length} words</span><button disabled={!attempt.response.trim()} onClick={()=>void copy()}>Copy for AI feedback</button></>}
-      </>}
-    </div>
+    {reading?<div className="reading-controls" role="group" aria-label="Reading exercise controls">
+      <ReadingProgress compact prefix={prefix} exercise={exercise} answers={attempt.answers}
+        review={attempt.review} disabled={pending||expired}/>
+      <div className="reading-actions">
+        {attempt.review?<button onClick={retry}>Retry</button>:<>
+          {remaining===null&&exercise.minutes?
+            <button className="reading-timer-button" disabled={pending} aria-label={'Start '+exercise.minutes+'-min timer'}
+              onClick={startTimer}>
+              <Timer size={16} aria-hidden="true"/><span>Start timer</span>
+            </button>:
+            <span className="timer reading-timer-status"><Timer size={16} aria-hidden="true"/>
+              {remaining===null?'Untimed':expired?'Time expired':Math.floor(remaining/60)+':'+String(remaining%60).padStart(2,'0')}
+            </span>}
+          <button aria-label={pending?'Grading answers':'Submit answers'} disabled={pending} onClick={()=>void grade()}>
+            {pending?'Grading…':'Submit'}
+          </button>
+        </>}
+      </div>
+    </div>:<div className="writing-actions">
+      {remaining===null?exercise.minutes&&<button className="secondary" onClick={startTimer}>
+        <Timer size={17} aria-hidden="true"/> Start {exercise.minutes}-minute timer
+      </button>:<span className="timer writing-time"><Timer size={17} aria-hidden="true"/>
+        {expired?'Time is up':Math.floor(remaining/60)+':'+String(remaining%60).padStart(2,'0')+' remaining'}
+      </span>}
+      <button disabled={!attempt.response.trim()} onClick={()=>void copy()}>Copy for AI feedback</button>
+    </div>}
     {error&&<p className="error" role="alert">{error}</p>}{notice&&<p role="status">{notice}</p>}
     {fallback&&<textarea readOnly autoFocus aria-label="Copyable AI feedback packet" value={fallback} onFocus={event=>event.target.select()}/>}
-    <Split leftTitle={reading?'Passage':'Writing task'} rightTitle={reading?'Questions':'Your response'} left={<TaskSource exercise={exercise}/>}
-      right={reading?<QuestionPane exercise={exercise} answers={attempt.answers} review={attempt.review} disabled={pending||expired}
+    <Split reading={reading} leftTitle={reading?'Passage':'Writing task'} rightTitle={reading?'Questions':'Your response'} left={<TaskSource exercise={exercise}/>}
+      right={reading?<QuestionPane prefix={prefix} exercise={exercise} answers={attempt.answers} review={attempt.review} disabled={pending||expired}
         onAnswer={(id,value)=>{const answers={...attempt.answers};if(value)answers[id]=value;else delete answers[id];persist({...attempt,answers});}}/>
-      :<textarea className="editor" aria-label="Your response" placeholder="Write your response here" value={attempt.response} readOnly={expired} onChange={event=>persist({...attempt,response:event.target.value})}/>}/>
+      :<WritingResponse exercise={exercise} value={attempt.response} readOnly={expired} onChange={response=>persist({...attempt,response})}/>}/>
   </>;
 }
