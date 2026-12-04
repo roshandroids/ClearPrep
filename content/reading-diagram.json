@@ -1,141 +1,3302 @@
 [
-{"schemaVersion":1,"id":"claude-diagram-01","skill":"reading","format":"diagram","title":"Fall recreation class schedule","minutes":9,
-"blocks":[
-{"type":"paragraph","text":"Fall registration opens Monday, August 25, at 9 a.m. Classes begin the week of Monday, September 8. Residents who register during the first week receive 15% off the listed fees. A class with fewer than six registrants is cancelled five days before its first meeting. Refunds are issued within ten days of a request."},
-{"type":"table","headers":["Class","Day","Time","Room","Fee"],"rows":[
-["Beginner pottery","Monday","6:00–8:00 p.m.","Studio 1","$120"],
-["Yoga for beginners","Tuesday","7:00–8:00 p.m.","Gym B","$60"],
-["Intro to coding","Wednesday","6:30–8:30 p.m.","Lab 2","$150"],
-["Watercolour painting","Thursday","1:00–3:00 p.m.","Studio 1","$100"],
-["Seniors’ swim","Friday","10:00–11:00 a.m.","Pool","$40"],
-["Family cooking","Saturday","10:00 a.m.–12:00 p.m.","Kitchen","$80"]]}],
-"groups":[
-{"kind":"question","template":"Which class is held in the same room as Beginner pottery? {q1}"},
-{"kind":"question","template":"Which class has the lowest fee? {q2}"},
-{"kind":"question","template":"A resident registers for Intro to coding in the first week. How much does the resident pay? {q3}"},
-{"kind":"question","template":"Which weekday evening class costs the least? {q4}"},
-{"kind":"question","template":"If too few people register for Beginner pottery, on what date would it be cancelled? {q5}"},
-{"kind":"question","template":"How many classes are held in Studio 1? {q6}"},
-{"kind":"question","template":"When are refunds issued? {q7}"},
-{"kind":"question","template":"A resident registers for Beginner pottery and Yoga for beginners in the first week. What is the total cost? {q8}"}],
-"items":[
-{"id":"q1","options":[{"id":"a","label":"Yoga for beginners"},{"id":"b","label":"Intro to coding"},{"id":"c","label":"Watercolour painting"},{"id":"d","label":"Family cooking"}],"correctOptionId":"c","explanation":"Both Beginner pottery and Watercolour painting are held in Studio 1."},
-{"id":"q2","options":[{"id":"a","label":"Yoga for beginners"},{"id":"b","label":"Family cooking"},{"id":"c","label":"Watercolour painting"},{"id":"d","label":"Seniors’ swim"}],"correctOptionId":"d","explanation":"Seniors’ swim costs $40, less than every other class."},
-{"id":"q3","options":[{"id":"a","label":"$127.50"},{"id":"b","label":"$135.00"},{"id":"c","label":"$150.00"},{"id":"d","label":"$142.50"}],"correctOptionId":"a","explanation":"The fee is $150, and first-week registrants get 15% off: 150 × 0.85 = $127.50."},
-{"id":"q4","options":[{"id":"a","label":"Intro to coding"},{"id":"b","label":"Yoga for beginners"},{"id":"c","label":"Beginner pottery"},{"id":"d","label":"Family cooking"}],"correctOptionId":"b","explanation":"The weekday evening classes are pottery ($120), yoga ($60) and coding ($150). Yoga is cheapest. Family cooking is on Saturday morning."},
-{"id":"q5","options":[{"id":"a","label":"Monday, August 25"},{"id":"b","label":"Friday, September 5"},{"id":"c","label":"Wednesday, September 3"},{"id":"d","label":"Monday, September 8"}],"correctOptionId":"c","explanation":"Pottery meets on Mondays and classes begin the week of September 8, so the first meeting is Monday, September 8. Five days earlier is Wednesday, September 3."},
-{"id":"q6","options":[{"id":"a","label":"One"},{"id":"b","label":"Three"},{"id":"c","label":"Four"},{"id":"d","label":"Two"}],"correctOptionId":"d","explanation":"Beginner pottery and Watercolour painting are the two classes in Studio 1."},
-{"id":"q7","options":[{"id":"a","label":"Within five days of a request"},{"id":"b","label":"Within ten days of a request"},{"id":"c","label":"Only before September 8"},{"id":"d","label":"On the first day of class"}],"correctOptionId":"b","explanation":"The notice says refunds are issued within ten days of a request."},
-{"id":"q8","options":[{"id":"a","label":"$180.00"},{"id":"b","label":"$165.00"},{"id":"c","label":"$144.00"},{"id":"d","label":"$153.00"}],"correctOptionId":"d","explanation":"Pottery ($120) plus yoga ($60) is $180. With 15% off, 180 × 0.85 = $153."}
-]},
-{"schemaVersion":1,"id":"claude-diagram-02","skill":"reading","format":"diagram","title":"Route 22 bus timetable","minutes":9,
-"blocks":[
-{"type":"paragraph","text":"Route 22 runs between Millbrook Station and Lakeshore Mall on weekdays only. There is no service on weekends or statutory holidays. Fares: adults $3.25, students and seniors $2.00, children under 6 ride free. A paid fare includes a transfer that is valid for 90 minutes."},
-{"type":"table","headers":["Stop","Trip 1","Trip 2","Trip 3","Trip 4"],"rows":[
-["Millbrook Station","7:10 a.m.","8:40 a.m.","4:10 p.m.","5:40 p.m."],
-["Fairview Library","7:22 a.m.","8:52 a.m.","4:24 p.m.","5:54 p.m."],
-["Oakridge High School","7:31 a.m.","9:01 a.m.","4:33 p.m.","6:03 p.m."],
-["City Hall","7:45 a.m.","9:15 a.m.","4:47 p.m.","6:17 p.m."],
-["Lakeshore Mall","8:00 a.m.","9:30 a.m.","5:02 p.m.","6:32 p.m."]]}],
-"groups":[
-{"kind":"question","template":"How long does Trip 1 take from Millbrook Station to Lakeshore Mall? {q1}"},
-{"kind":"question","template":"A student boards Trip 3 at Fairview Library. When does the bus reach City Hall? {q2}"},
-{"kind":"question","template":"What is the total fare for two adults and a four-year-old child? {q3}"},
-{"kind":"question","template":"How much time passes between the Trip 1 and Trip 2 departures from Millbrook Station? {q4}"},
-{"kind":"question","template":"Aisha must be at Lakeshore Mall by 9:45 a.m. What is the latest trip she can take from Millbrook Station? {q5}"},
-{"kind":"question","template":"Ben pays his fare at Fairview Library at 8:52 a.m. Until what time is his transfer valid? {q6}"},
-{"kind":"question","template":"How long does the bus take to travel from Oakridge High School to City Hall? {q7}"},
-{"kind":"question","template":"On which day would Route 22 not run? {q8}"}],
-"items":[
-{"id":"q1","options":[{"id":"a","label":"40 minutes"},{"id":"b","label":"45 minutes"},{"id":"c","label":"50 minutes"},{"id":"d","label":"55 minutes"}],"correctOptionId":"c","explanation":"Trip 1 leaves at 7:10 a.m. and arrives at 8:00 a.m., which is 50 minutes."},
-{"id":"q2","options":[{"id":"a","label":"4:33 p.m."},{"id":"b","label":"4:47 p.m."},{"id":"c","label":"5:02 p.m."},{"id":"d","label":"4:24 p.m."}],"correctOptionId":"b","explanation":"Trip 3 reaches City Hall at 4:47 p.m. The student’s fare does not change the timetable."},
-{"id":"q3","options":[{"id":"a","label":"$9.75"},{"id":"b","label":"$8.50"},{"id":"c","label":"$5.25"},{"id":"d","label":"$6.50"}],"correctOptionId":"d","explanation":"Two adults pay 2 × $3.25 = $6.50. Children under 6 ride free."},
-{"id":"q4","options":[{"id":"a","label":"1 hour 30 minutes"},{"id":"b","label":"1 hour"},{"id":"c","label":"2 hours"},{"id":"d","label":"1 hour 45 minutes"}],"correctOptionId":"a","explanation":"Trip 1 leaves at 7:10 a.m. and Trip 2 at 8:40 a.m., a gap of 1 hour 30 minutes."},
-{"id":"q5","options":[{"id":"a","label":"Trip 1"},{"id":"b","label":"Trip 2"},{"id":"c","label":"Trip 3"},{"id":"d","label":"Trip 4"}],"correctOptionId":"b","explanation":"Trip 2 reaches Lakeshore Mall at 9:30 a.m. Trip 3 arrives at 5:02 p.m., too late. Trip 1 is earlier, but Trip 2 is the latest that works."},
-{"id":"q6","options":[{"id":"a","label":"9:52 a.m."},{"id":"b","label":"10:52 a.m."},{"id":"c","label":"10:22 a.m."},{"id":"d","label":"9:22 a.m."}],"correctOptionId":"c","explanation":"A transfer is valid for 90 minutes. 8:52 a.m. plus 90 minutes is 10:22 a.m."},
-{"id":"q7","options":[{"id":"a","label":"12 minutes"},{"id":"b","label":"10 minutes"},{"id":"c","label":"16 minutes"},{"id":"d","label":"14 minutes"}],"correctOptionId":"d","explanation":"On Trip 1, the bus is at Oakridge at 7:31 a.m. and City Hall at 7:45 a.m., which is 14 minutes."},
-{"id":"q8","options":[{"id":"a","label":"Saturday"},{"id":"b","label":"Tuesday"},{"id":"c","label":"Thursday"},{"id":"d","label":"Friday"}],"correctOptionId":"a","explanation":"Route 22 runs on weekdays only, so there is no service on Saturday."}
-]},
-{"schemaVersion":1,"id":"claude-diagram-03","skill":"reading","format":"diagram","title":"Self-storage rates and rules","minutes":9,
-"blocks":[
-{"type":"paragraph","text":"A one-time $25 administration fee applies to every new rental. Insurance costs $8 a month and is required only for climate-controlled units. If you prepay six months, the sixth month is free. The facility is open from 6 a.m. to 10 p.m. every day. A $15 late charge is added when a payment is more than 10 days overdue."},
-{"type":"table","headers":["Unit size","Dimensions (feet)","Monthly rate","Climate-controlled"],"rows":[
-["Small","5 × 5","$45","No"],
-["Medium","5 × 10","$75","Yes"],
-["Large","10 × 10","$120","Yes"],
-["Extra large","10 × 20","$190","No"]]}],
-"groups":[
-{"kind":"question","template":"Which two unit sizes are climate-controlled? {q1}"},
-{"kind":"question","template":"What is the total for the first month of a Medium unit, including all required charges? {q2}"},
-{"kind":"question","template":"What is the total for the first month of a Small unit, including all required charges? {q3}"},
-{"kind":"question","template":"What is the rent for a Large unit if the customer prepays six months? (Do not include fees.) {q4}"},
-{"kind":"question","template":"How much floor space does an Extra large unit provide? {q5}"},
-{"kind":"question","template":"Which unit has exactly twice the floor space of a Small unit? {q6}"},
-{"kind":"question","template":"When can customers use the facility? {q7}"},
-{"kind":"question","template":"When is the $15 late charge added? {q8}"}],
-"items":[
-{"id":"q1","options":[{"id":"a","label":"Small and Medium"},{"id":"b","label":"Large and Extra large"},{"id":"c","label":"Small and Extra large"},{"id":"d","label":"Medium and Large"}],"correctOptionId":"d","explanation":"The table marks only the Medium and Large units as climate-controlled."},
-{"id":"q2","options":[{"id":"a","label":"$100"},{"id":"b","label":"$83"},{"id":"c","label":"$108"},{"id":"d","label":"$98"}],"correctOptionId":"c","explanation":"Medium rent $75 + $25 administration fee + $8 insurance (required because the unit is climate-controlled) = $108."},
-{"id":"q3","options":[{"id":"a","label":"$70"},{"id":"b","label":"$78"},{"id":"c","label":"$53"},{"id":"d","label":"$45"}],"correctOptionId":"a","explanation":"Small rent $45 + $25 administration fee = $70. Insurance is not required for a unit that is not climate-controlled."},
-{"id":"q4","options":[{"id":"a","label":"$720"},{"id":"b","label":"$600"},{"id":"c","label":"$660"},{"id":"d","label":"$540"}],"correctOptionId":"b","explanation":"With six months prepaid, the sixth month is free, so the customer pays for five months: 5 × $120 = $600."},
-{"id":"q5","options":[{"id":"a","label":"100 square feet"},{"id":"b","label":"150 square feet"},{"id":"c","label":"200 square feet"},{"id":"d","label":"300 square feet"}],"correctOptionId":"c","explanation":"The Extra large unit is 10 × 20 feet, which is 200 square feet."},
-{"id":"q6","options":[{"id":"a","label":"Medium"},{"id":"b","label":"Large"},{"id":"c","label":"Extra large"},{"id":"d","label":"None of the units"}],"correctOptionId":"a","explanation":"A Small unit is 5 × 5 = 25 square feet. The Medium unit is 5 × 10 = 50 square feet, which is twice as much."},
-{"id":"q7","options":[{"id":"a","label":"24 hours a day"},{"id":"b","label":"6 a.m. to 10 p.m., every day"},{"id":"c","label":"8 a.m. to 6 p.m., weekdays"},{"id":"d","label":"6 a.m. to 10 p.m., weekdays only"}],"correctOptionId":"b","explanation":"The notice says the facility is open from 6 a.m. to 10 p.m. every day."},
-{"id":"q8","options":[{"id":"a","label":"When the unit is used after 10 p.m."},{"id":"b","label":"When insurance is not paid"},{"id":"c","label":"When the administration fee is unpaid"},{"id":"d","label":"When a payment is more than 10 days overdue"}],"correctOptionId":"d","explanation":"The $15 late charge is added when a payment is more than 10 days overdue."}
-]},
-{"schemaVersion":1,"id":"claude-diagram-04","skill":"reading","format":"diagram","title":"Conference program","minutes":9,
-"blocks":[
-{"type":"paragraph","text":"Registration is in the lobby from 8:00 to 8:45 a.m. Lunch is served from 12:30 to 1:00 p.m., and no sessions are scheduled during lunch. Attendees may move between rooms from one session to the next."},
-{"type":"table","headers":["Time","Room A","Room B","Room C"],"rows":[
-["9:00–10:00 a.m.","Keynote: Future of Transit","—","—"],
-["10:15–11:15 a.m.","Budgeting for small projects","Writing clear reports","Data-visualization basics"],
-["11:30 a.m.–12:30 p.m.","Public engagement tips","Budgeting for small projects (repeat)","Using spreadsheets"],
-["1:00–2:00 p.m.","Managing remote teams","Data-visualization basics (repeat)","Panel: Careers in planning"],
-["2:15–3:15 p.m.","Writing clear reports (repeat)","—","Closing remarks and prizes"]]}],
-"groups":[
-{"kind":"question","template":"When does registration end? {q1}"},
-{"kind":"question","template":"Mina missed Data-visualization basics at 10:15 a.m. When and where can she attend the repeat? {q2}"},
-{"kind":"question","template":"How many sessions in the program are repeats of an earlier session? {q3}"},
-{"kind":"question","template":"How long is the break between the last morning session and the first afternoon session? {q4}"},
-{"kind":"question","template":"Priya wants to attend both Budgeting for small projects and Writing clear reports. Which plan works without a time conflict? {q5}"},
-{"kind":"question","template":"Where will Closing remarks and prizes take place? {q6}"},
-{"kind":"question","template":"Which of these sessions is offered only once? {q7}"},
-{"kind":"question","template":"Where and when should attendees register? {q8}"}],
-"items":[
-{"id":"q1","options":[{"id":"a","label":"8:00 a.m."},{"id":"b","label":"9:00 a.m."},{"id":"c","label":"8:45 a.m."},{"id":"d","label":"8:30 a.m."}],"correctOptionId":"c","explanation":"Registration runs from 8:00 to 8:45 a.m."},
-{"id":"q2","options":[{"id":"a","label":"Room B at 1:00 p.m."},{"id":"b","label":"Room A at 1:00 p.m."},{"id":"c","label":"Room C at 11:30 a.m."},{"id":"d","label":"Room B at 11:30 a.m."}],"correctOptionId":"a","explanation":"The repeat of Data-visualization basics is in Room B from 1:00 to 2:00 p.m."},
-{"id":"q3","options":[{"id":"a","label":"Two"},{"id":"b","label":"Three"},{"id":"c","label":"Four"},{"id":"d","label":"Five"}],"correctOptionId":"b","explanation":"Three sessions are marked as repeats: Budgeting for small projects, Data-visualization basics and Writing clear reports."},
-{"id":"q4","options":[{"id":"a","label":"45 minutes"},{"id":"b","label":"15 minutes"},{"id":"c","label":"60 minutes"},{"id":"d","label":"30 minutes"}],"correctOptionId":"d","explanation":"The last morning session ends at 12:30 p.m. and the first afternoon session starts at 1:00 p.m., a 30-minute break."},
-{"id":"q5","options":[{"id":"a","label":"Budgeting at 10:15 in Room A, then Writing at 10:15 in Room B"},{"id":"b","label":"Budgeting at 11:30 in Room A, then Writing at 10:15 in Room C"},{"id":"c","label":"Writing at 10:15 in Room B, then Budgeting at 11:30 in Room B"},{"id":"d","label":"Writing at 2:15 in Room B, then Budgeting at 11:30 in Room A"}],"correctOptionId":"c","explanation":"Writing clear reports is in Room B at 10:15, and Budgeting is repeated in Room B at 11:30, so there is no overlap. The other plans use sessions that overlap or that do not exist in the room and time given."},
-{"id":"q6","options":[{"id":"a","label":"Room C"},{"id":"b","label":"Room A"},{"id":"c","label":"Room B"},{"id":"d","label":"The lobby"}],"correctOptionId":"a","explanation":"Closing remarks and prizes is listed in Room C from 2:15 to 3:15 p.m."},
-{"id":"q7","options":[{"id":"a","label":"Budgeting for small projects"},{"id":"b","label":"Data-visualization basics"},{"id":"c","label":"Writing clear reports"},{"id":"d","label":"Managing remote teams"}],"correctOptionId":"d","explanation":"Managing remote teams appears once, at 1:00 p.m. in Room A. The other three each have a repeat."},
-{"id":"q8","options":[{"id":"a","label":"In Room A, from 9:00 to 10:00 a.m."},{"id":"b","label":"In the lobby, from 8:00 to 8:45 a.m."},{"id":"c","label":"In Room C, from 8:00 to 8:45 a.m."},{"id":"d","label":"In the lobby, from 8:30 to 9:30 a.m."}],"correctOptionId":"b","explanation":"Registration is in the lobby from 8:00 to 8:45 a.m."}
-]},
-{"schemaVersion":1,"id":"claude-diagram-05","skill":"reading","format":"diagram","title":"Wireless plan comparison","minutes":9,
-"blocks":[
-{"type":"paragraph","text":"All prices are in Canadian dollars and do not include 13% tax unless stated. Students receive $5 off any plan each month with valid ID. There is no contract. Data resets on the billing date, and unused data does not carry over. Overage is charged for each extra GB used beyond the plan’s monthly data."},
-{"type":"table","headers":["Plan","Data per month","Price per month","Overage per extra GB","International texting"],"rows":[
-["Lite","5 GB","$25","$10","No"],
-["Standard","15 GB","$40","$8","Yes"],
-["Plus","30 GB","$55","$5","Yes"],
-["Max","Unlimited","$75","—","Yes"]]}],
-"groups":[
-{"kind":"question","template":"Which is the cheapest plan that includes international texting? {q1}"},
-{"kind":"question","template":"How much does a student pay each month for the Plus plan, before tax? {q2}"},
-{"kind":"question","template":"A customer who is not a student chooses Lite. What is the monthly price including 13% tax? {q3}"},
-{"kind":"question","template":"A customer on Standard uses 18 GB in a month. What is the total before tax? {q4}"},
-{"kind":"question","template":"Which plan never charges for extra data? {q5}"},
-{"kind":"question","template":"How much more does Plus cost than Lite over a full year, before tax and discounts? {q6}"},
-{"kind":"question","template":"What happens to unused data at the end of the billing period? {q7}"},
-{"kind":"question","template":"Which customer would pay less on Plus than on Standard? {q8}"}],
-"items":[
-{"id":"q1","options":[{"id":"a","label":"Lite"},{"id":"b","label":"Standard"},{"id":"c","label":"Plus"},{"id":"d","label":"Max"}],"correctOptionId":"b","explanation":"Lite has no international texting. Standard is the cheapest plan that includes it, at $40."},
-{"id":"q2","options":[{"id":"a","label":"$55"},{"id":"b","label":"$45"},{"id":"c","label":"$40"},{"id":"d","label":"$50"}],"correctOptionId":"d","explanation":"Plus costs $55, and students get $5 off, so the price is $50 before tax."},
-{"id":"q3","options":[{"id":"a","label":"$25.13"},{"id":"b","label":"$30.00"},{"id":"c","label":"$28.25"},{"id":"d","label":"$26.50"}],"correctOptionId":"c","explanation":"Lite is $25. With 13% tax, 25 × 1.13 = $28.25."},
-{"id":"q4","options":[{"id":"a","label":"$64"},{"id":"b","label":"$48"},{"id":"c","label":"$58"},{"id":"d","label":"$72"}],"correctOptionId":"a","explanation":"Standard includes 15 GB, so 3 GB is extra. Overage is 3 × $8 = $24, and $40 + $24 = $64."},
-{"id":"q5","options":[{"id":"a","label":"Lite"},{"id":"b","label":"Standard"},{"id":"c","label":"Plus"},{"id":"d","label":"Max"}],"correctOptionId":"d","explanation":"Max has unlimited data, so it has no overage charge."},
-{"id":"q6","options":[{"id":"a","label":"$30"},{"id":"b","label":"$360"},{"id":"c","label":"$720"},{"id":"d","label":"$660"}],"correctOptionId":"b","explanation":"Plus is $30 a month more than Lite ($55 − $25). Over 12 months, 12 × $30 = $360."},
-{"id":"q7","options":[{"id":"a","label":"It carries over to the next month"},{"id":"b","label":"It is refunded as account credit"},{"id":"c","label":"It is lost on the billing date"},{"id":"d","label":"It is converted to international texts"}],"correctOptionId":"c","explanation":"Data resets on the billing date, and unused data does not carry over."},
-{"id":"q8","options":[{"id":"a","label":"Someone who uses 20 GB a month"},{"id":"b","label":"Someone who uses 15 GB a month"},{"id":"c","label":"Someone who uses 10 GB a month"},{"id":"d","label":"Someone who uses 3 GB a month"}],"correctOptionId":"a","explanation":"At 20 GB, Standard costs $40 + 5 × $8 = $80, while Plus costs $55. At 15 GB or less, Standard costs $40, which is less than $55."}
-]}
+  {
+    "schemaVersion": 1,
+    "id": "claude-diagram-01",
+    "skill": "reading",
+    "format": "diagram",
+    "title": "Fall recreation class schedule",
+    "minutes": 9,
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Fall registration opens Monday, August 25, at 9 a.m. Classes begin the week of Monday, September 8. Residents who register during the first week receive 15% off the listed fees. A class with fewer than six registrants is cancelled five days before its first meeting. Refunds are issued within ten days of a request."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Class",
+          "Day",
+          "Time",
+          "Room",
+          "Fee"
+        ],
+        "rows": [
+          [
+            "Beginner pottery",
+            "Monday",
+            "6:00–8:00 p.m.",
+            "Studio 1",
+            "$120"
+          ],
+          [
+            "Yoga for beginners",
+            "Tuesday",
+            "7:00–8:00 p.m.",
+            "Gym B",
+            "$60"
+          ],
+          [
+            "Intro to coding",
+            "Wednesday",
+            "6:30–8:30 p.m.",
+            "Lab 2",
+            "$150"
+          ],
+          [
+            "Watercolour painting",
+            "Thursday",
+            "1:00–3:00 p.m.",
+            "Studio 1",
+            "$100"
+          ],
+          [
+            "Seniors’ swim",
+            "Friday",
+            "10:00–11:00 a.m.",
+            "Pool",
+            "$40"
+          ],
+          [
+            "Family cooking",
+            "Saturday",
+            "10:00 a.m.–12:00 p.m.",
+            "Kitchen",
+            "$80"
+          ]
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "kind": "question",
+        "template": "Which class is held in the same room as Beginner pottery? {q1}"
+      },
+      {
+        "kind": "question",
+        "template": "Which class has the lowest fee? {q2}"
+      },
+      {
+        "kind": "question",
+        "template": "A resident registers for Intro to coding in the first week. How much does the resident pay? {q3}"
+      },
+      {
+        "kind": "question",
+        "template": "Which weekday evening class costs the least? {q4}"
+      },
+      {
+        "kind": "question",
+        "template": "If too few people register for Beginner pottery, on what date would it be cancelled? {q5}"
+      },
+      {
+        "kind": "question",
+        "template": "How many classes are held in Studio 1? {q6}"
+      },
+      {
+        "kind": "question",
+        "template": "When are refunds issued? {q7}"
+      },
+      {
+        "kind": "question",
+        "template": "A resident registers for Beginner pottery and Yoga for beginners in the first week. What is the total cost? {q8}"
+      }
+    ],
+    "items": [
+      {
+        "id": "q1",
+        "options": [
+          {
+            "id": "a",
+            "label": "Yoga for beginners"
+          },
+          {
+            "id": "b",
+            "label": "Intro to coding"
+          },
+          {
+            "id": "c",
+            "label": "Watercolour painting"
+          },
+          {
+            "id": "d",
+            "label": "Family cooking"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "Both Beginner pottery and Watercolour painting are held in Studio 1."
+      },
+      {
+        "id": "q2",
+        "options": [
+          {
+            "id": "a",
+            "label": "Yoga for beginners"
+          },
+          {
+            "id": "b",
+            "label": "Family cooking"
+          },
+          {
+            "id": "c",
+            "label": "Watercolour painting"
+          },
+          {
+            "id": "d",
+            "label": "Seniors’ swim"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "Seniors’ swim costs $40, less than every other class."
+      },
+      {
+        "id": "q3",
+        "options": [
+          {
+            "id": "a",
+            "label": "$127.50"
+          },
+          {
+            "id": "b",
+            "label": "$135.00"
+          },
+          {
+            "id": "c",
+            "label": "$150.00"
+          },
+          {
+            "id": "d",
+            "label": "$142.50"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "The fee is $150, and first-week registrants get 15% off: 150 × 0.85 = $127.50."
+      },
+      {
+        "id": "q4",
+        "options": [
+          {
+            "id": "a",
+            "label": "Intro to coding"
+          },
+          {
+            "id": "b",
+            "label": "Yoga for beginners"
+          },
+          {
+            "id": "c",
+            "label": "Beginner pottery"
+          },
+          {
+            "id": "d",
+            "label": "Family cooking"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "The weekday evening classes are pottery ($120), yoga ($60) and coding ($150). Yoga is cheapest. Family cooking is on Saturday morning."
+      },
+      {
+        "id": "q5",
+        "options": [
+          {
+            "id": "a",
+            "label": "Monday, August 25"
+          },
+          {
+            "id": "b",
+            "label": "Friday, September 5"
+          },
+          {
+            "id": "c",
+            "label": "Wednesday, September 3"
+          },
+          {
+            "id": "d",
+            "label": "Monday, September 8"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "Pottery meets on Mondays and classes begin the week of September 8, so the first meeting is Monday, September 8. Five days earlier is Wednesday, September 3."
+      },
+      {
+        "id": "q6",
+        "options": [
+          {
+            "id": "a",
+            "label": "One"
+          },
+          {
+            "id": "b",
+            "label": "Three"
+          },
+          {
+            "id": "c",
+            "label": "Four"
+          },
+          {
+            "id": "d",
+            "label": "Two"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "Beginner pottery and Watercolour painting are the two classes in Studio 1."
+      },
+      {
+        "id": "q7",
+        "options": [
+          {
+            "id": "a",
+            "label": "Within five days of a request"
+          },
+          {
+            "id": "b",
+            "label": "Within ten days of a request"
+          },
+          {
+            "id": "c",
+            "label": "Only before September 8"
+          },
+          {
+            "id": "d",
+            "label": "On the first day of class"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "The notice says refunds are issued within ten days of a request."
+      },
+      {
+        "id": "q8",
+        "options": [
+          {
+            "id": "a",
+            "label": "$180.00"
+          },
+          {
+            "id": "b",
+            "label": "$165.00"
+          },
+          {
+            "id": "c",
+            "label": "$144.00"
+          },
+          {
+            "id": "d",
+            "label": "$153.00"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "Pottery ($120) plus yoga ($60) is $180. With 15% off, 180 × 0.85 = $153."
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-diagram-02",
+    "skill": "reading",
+    "format": "diagram",
+    "title": "Route 22 bus timetable",
+    "minutes": 9,
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Route 22 runs between Millbrook Station and Lakeshore Mall on weekdays only. There is no service on weekends or statutory holidays. Fares: adults $3.25, students and seniors $2.00, children under 6 ride free. A paid fare includes a transfer that is valid for 90 minutes."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Stop",
+          "Trip 1",
+          "Trip 2",
+          "Trip 3",
+          "Trip 4"
+        ],
+        "rows": [
+          [
+            "Millbrook Station",
+            "7:10 a.m.",
+            "8:40 a.m.",
+            "4:10 p.m.",
+            "5:40 p.m."
+          ],
+          [
+            "Fairview Library",
+            "7:22 a.m.",
+            "8:52 a.m.",
+            "4:24 p.m.",
+            "5:54 p.m."
+          ],
+          [
+            "Oakridge High School",
+            "7:31 a.m.",
+            "9:01 a.m.",
+            "4:33 p.m.",
+            "6:03 p.m."
+          ],
+          [
+            "City Hall",
+            "7:45 a.m.",
+            "9:15 a.m.",
+            "4:47 p.m.",
+            "6:17 p.m."
+          ],
+          [
+            "Lakeshore Mall",
+            "8:00 a.m.",
+            "9:30 a.m.",
+            "5:02 p.m.",
+            "6:32 p.m."
+          ]
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "kind": "question",
+        "template": "How long does Trip 1 take from Millbrook Station to Lakeshore Mall? {q1}"
+      },
+      {
+        "kind": "question",
+        "template": "A student boards Trip 3 at Fairview Library. When does the bus reach City Hall? {q2}"
+      },
+      {
+        "kind": "question",
+        "template": "What is the total fare for two adults and a four-year-old child? {q3}"
+      },
+      {
+        "kind": "question",
+        "template": "How much time passes between the Trip 1 and Trip 2 departures from Millbrook Station? {q4}"
+      },
+      {
+        "kind": "question",
+        "template": "Aisha must be at Lakeshore Mall by 9:45 a.m. What is the latest trip she can take from Millbrook Station? {q5}"
+      },
+      {
+        "kind": "question",
+        "template": "Ben pays his fare at Fairview Library at 8:52 a.m. Until what time is his transfer valid? {q6}"
+      },
+      {
+        "kind": "question",
+        "template": "How long does the bus take to travel from Oakridge High School to City Hall? {q7}"
+      },
+      {
+        "kind": "question",
+        "template": "On which day would Route 22 not run? {q8}"
+      }
+    ],
+    "items": [
+      {
+        "id": "q1",
+        "options": [
+          {
+            "id": "a",
+            "label": "40 minutes"
+          },
+          {
+            "id": "b",
+            "label": "45 minutes"
+          },
+          {
+            "id": "c",
+            "label": "50 minutes"
+          },
+          {
+            "id": "d",
+            "label": "55 minutes"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "Trip 1 leaves at 7:10 a.m. and arrives at 8:00 a.m., which is 50 minutes."
+      },
+      {
+        "id": "q2",
+        "options": [
+          {
+            "id": "a",
+            "label": "4:33 p.m."
+          },
+          {
+            "id": "b",
+            "label": "4:47 p.m."
+          },
+          {
+            "id": "c",
+            "label": "5:02 p.m."
+          },
+          {
+            "id": "d",
+            "label": "4:24 p.m."
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Trip 3 reaches City Hall at 4:47 p.m. The student’s fare does not change the timetable."
+      },
+      {
+        "id": "q3",
+        "options": [
+          {
+            "id": "a",
+            "label": "$9.75"
+          },
+          {
+            "id": "b",
+            "label": "$8.50"
+          },
+          {
+            "id": "c",
+            "label": "$5.25"
+          },
+          {
+            "id": "d",
+            "label": "$6.50"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "Two adults pay 2 × $3.25 = $6.50. Children under 6 ride free."
+      },
+      {
+        "id": "q4",
+        "options": [
+          {
+            "id": "a",
+            "label": "1 hour 30 minutes"
+          },
+          {
+            "id": "b",
+            "label": "1 hour"
+          },
+          {
+            "id": "c",
+            "label": "2 hours"
+          },
+          {
+            "id": "d",
+            "label": "1 hour 45 minutes"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "Trip 1 leaves at 7:10 a.m. and Trip 2 at 8:40 a.m., a gap of 1 hour 30 minutes."
+      },
+      {
+        "id": "q5",
+        "options": [
+          {
+            "id": "a",
+            "label": "Trip 1"
+          },
+          {
+            "id": "b",
+            "label": "Trip 2"
+          },
+          {
+            "id": "c",
+            "label": "Trip 3"
+          },
+          {
+            "id": "d",
+            "label": "Trip 4"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Trip 2 reaches Lakeshore Mall at 9:30 a.m. Trip 3 arrives at 5:02 p.m., too late. Trip 1 is earlier, but Trip 2 is the latest that works."
+      },
+      {
+        "id": "q6",
+        "options": [
+          {
+            "id": "a",
+            "label": "9:52 a.m."
+          },
+          {
+            "id": "b",
+            "label": "10:52 a.m."
+          },
+          {
+            "id": "c",
+            "label": "10:22 a.m."
+          },
+          {
+            "id": "d",
+            "label": "9:22 a.m."
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "A transfer is valid for 90 minutes. 8:52 a.m. plus 90 minutes is 10:22 a.m."
+      },
+      {
+        "id": "q7",
+        "options": [
+          {
+            "id": "a",
+            "label": "12 minutes"
+          },
+          {
+            "id": "b",
+            "label": "10 minutes"
+          },
+          {
+            "id": "c",
+            "label": "16 minutes"
+          },
+          {
+            "id": "d",
+            "label": "14 minutes"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "On Trip 1, the bus is at Oakridge at 7:31 a.m. and City Hall at 7:45 a.m., which is 14 minutes."
+      },
+      {
+        "id": "q8",
+        "options": [
+          {
+            "id": "a",
+            "label": "Saturday"
+          },
+          {
+            "id": "b",
+            "label": "Tuesday"
+          },
+          {
+            "id": "c",
+            "label": "Thursday"
+          },
+          {
+            "id": "d",
+            "label": "Friday"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "Route 22 runs on weekdays only, so there is no service on Saturday."
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-diagram-03",
+    "skill": "reading",
+    "format": "diagram",
+    "title": "Self-storage rates and rules",
+    "minutes": 9,
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "A one-time $25 administration fee applies to every new rental. Insurance costs $8 a month and is required only for climate-controlled units. If you prepay six months, the sixth month is free. The facility is open from 6 a.m. to 10 p.m. every day. A $15 late charge is added when a payment is more than 10 days overdue."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Unit size",
+          "Dimensions (feet)",
+          "Monthly rate",
+          "Climate-controlled"
+        ],
+        "rows": [
+          [
+            "Small",
+            "5 × 5",
+            "$45",
+            "No"
+          ],
+          [
+            "Medium",
+            "5 × 10",
+            "$75",
+            "Yes"
+          ],
+          [
+            "Large",
+            "10 × 10",
+            "$120",
+            "Yes"
+          ],
+          [
+            "Extra large",
+            "10 × 20",
+            "$190",
+            "No"
+          ]
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "kind": "question",
+        "template": "Which two unit sizes are climate-controlled? {q1}"
+      },
+      {
+        "kind": "question",
+        "template": "What is the total for the first month of a Medium unit, including all required charges? {q2}"
+      },
+      {
+        "kind": "question",
+        "template": "What is the total for the first month of a Small unit, including all required charges? {q3}"
+      },
+      {
+        "kind": "question",
+        "template": "What is the rent for a Large unit if the customer prepays six months? (Do not include fees.) {q4}"
+      },
+      {
+        "kind": "question",
+        "template": "How much floor space does an Extra large unit provide? {q5}"
+      },
+      {
+        "kind": "question",
+        "template": "Which unit has exactly twice the floor space of a Small unit? {q6}"
+      },
+      {
+        "kind": "question",
+        "template": "When can customers use the facility? {q7}"
+      },
+      {
+        "kind": "question",
+        "template": "When is the $15 late charge added? {q8}"
+      }
+    ],
+    "items": [
+      {
+        "id": "q1",
+        "options": [
+          {
+            "id": "a",
+            "label": "Small and Medium"
+          },
+          {
+            "id": "b",
+            "label": "Large and Extra large"
+          },
+          {
+            "id": "c",
+            "label": "Small and Extra large"
+          },
+          {
+            "id": "d",
+            "label": "Medium and Large"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "The table marks only the Medium and Large units as climate-controlled."
+      },
+      {
+        "id": "q2",
+        "options": [
+          {
+            "id": "a",
+            "label": "$100"
+          },
+          {
+            "id": "b",
+            "label": "$83"
+          },
+          {
+            "id": "c",
+            "label": "$108"
+          },
+          {
+            "id": "d",
+            "label": "$98"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "Medium rent $75 + $25 administration fee + $8 insurance (required because the unit is climate-controlled) = $108."
+      },
+      {
+        "id": "q3",
+        "options": [
+          {
+            "id": "a",
+            "label": "$70"
+          },
+          {
+            "id": "b",
+            "label": "$78"
+          },
+          {
+            "id": "c",
+            "label": "$53"
+          },
+          {
+            "id": "d",
+            "label": "$45"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "Small rent $45 + $25 administration fee = $70. Insurance is not required for a unit that is not climate-controlled."
+      },
+      {
+        "id": "q4",
+        "options": [
+          {
+            "id": "a",
+            "label": "$720"
+          },
+          {
+            "id": "b",
+            "label": "$600"
+          },
+          {
+            "id": "c",
+            "label": "$660"
+          },
+          {
+            "id": "d",
+            "label": "$540"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "With six months prepaid, the sixth month is free, so the customer pays for five months: 5 × $120 = $600."
+      },
+      {
+        "id": "q5",
+        "options": [
+          {
+            "id": "a",
+            "label": "100 square feet"
+          },
+          {
+            "id": "b",
+            "label": "150 square feet"
+          },
+          {
+            "id": "c",
+            "label": "200 square feet"
+          },
+          {
+            "id": "d",
+            "label": "300 square feet"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "The Extra large unit is 10 × 20 feet, which is 200 square feet."
+      },
+      {
+        "id": "q6",
+        "options": [
+          {
+            "id": "a",
+            "label": "Medium"
+          },
+          {
+            "id": "b",
+            "label": "Large"
+          },
+          {
+            "id": "c",
+            "label": "Extra large"
+          },
+          {
+            "id": "d",
+            "label": "None of the units"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "A Small unit is 5 × 5 = 25 square feet. The Medium unit is 5 × 10 = 50 square feet, which is twice as much."
+      },
+      {
+        "id": "q7",
+        "options": [
+          {
+            "id": "a",
+            "label": "24 hours a day"
+          },
+          {
+            "id": "b",
+            "label": "6 a.m. to 10 p.m., every day"
+          },
+          {
+            "id": "c",
+            "label": "8 a.m. to 6 p.m., weekdays"
+          },
+          {
+            "id": "d",
+            "label": "6 a.m. to 10 p.m., weekdays only"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "The notice says the facility is open from 6 a.m. to 10 p.m. every day."
+      },
+      {
+        "id": "q8",
+        "options": [
+          {
+            "id": "a",
+            "label": "When the unit is used after 10 p.m."
+          },
+          {
+            "id": "b",
+            "label": "When insurance is not paid"
+          },
+          {
+            "id": "c",
+            "label": "When the administration fee is unpaid"
+          },
+          {
+            "id": "d",
+            "label": "When a payment is more than 10 days overdue"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "The $15 late charge is added when a payment is more than 10 days overdue."
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-diagram-04",
+    "skill": "reading",
+    "format": "diagram",
+    "title": "Conference program",
+    "minutes": 9,
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Registration is in the lobby from 8:00 to 8:45 a.m. Lunch is served from 12:30 to 1:00 p.m., and no sessions are scheduled during lunch. Attendees may move between rooms from one session to the next."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Time",
+          "Room A",
+          "Room B",
+          "Room C"
+        ],
+        "rows": [
+          [
+            "9:00–10:00 a.m.",
+            "Keynote: Future of Transit",
+            "—",
+            "—"
+          ],
+          [
+            "10:15–11:15 a.m.",
+            "Budgeting for small projects",
+            "Writing clear reports",
+            "Data-visualization basics"
+          ],
+          [
+            "11:30 a.m.–12:30 p.m.",
+            "Public engagement tips",
+            "Budgeting for small projects (repeat)",
+            "Using spreadsheets"
+          ],
+          [
+            "1:00–2:00 p.m.",
+            "Managing remote teams",
+            "Data-visualization basics (repeat)",
+            "Panel: Careers in planning"
+          ],
+          [
+            "2:15–3:15 p.m.",
+            "Writing clear reports (repeat)",
+            "—",
+            "Closing remarks and prizes"
+          ]
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "kind": "question",
+        "template": "When does registration end? {q1}"
+      },
+      {
+        "kind": "question",
+        "template": "Mina missed Data-visualization basics at 10:15 a.m. When and where can she attend the repeat? {q2}"
+      },
+      {
+        "kind": "question",
+        "template": "How many sessions in the program are repeats of an earlier session? {q3}"
+      },
+      {
+        "kind": "question",
+        "template": "How long is the break between the last morning session and the first afternoon session? {q4}"
+      },
+      {
+        "kind": "question",
+        "template": "Priya wants to attend both Budgeting for small projects and Writing clear reports. Which plan works without a time conflict? {q5}"
+      },
+      {
+        "kind": "question",
+        "template": "Where will Closing remarks and prizes take place? {q6}"
+      },
+      {
+        "kind": "question",
+        "template": "Which of these sessions is offered only once? {q7}"
+      },
+      {
+        "kind": "question",
+        "template": "Where and when should attendees register? {q8}"
+      }
+    ],
+    "items": [
+      {
+        "id": "q1",
+        "options": [
+          {
+            "id": "a",
+            "label": "8:00 a.m."
+          },
+          {
+            "id": "b",
+            "label": "9:00 a.m."
+          },
+          {
+            "id": "c",
+            "label": "8:45 a.m."
+          },
+          {
+            "id": "d",
+            "label": "8:30 a.m."
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "Registration runs from 8:00 to 8:45 a.m."
+      },
+      {
+        "id": "q2",
+        "options": [
+          {
+            "id": "a",
+            "label": "Room B at 1:00 p.m."
+          },
+          {
+            "id": "b",
+            "label": "Room A at 1:00 p.m."
+          },
+          {
+            "id": "c",
+            "label": "Room C at 11:30 a.m."
+          },
+          {
+            "id": "d",
+            "label": "Room B at 11:30 a.m."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "The repeat of Data-visualization basics is in Room B from 1:00 to 2:00 p.m."
+      },
+      {
+        "id": "q3",
+        "options": [
+          {
+            "id": "a",
+            "label": "Two"
+          },
+          {
+            "id": "b",
+            "label": "Three"
+          },
+          {
+            "id": "c",
+            "label": "Four"
+          },
+          {
+            "id": "d",
+            "label": "Five"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Three sessions are marked as repeats: Budgeting for small projects, Data-visualization basics and Writing clear reports."
+      },
+      {
+        "id": "q4",
+        "options": [
+          {
+            "id": "a",
+            "label": "45 minutes"
+          },
+          {
+            "id": "b",
+            "label": "15 minutes"
+          },
+          {
+            "id": "c",
+            "label": "60 minutes"
+          },
+          {
+            "id": "d",
+            "label": "30 minutes"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "The last morning session ends at 12:30 p.m. and the first afternoon session starts at 1:00 p.m., a 30-minute break."
+      },
+      {
+        "id": "q5",
+        "options": [
+          {
+            "id": "a",
+            "label": "Budgeting at 10:15 in Room A, then Writing at 10:15 in Room B"
+          },
+          {
+            "id": "b",
+            "label": "Budgeting at 11:30 in Room A, then Writing at 10:15 in Room C"
+          },
+          {
+            "id": "c",
+            "label": "Writing at 10:15 in Room B, then Budgeting at 11:30 in Room B"
+          },
+          {
+            "id": "d",
+            "label": "Writing at 2:15 in Room B, then Budgeting at 11:30 in Room A"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "Writing clear reports is in Room B at 10:15, and Budgeting is repeated in Room B at 11:30, so there is no overlap. The other plans use sessions that overlap or that do not exist in the room and time given."
+      },
+      {
+        "id": "q6",
+        "options": [
+          {
+            "id": "a",
+            "label": "Room C"
+          },
+          {
+            "id": "b",
+            "label": "Room A"
+          },
+          {
+            "id": "c",
+            "label": "Room B"
+          },
+          {
+            "id": "d",
+            "label": "The lobby"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "Closing remarks and prizes is listed in Room C from 2:15 to 3:15 p.m."
+      },
+      {
+        "id": "q7",
+        "options": [
+          {
+            "id": "a",
+            "label": "Budgeting for small projects"
+          },
+          {
+            "id": "b",
+            "label": "Data-visualization basics"
+          },
+          {
+            "id": "c",
+            "label": "Writing clear reports"
+          },
+          {
+            "id": "d",
+            "label": "Managing remote teams"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "Managing remote teams appears once, at 1:00 p.m. in Room A. The other three each have a repeat."
+      },
+      {
+        "id": "q8",
+        "options": [
+          {
+            "id": "a",
+            "label": "In Room A, from 9:00 to 10:00 a.m."
+          },
+          {
+            "id": "b",
+            "label": "In the lobby, from 8:00 to 8:45 a.m."
+          },
+          {
+            "id": "c",
+            "label": "In Room C, from 8:00 to 8:45 a.m."
+          },
+          {
+            "id": "d",
+            "label": "In the lobby, from 8:30 to 9:30 a.m."
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Registration is in the lobby from 8:00 to 8:45 a.m."
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-diagram-05",
+    "skill": "reading",
+    "format": "diagram",
+    "title": "Wireless plan comparison",
+    "minutes": 9,
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "All prices are in Canadian dollars and do not include 13% tax unless stated. Students receive $5 off any plan each month with valid ID. There is no contract. Data resets on the billing date, and unused data does not carry over. Overage is charged for each extra GB used beyond the plan’s monthly data."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Plan",
+          "Data per month",
+          "Price per month",
+          "Overage per extra GB",
+          "International texting"
+        ],
+        "rows": [
+          [
+            "Lite",
+            "5 GB",
+            "$25",
+            "$10",
+            "No"
+          ],
+          [
+            "Standard",
+            "15 GB",
+            "$40",
+            "$8",
+            "Yes"
+          ],
+          [
+            "Plus",
+            "30 GB",
+            "$55",
+            "$5",
+            "Yes"
+          ],
+          [
+            "Max",
+            "Unlimited",
+            "$75",
+            "—",
+            "Yes"
+          ]
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "kind": "question",
+        "template": "Which is the cheapest plan that includes international texting? {q1}"
+      },
+      {
+        "kind": "question",
+        "template": "How much does a student pay each month for the Plus plan, before tax? {q2}"
+      },
+      {
+        "kind": "question",
+        "template": "A customer who is not a student chooses Lite. What is the monthly price including 13% tax? {q3}"
+      },
+      {
+        "kind": "question",
+        "template": "A customer on Standard uses 18 GB in a month. What is the total before tax? {q4}"
+      },
+      {
+        "kind": "question",
+        "template": "Which plan never charges for extra data? {q5}"
+      },
+      {
+        "kind": "question",
+        "template": "How much more does Plus cost than Lite over a full year, before tax and discounts? {q6}"
+      },
+      {
+        "kind": "question",
+        "template": "What happens to unused data at the end of the billing period? {q7}"
+      },
+      {
+        "kind": "question",
+        "template": "Which customer would pay less on Plus than on Standard? {q8}"
+      }
+    ],
+    "items": [
+      {
+        "id": "q1",
+        "options": [
+          {
+            "id": "a",
+            "label": "Lite"
+          },
+          {
+            "id": "b",
+            "label": "Standard"
+          },
+          {
+            "id": "c",
+            "label": "Plus"
+          },
+          {
+            "id": "d",
+            "label": "Max"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Lite has no international texting. Standard is the cheapest plan that includes it, at $40."
+      },
+      {
+        "id": "q2",
+        "options": [
+          {
+            "id": "a",
+            "label": "$55"
+          },
+          {
+            "id": "b",
+            "label": "$45"
+          },
+          {
+            "id": "c",
+            "label": "$40"
+          },
+          {
+            "id": "d",
+            "label": "$50"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "Plus costs $55, and students get $5 off, so the price is $50 before tax."
+      },
+      {
+        "id": "q3",
+        "options": [
+          {
+            "id": "a",
+            "label": "$25.13"
+          },
+          {
+            "id": "b",
+            "label": "$30.00"
+          },
+          {
+            "id": "c",
+            "label": "$28.25"
+          },
+          {
+            "id": "d",
+            "label": "$26.50"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "Lite is $25. With 13% tax, 25 × 1.13 = $28.25."
+      },
+      {
+        "id": "q4",
+        "options": [
+          {
+            "id": "a",
+            "label": "$64"
+          },
+          {
+            "id": "b",
+            "label": "$48"
+          },
+          {
+            "id": "c",
+            "label": "$58"
+          },
+          {
+            "id": "d",
+            "label": "$72"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "Standard includes 15 GB, so 3 GB is extra. Overage is 3 × $8 = $24, and $40 + $24 = $64."
+      },
+      {
+        "id": "q5",
+        "options": [
+          {
+            "id": "a",
+            "label": "Lite"
+          },
+          {
+            "id": "b",
+            "label": "Standard"
+          },
+          {
+            "id": "c",
+            "label": "Plus"
+          },
+          {
+            "id": "d",
+            "label": "Max"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "Max has unlimited data, so it has no overage charge."
+      },
+      {
+        "id": "q6",
+        "options": [
+          {
+            "id": "a",
+            "label": "$30"
+          },
+          {
+            "id": "b",
+            "label": "$360"
+          },
+          {
+            "id": "c",
+            "label": "$720"
+          },
+          {
+            "id": "d",
+            "label": "$660"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Plus is $30 a month more than Lite ($55 − $25). Over 12 months, 12 × $30 = $360."
+      },
+      {
+        "id": "q7",
+        "options": [
+          {
+            "id": "a",
+            "label": "It carries over to the next month"
+          },
+          {
+            "id": "b",
+            "label": "It is refunded as account credit"
+          },
+          {
+            "id": "c",
+            "label": "It is lost on the billing date"
+          },
+          {
+            "id": "d",
+            "label": "It is converted to international texts"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "Data resets on the billing date, and unused data does not carry over."
+      },
+      {
+        "id": "q8",
+        "options": [
+          {
+            "id": "a",
+            "label": "Someone who uses 20 GB a month"
+          },
+          {
+            "id": "b",
+            "label": "Someone who uses 15 GB a month"
+          },
+          {
+            "id": "c",
+            "label": "Someone who uses 10 GB a month"
+          },
+          {
+            "id": "d",
+            "label": "Someone who uses 3 GB a month"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "At 20 GB, Standard costs $40 + 5 × $8 = $80, while Plus costs $55. At 15 GB or less, Standard costs $40, which is less than $55."
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-diagram-06",
+    "skill": "reading",
+    "format": "diagram",
+    "title": "Island ferry schedule and fares",
+    "minutes": 9,
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "The Pine Island ferry connects the island with the mainland. Fares are one way and are paid at the terminal. Adults pay $12, seniors (65 and over) pay $9, children aged 5 to 12 pay $6, and children under 5 travel free. A vehicle adds $30 to the fare. A return ticket costs twice the one-way fare minus $3. Passengers should arrive 15 minutes before departure."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Sailing",
+          "Leaves the island",
+          "Arrives on the mainland",
+          "Runs"
+        ],
+        "rows": [
+          [
+            "1",
+            "6:30 a.m.",
+            "7:15 a.m.",
+            "Monday–Friday"
+          ],
+          [
+            "2",
+            "9:00 a.m.",
+            "9:45 a.m.",
+            "Daily"
+          ],
+          [
+            "3",
+            "12:30 p.m.",
+            "1:15 p.m.",
+            "Daily"
+          ],
+          [
+            "4",
+            "4:00 p.m.",
+            "4:45 p.m.",
+            "Daily"
+          ],
+          [
+            "5",
+            "7:30 p.m.",
+            "8:15 p.m.",
+            "Friday–Sunday"
+          ]
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "kind": "question",
+        "template": "What is the earliest sailing from the island on a Saturday? {q1}"
+      },
+      {
+        "kind": "question",
+        "template": "Two adults and one nine-year-old travel one way without a vehicle. What is the total fare? {q2}"
+      },
+      {
+        "kind": "question",
+        "template": "What is the one-way fare for a 70-year-old passenger? {q3}"
+      },
+      {
+        "kind": "question",
+        "template": "A passenger leaves the island on Sunday at 7:30 p.m. When does the ferry arrive? {q4}"
+      },
+      {
+        "kind": "question",
+        "template": "How much is a return ticket for one adult? {q5}"
+      },
+      {
+        "kind": "question",
+        "template": "How many sailings leave the island on a Wednesday? {q6}"
+      },
+      {
+        "kind": "question",
+        "template": "On a Tuesday a traveller must be on the mainland by 2:00 p.m. What is the latest sailing they can take? {q7}"
+      },
+      {
+        "kind": "question",
+        "template": "What is the one-way cost for one adult with a vehicle? {q8}"
+      }
+    ],
+    "items": [
+      {
+        "id": "q1",
+        "options": [
+          {
+            "id": "a",
+            "label": "6:30 a.m."
+          },
+          {
+            "id": "b",
+            "label": "9:00 a.m."
+          },
+          {
+            "id": "c",
+            "label": "12:30 p.m."
+          },
+          {
+            "id": "d",
+            "label": "7:30 p.m."
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Sailing 1 runs only Monday to Friday, so Saturday’s earliest sailing is at 9:00 a.m."
+      },
+      {
+        "id": "q2",
+        "options": [
+          {
+            "id": "a",
+            "label": "$30"
+          },
+          {
+            "id": "b",
+            "label": "$36"
+          },
+          {
+            "id": "c",
+            "label": "$24"
+          },
+          {
+            "id": "d",
+            "label": "$42"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "2 × $12 + $6 = $30."
+      },
+      {
+        "id": "q3",
+        "options": [
+          {
+            "id": "a",
+            "label": "$12"
+          },
+          {
+            "id": "b",
+            "label": "$21"
+          },
+          {
+            "id": "c",
+            "label": "$6"
+          },
+          {
+            "id": "d",
+            "label": "$9"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "Seniors aged 65 and over pay $9."
+      },
+      {
+        "id": "q4",
+        "options": [
+          {
+            "id": "a",
+            "label": "9:45 p.m."
+          },
+          {
+            "id": "b",
+            "label": "8:15 p.m."
+          },
+          {
+            "id": "c",
+            "label": "8:45 p.m."
+          },
+          {
+            "id": "d",
+            "label": "7:15 p.m."
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Sailing 5 runs Friday to Sunday and arrives at 8:15 p.m."
+      },
+      {
+        "id": "q5",
+        "options": [
+          {
+            "id": "a",
+            "label": "$9"
+          },
+          {
+            "id": "b",
+            "label": "$27"
+          },
+          {
+            "id": "c",
+            "label": "$21"
+          },
+          {
+            "id": "d",
+            "label": "$24"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "2 × $12 − $3 = $21."
+      },
+      {
+        "id": "q6",
+        "options": [
+          {
+            "id": "a",
+            "label": "2"
+          },
+          {
+            "id": "b",
+            "label": "3"
+          },
+          {
+            "id": "c",
+            "label": "5"
+          },
+          {
+            "id": "d",
+            "label": "4"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "Sailings 1 to 4 run on Wednesday; sailing 5 runs only Friday to Sunday."
+      },
+      {
+        "id": "q7",
+        "options": [
+          {
+            "id": "a",
+            "label": "Sailing 3"
+          },
+          {
+            "id": "b",
+            "label": "Sailing 2"
+          },
+          {
+            "id": "c",
+            "label": "Sailing 4"
+          },
+          {
+            "id": "d",
+            "label": "Sailing 5"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "Sailing 3 arrives at 1:15 p.m.; sailing 4 would arrive at 4:45 p.m."
+      },
+      {
+        "id": "q8",
+        "options": [
+          {
+            "id": "a",
+            "label": "$30"
+          },
+          {
+            "id": "b",
+            "label": "$51"
+          },
+          {
+            "id": "c",
+            "label": "$42"
+          },
+          {
+            "id": "d",
+            "label": "$21"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "$12 + $30 = $42."
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-diagram-07",
+    "skill": "reading",
+    "format": "diagram",
+    "title": "Print shop price list",
+    "minutes": 9,
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Copy Corner prices are per page. Spiral binding costs $4 per document. Orders of 100 or more pages receive 10% off the printing cost; the discount does not apply to binding or the rush fee. Rush service (ready in two hours) adds $5 per order."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Paper size",
+          "Black and white",
+          "Colour"
+        ],
+        "rows": [
+          [
+            "Letter",
+            "$0.10",
+            "$0.40"
+          ],
+          [
+            "Legal",
+            "$0.15",
+            "$0.55"
+          ],
+          [
+            "Tabloid",
+            "$0.30",
+            "$0.90"
+          ]
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "kind": "question",
+        "template": "How much does it cost to print 50 black-and-white letter pages? {q1}"
+      },
+      {
+        "kind": "question",
+        "template": "How much does it cost to print 20 colour legal pages? {q2}"
+      },
+      {
+        "kind": "question",
+        "template": "What is the printing cost of 120 black-and-white letter pages after the discount? {q3}"
+      },
+      {
+        "kind": "question",
+        "template": "A customer prints 30 colour tabloid pages with spiral binding. What is the total? {q4}"
+      },
+      {
+        "kind": "question",
+        "template": "Which order costs the least to print? {q5}"
+      },
+      {
+        "kind": "question",
+        "template": "What does rush service add to an order? {q6}"
+      },
+      {
+        "kind": "question",
+        "template": "A customer prints 80 black-and-white letter pages, binds them and asks for rush service. What is the total? {q7}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paper size has the highest colour price per page? {q8}"
+      }
+    ],
+    "items": [
+      {
+        "id": "q1",
+        "options": [
+          {
+            "id": "a",
+            "label": "$5.00"
+          },
+          {
+            "id": "b",
+            "label": "$4.00"
+          },
+          {
+            "id": "c",
+            "label": "$15.00"
+          },
+          {
+            "id": "d",
+            "label": "$0.50"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "50 × $0.10 = $5.00."
+      },
+      {
+        "id": "q2",
+        "options": [
+          {
+            "id": "a",
+            "label": "$18.00"
+          },
+          {
+            "id": "b",
+            "label": "$11.00"
+          },
+          {
+            "id": "c",
+            "label": "$3.00"
+          },
+          {
+            "id": "d",
+            "label": "$8.00"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "20 × $0.55 = $11.00."
+      },
+      {
+        "id": "q3",
+        "options": [
+          {
+            "id": "a",
+            "label": "$1.20"
+          },
+          {
+            "id": "b",
+            "label": "$10.80"
+          },
+          {
+            "id": "c",
+            "label": "$12.00"
+          },
+          {
+            "id": "d",
+            "label": "$9.60"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "120 × $0.10 = $12.00, minus 10% = $10.80."
+      },
+      {
+        "id": "q4",
+        "options": [
+          {
+            "id": "a",
+            "label": "$13.60"
+          },
+          {
+            "id": "b",
+            "label": "$27.00"
+          },
+          {
+            "id": "c",
+            "label": "$31.00"
+          },
+          {
+            "id": "d",
+            "label": "$35.00"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "30 × $0.90 = $27.00 plus $4 binding."
+      },
+      {
+        "id": "q5",
+        "options": [
+          {
+            "id": "a",
+            "label": "100 black-and-white legal pages"
+          },
+          {
+            "id": "b",
+            "label": "12 colour tabloid pages"
+          },
+          {
+            "id": "c",
+            "label": "25 colour letter pages"
+          },
+          {
+            "id": "d",
+            "label": "40 black-and-white tabloid pages"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "$10.00, compared with $12.00, $13.50 and $10.80."
+      },
+      {
+        "id": "q6",
+        "options": [
+          {
+            "id": "a",
+            "label": "$5 per page"
+          },
+          {
+            "id": "b",
+            "label": "10% of the total"
+          },
+          {
+            "id": "c",
+            "label": "$4 per document"
+          },
+          {
+            "id": "d",
+            "label": "$5 per order"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "Rush adds $5 per order."
+      },
+      {
+        "id": "q7",
+        "options": [
+          {
+            "id": "a",
+            "label": "$13.00"
+          },
+          {
+            "id": "b",
+            "label": "$21.00"
+          },
+          {
+            "id": "c",
+            "label": "$12.00"
+          },
+          {
+            "id": "d",
+            "label": "$17.00"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "80 × $0.10 = $8, plus $4 binding and $5 rush = $17. The 80 pages do not qualify for the discount."
+      },
+      {
+        "id": "q8",
+        "options": [
+          {
+            "id": "a",
+            "label": "Tabloid"
+          },
+          {
+            "id": "b",
+            "label": "Legal"
+          },
+          {
+            "id": "c",
+            "label": "Letter"
+          },
+          {
+            "id": "d",
+            "label": "All sizes cost the same"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "Tabloid colour is $0.90, higher than Legal ($0.55) and Letter ($0.40)."
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-diagram-08",
+    "skill": "reading",
+    "format": "diagram",
+    "title": "Moving company rates",
+    "minutes": 9,
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Harbour Movers charges by the hour, and every job has a three-hour minimum. A $40 travel fee applies to every job within the city. Packing materials are optional and cost $60 per job. A deposit of 20% of the hourly total (before the travel fee) is required to book."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Team",
+          "Movers",
+          "Truck",
+          "Rate per hour",
+          "Suitable for"
+        ],
+        "rows": [
+          [
+            "Studio",
+            "2",
+            "16 ft",
+            "$110",
+            "Studio or one-bedroom"
+          ],
+          [
+            "Standard",
+            "3",
+            "20 ft",
+            "$150",
+            "Two-bedroom"
+          ],
+          [
+            "Large",
+            "4",
+            "26 ft",
+            "$190",
+            "Three bedrooms or more"
+          ]
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "kind": "question",
+        "template": "Which team has three movers? {q1}"
+      },
+      {
+        "kind": "question",
+        "template": "What is the minimum hourly charge for the Large team, before the travel fee? {q2}"
+      },
+      {
+        "kind": "question",
+        "template": "A two-bedroom move takes four hours with the Standard team. What is the total with the travel fee? {q3}"
+      },
+      {
+        "kind": "question",
+        "template": "Which team does the company suggest for a three-bedroom home? {q4}"
+      },
+      {
+        "kind": "question",
+        "template": "A customer books the Standard team for three hours. How much is the deposit? {q5}"
+      },
+      {
+        "kind": "question",
+        "template": "How long is the truck used by the Studio team? {q6}"
+      },
+      {
+        "kind": "question",
+        "template": "A Studio team works five hours and the customer buys packing materials. What is the total with the travel fee? {q7}"
+      },
+      {
+        "kind": "question",
+        "template": "How much more per hour does the Large team charge than the Studio team? {q8}"
+      }
+    ],
+    "items": [
+      {
+        "id": "q1",
+        "options": [
+          {
+            "id": "a",
+            "label": "Standard"
+          },
+          {
+            "id": "b",
+            "label": "None of them"
+          },
+          {
+            "id": "c",
+            "label": "Large"
+          },
+          {
+            "id": "d",
+            "label": "Studio"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "The Standard team has three movers and a 20 ft truck."
+      },
+      {
+        "id": "q2",
+        "options": [
+          {
+            "id": "a",
+            "label": "$190"
+          },
+          {
+            "id": "b",
+            "label": "$610"
+          },
+          {
+            "id": "c",
+            "label": "$570"
+          },
+          {
+            "id": "d",
+            "label": "$380"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "3 hours × $190 = $570."
+      },
+      {
+        "id": "q3",
+        "options": [
+          {
+            "id": "a",
+            "label": "$560"
+          },
+          {
+            "id": "b",
+            "label": "$600 plus $60"
+          },
+          {
+            "id": "c",
+            "label": "$640"
+          },
+          {
+            "id": "d",
+            "label": "$600"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "4 × $150 = $600, plus the $40 travel fee."
+      },
+      {
+        "id": "q4",
+        "options": [
+          {
+            "id": "a",
+            "label": "Studio"
+          },
+          {
+            "id": "b",
+            "label": "Standard"
+          },
+          {
+            "id": "c",
+            "label": "Any team"
+          },
+          {
+            "id": "d",
+            "label": "Large"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "The Large team is listed for three bedrooms or more."
+      },
+      {
+        "id": "q5",
+        "options": [
+          {
+            "id": "a",
+            "label": "$130"
+          },
+          {
+            "id": "b",
+            "label": "$90"
+          },
+          {
+            "id": "c",
+            "label": "$30"
+          },
+          {
+            "id": "d",
+            "label": "$450"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "3 × $150 = $450; 20% is $90."
+      },
+      {
+        "id": "q6",
+        "options": [
+          {
+            "id": "a",
+            "label": "20 ft"
+          },
+          {
+            "id": "b",
+            "label": "16 ft"
+          },
+          {
+            "id": "c",
+            "label": "12 ft"
+          },
+          {
+            "id": "d",
+            "label": "26 ft"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "The Studio team uses a 16 ft truck."
+      },
+      {
+        "id": "q7",
+        "options": [
+          {
+            "id": "a",
+            "label": "$550"
+          },
+          {
+            "id": "b",
+            "label": "$710"
+          },
+          {
+            "id": "c",
+            "label": "$610"
+          },
+          {
+            "id": "d",
+            "label": "$650"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "5 × $110 = $550, plus $60 and $40 = $650."
+      },
+      {
+        "id": "q8",
+        "options": [
+          {
+            "id": "a",
+            "label": "$80"
+          },
+          {
+            "id": "b",
+            "label": "$110"
+          },
+          {
+            "id": "c",
+            "label": "$40"
+          },
+          {
+            "id": "d",
+            "label": "$190"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "$190 − $110 = $80."
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-diagram-09",
+    "skill": "reading",
+    "format": "diagram",
+    "title": "College course timetable",
+    "minutes": 9,
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Students may register for up to 15 credits in the fall term. Courses that meet at the same time cannot be combined. Tuition is $200 per credit, and BIO 110 has an extra $50 lab fee. The last day to add or drop a course is September 19."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Course",
+          "Days",
+          "Time",
+          "Room",
+          "Credits"
+        ],
+        "rows": [
+          [
+            "ENG 101",
+            "Mon, Wed",
+            "9:00–10:15 a.m.",
+            "A12",
+            "3"
+          ],
+          [
+            "MTH 120",
+            "Tue, Thu",
+            "9:00–10:15 a.m.",
+            "B03",
+            "4"
+          ],
+          [
+            "SOC 100",
+            "Tue, Thu",
+            "9:30–10:45 a.m.",
+            "C20",
+            "3"
+          ],
+          [
+            "BIO 110",
+            "Mon, Wed",
+            "10:30–11:45 a.m.",
+            "Lab 2",
+            "4"
+          ],
+          [
+            "HIS 105",
+            "Tue, Thu",
+            "10:30–11:45 a.m.",
+            "A12",
+            "3"
+          ],
+          [
+            "PSY 101",
+            "Mon, Wed",
+            "1:00–2:15 p.m.",
+            "C20",
+            "3"
+          ],
+          [
+            "ART 130",
+            "Friday",
+            "9:00 a.m.–12:00 p.m.",
+            "Studio",
+            "2"
+          ]
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "kind": "question",
+        "template": "Which course meets only on Friday? {q1}"
+      },
+      {
+        "kind": "question",
+        "template": "Which course cannot be combined with MTH 120? {q2}"
+      },
+      {
+        "kind": "question",
+        "template": "How many courses are held in room A12? {q3}"
+      },
+      {
+        "kind": "question",
+        "template": "How many credits are ENG 101, MTH 120 and BIO 110 together? {q4}"
+      },
+      {
+        "kind": "question",
+        "template": "What is the total cost of ENG 101, MTH 120 and BIO 110, including the lab fee? {q5}"
+      },
+      {
+        "kind": "question",
+        "template": "When does PSY 101 finish on Mondays? {q6}"
+      },
+      {
+        "kind": "question",
+        "template": "By when must a student drop a course without penalty? {q7}"
+      },
+      {
+        "kind": "question",
+        "template": "Which course has the longest single meeting? {q8}"
+      }
+    ],
+    "items": [
+      {
+        "id": "q1",
+        "options": [
+          {
+            "id": "a",
+            "label": "ART 130"
+          },
+          {
+            "id": "b",
+            "label": "ENG 101"
+          },
+          {
+            "id": "c",
+            "label": "HIS 105"
+          },
+          {
+            "id": "d",
+            "label": "PSY 101"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "ART 130 meets on Fridays from 9:00 a.m. to noon."
+      },
+      {
+        "id": "q2",
+        "options": [
+          {
+            "id": "a",
+            "label": "PSY 101"
+          },
+          {
+            "id": "b",
+            "label": "SOC 100"
+          },
+          {
+            "id": "c",
+            "label": "ENG 101"
+          },
+          {
+            "id": "d",
+            "label": "BIO 110"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "SOC 100 meets Tuesday and Thursday from 9:30 to 10:45, overlapping MTH 120."
+      },
+      {
+        "id": "q3",
+        "options": [
+          {
+            "id": "a",
+            "label": "1"
+          },
+          {
+            "id": "b",
+            "label": "2"
+          },
+          {
+            "id": "c",
+            "label": "3"
+          },
+          {
+            "id": "d",
+            "label": "4"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "ENG 101 and HIS 105 meet in A12."
+      },
+      {
+        "id": "q4",
+        "options": [
+          {
+            "id": "a",
+            "label": "9"
+          },
+          {
+            "id": "b",
+            "label": "12"
+          },
+          {
+            "id": "c",
+            "label": "10"
+          },
+          {
+            "id": "d",
+            "label": "11"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "3 + 4 + 4 = 11."
+      },
+      {
+        "id": "q5",
+        "options": [
+          {
+            "id": "a",
+            "label": "$2,350"
+          },
+          {
+            "id": "b",
+            "label": "$2,200"
+          },
+          {
+            "id": "c",
+            "label": "$2,250"
+          },
+          {
+            "id": "d",
+            "label": "$2,050"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "11 × $200 = $2,200, plus the $50 lab fee."
+      },
+      {
+        "id": "q6",
+        "options": [
+          {
+            "id": "a",
+            "label": "2:45 p.m."
+          },
+          {
+            "id": "b",
+            "label": "1:00 p.m."
+          },
+          {
+            "id": "c",
+            "label": "11:45 a.m."
+          },
+          {
+            "id": "d",
+            "label": "2:15 p.m."
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "PSY 101 meets 1:00 to 2:15 p.m."
+      },
+      {
+        "id": "q7",
+        "options": [
+          {
+            "id": "a",
+            "label": "September 1"
+          },
+          {
+            "id": "b",
+            "label": "The first class"
+          },
+          {
+            "id": "c",
+            "label": "September 19"
+          },
+          {
+            "id": "d",
+            "label": "October 1"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "The last day to add or drop is September 19."
+      },
+      {
+        "id": "q8",
+        "options": [
+          {
+            "id": "a",
+            "label": "ART 130"
+          },
+          {
+            "id": "b",
+            "label": "BIO 110"
+          },
+          {
+            "id": "c",
+            "label": "ENG 101"
+          },
+          {
+            "id": "d",
+            "label": "SOC 100"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "ART 130 runs for three hours; the others last 75 minutes."
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-diagram-10",
+    "skill": "reading",
+    "format": "diagram",
+    "title": "Neighbourhood collection calendar",
+    "minutes": 9,
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "The city collects garbage, recycling and yard waste once a week in each zone. Place bins at the curb by 7 a.m. on collection day. If a public holiday falls on or before a collection day in the same week, collection is delayed by one day. Yard waste is collected from April to November only. Bulky items, such as furniture, are collected by appointment for $15."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Zone",
+          "Garbage",
+          "Recycling",
+          "Yard waste"
+        ],
+        "rows": [
+          [
+            "A",
+            "Monday",
+            "Tuesday",
+            "Wednesday"
+          ],
+          [
+            "B",
+            "Tuesday",
+            "Wednesday",
+            "Thursday"
+          ],
+          [
+            "C",
+            "Thursday",
+            "Friday",
+            "Monday"
+          ],
+          [
+            "D",
+            "Friday",
+            "Monday",
+            "Tuesday"
+          ]
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "kind": "question",
+        "template": "On which day is recycling collected in Zone C? {q1}"
+      },
+      {
+        "kind": "question",
+        "template": "Which zone’s garbage is collected on Tuesday? {q2}"
+      },
+      {
+        "kind": "question",
+        "template": "Monday is a public holiday. When will Zone A’s garbage be collected that week? {q3}"
+      },
+      {
+        "kind": "question",
+        "template": "By what time should bins be at the curb? {q4}"
+      },
+      {
+        "kind": "question",
+        "template": "A Zone D resident wants yard waste collected in January. What will happen? {q5}"
+      },
+      {
+        "kind": "question",
+        "template": "What does a bulky-item pickup cost? {q6}"
+      },
+      {
+        "kind": "question",
+        "template": "Which zone has yard waste collected on Monday? {q7}"
+      },
+      {
+        "kind": "question",
+        "template": "Which day is Zone D’s recycling collected? {q8}"
+      }
+    ],
+    "items": [
+      {
+        "id": "q1",
+        "options": [
+          {
+            "id": "a",
+            "label": "Monday"
+          },
+          {
+            "id": "b",
+            "label": "Wednesday"
+          },
+          {
+            "id": "c",
+            "label": "Friday"
+          },
+          {
+            "id": "d",
+            "label": "Thursday"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "The table lists Friday for Zone C recycling."
+      },
+      {
+        "id": "q2",
+        "options": [
+          {
+            "id": "a",
+            "label": "Zone B"
+          },
+          {
+            "id": "b",
+            "label": "Zone C"
+          },
+          {
+            "id": "c",
+            "label": "Zone D"
+          },
+          {
+            "id": "d",
+            "label": "Zone A"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "Zone B garbage is on Tuesday."
+      },
+      {
+        "id": "q3",
+        "options": [
+          {
+            "id": "a",
+            "label": "Tuesday"
+          },
+          {
+            "id": "b",
+            "label": "Wednesday"
+          },
+          {
+            "id": "c",
+            "label": "Monday"
+          },
+          {
+            "id": "d",
+            "label": "The following Monday"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "Collection is delayed by one day after a holiday."
+      },
+      {
+        "id": "q4",
+        "options": [
+          {
+            "id": "a",
+            "label": "8 a.m."
+          },
+          {
+            "id": "b",
+            "label": "Noon"
+          },
+          {
+            "id": "c",
+            "label": "7 p.m. the night before"
+          },
+          {
+            "id": "d",
+            "label": "7 a.m."
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "Bins must be out by 7 a.m. on collection day."
+      },
+      {
+        "id": "q5",
+        "options": [
+          {
+            "id": "a",
+            "label": "It will be collected on Tuesday"
+          },
+          {
+            "id": "b",
+            "label": "It will be collected for $15"
+          },
+          {
+            "id": "c",
+            "label": "It will be collected on Friday"
+          },
+          {
+            "id": "d",
+            "label": "It will not be collected"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "Yard waste is collected from April to November only."
+      },
+      {
+        "id": "q6",
+        "options": [
+          {
+            "id": "a",
+            "label": "$25"
+          },
+          {
+            "id": "b",
+            "label": "$15"
+          },
+          {
+            "id": "c",
+            "label": "$7.50"
+          },
+          {
+            "id": "d",
+            "label": "It is free"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Bulky items are collected by appointment for $15."
+      },
+      {
+        "id": "q7",
+        "options": [
+          {
+            "id": "a",
+            "label": "Zone B"
+          },
+          {
+            "id": "b",
+            "label": "Zone C"
+          },
+          {
+            "id": "c",
+            "label": "Zone D"
+          },
+          {
+            "id": "d",
+            "label": "Zone A"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Zone C yard waste is on Monday."
+      },
+      {
+        "id": "q8",
+        "options": [
+          {
+            "id": "a",
+            "label": "Friday"
+          },
+          {
+            "id": "b",
+            "label": "Wednesday"
+          },
+          {
+            "id": "c",
+            "label": "Monday"
+          },
+          {
+            "id": "d",
+            "label": "Tuesday"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "Zone D recycling is on Monday."
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-diagram-11",
+    "skill": "reading",
+    "format": "diagram",
+    "title": "Airport parking options",
+    "minutes": 9,
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Parking at the airport is charged by the day. The weekly rate applies to each full block of seven days, and any extra days are charged at the daily rate. Reserving online saves 10% on the total. The maximum stay in any lot is 28 days."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Lot",
+          "Distance to terminal",
+          "Shuttle",
+          "Daily rate",
+          "Weekly rate"
+        ],
+        "rows": [
+          [
+            "Garage",
+            "2-minute walk",
+            "None",
+            "$28",
+            "Not offered"
+          ],
+          [
+            "Express",
+            "Shuttle ride",
+            "Every 8 minutes",
+            "$18",
+            "$100"
+          ],
+          [
+            "Value",
+            "Shuttle ride",
+            "Every 15 minutes",
+            "$11",
+            "$60"
+          ]
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "kind": "question",
+        "template": "Which lot has the lowest daily rate? {q1}"
+      },
+      {
+        "kind": "question",
+        "template": "What is the cost of seven days in the Express lot? {q2}"
+      },
+      {
+        "kind": "question",
+        "template": "What does a nine-day stay in the Value lot cost? {q3}"
+      },
+      {
+        "kind": "question",
+        "template": "Which lot is within walking distance of the terminal? {q4}"
+      },
+      {
+        "kind": "question",
+        "template": "A traveller reserves three days in Express online. What is the total? {q5}"
+      },
+      {
+        "kind": "question",
+        "template": "How often does the Value lot shuttle run? {q6}"
+      },
+      {
+        "kind": "question",
+        "template": "What is the longest a car may stay in any lot? {q7}"
+      },
+      {
+        "kind": "question",
+        "template": "How much more does ten days in the Garage cost than ten days in the Value lot? {q8}"
+      }
+    ],
+    "items": [
+      {
+        "id": "q1",
+        "options": [
+          {
+            "id": "a",
+            "label": "They are all the same"
+          },
+          {
+            "id": "b",
+            "label": "Value"
+          },
+          {
+            "id": "c",
+            "label": "Garage"
+          },
+          {
+            "id": "d",
+            "label": "Express"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Value costs $11 a day."
+      },
+      {
+        "id": "q2",
+        "options": [
+          {
+            "id": "a",
+            "label": "$90"
+          },
+          {
+            "id": "b",
+            "label": "$18"
+          },
+          {
+            "id": "c",
+            "label": "$126"
+          },
+          {
+            "id": "d",
+            "label": "$100"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "The weekly rate applies to a full block of seven days."
+      },
+      {
+        "id": "q3",
+        "options": [
+          {
+            "id": "a",
+            "label": "$60"
+          },
+          {
+            "id": "b",
+            "label": "$71"
+          },
+          {
+            "id": "c",
+            "label": "$99"
+          },
+          {
+            "id": "d",
+            "label": "$82"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "$60 for the first week plus 2 × $11."
+      },
+      {
+        "id": "q4",
+        "options": [
+          {
+            "id": "a",
+            "label": "Value"
+          },
+          {
+            "id": "b",
+            "label": "Garage"
+          },
+          {
+            "id": "c",
+            "label": "Express"
+          },
+          {
+            "id": "d",
+            "label": "None of them"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "The Garage is a two-minute walk away and has no shuttle."
+      },
+      {
+        "id": "q5",
+        "options": [
+          {
+            "id": "a",
+            "label": "$5.40"
+          },
+          {
+            "id": "b",
+            "label": "$43.20"
+          },
+          {
+            "id": "c",
+            "label": "$48.60"
+          },
+          {
+            "id": "d",
+            "label": "$54.00"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "3 × $18 = $54; 10% off leaves $48.60."
+      },
+      {
+        "id": "q6",
+        "options": [
+          {
+            "id": "a",
+            "label": "Every 15 minutes"
+          },
+          {
+            "id": "b",
+            "label": "It does not run"
+          },
+          {
+            "id": "c",
+            "label": "Every 10 minutes"
+          },
+          {
+            "id": "d",
+            "label": "Every 8 minutes"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "Value shuttles leave every 15 minutes."
+      },
+      {
+        "id": "q7",
+        "options": [
+          {
+            "id": "a",
+            "label": "7 days"
+          },
+          {
+            "id": "b",
+            "label": "30 days"
+          },
+          {
+            "id": "c",
+            "label": "28 days"
+          },
+          {
+            "id": "d",
+            "label": "14 days"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "The maximum stay is 28 days."
+      },
+      {
+        "id": "q8",
+        "options": [
+          {
+            "id": "a",
+            "label": "$187"
+          },
+          {
+            "id": "b",
+            "label": "$220"
+          },
+          {
+            "id": "c",
+            "label": "$93"
+          },
+          {
+            "id": "d",
+            "label": "$280"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "Garage: 10 × $28 = $280. Value: $60 + 3 × $11 = $93. The difference is $187."
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-diagram-12",
+    "skill": "reading",
+    "format": "diagram",
+    "title": "Provincial park trail guide",
+    "minutes": 9,
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Trails open at sunrise and close at 8 p.m. Parking costs $8 per vehicle for the day. Dogs are welcome on the trails marked “Yes” but must be on a leash. Hikers should begin trails rated Hard before 11 a.m. Groups of more than ten people need a free permit from the visitor centre."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Trail",
+          "Distance",
+          "Difficulty",
+          "Typical time",
+          "Dogs"
+        ],
+        "rows": [
+          [
+            "Waterfall Walk",
+            "2.5 km",
+            "Easy",
+            "1 hour",
+            "Yes"
+          ],
+          [
+            "Lakeshore Loop",
+            "4 km",
+            "Easy",
+            "1.5 hours",
+            "Yes"
+          ],
+          [
+            "Pine Ridge",
+            "9 km",
+            "Moderate",
+            "3.5 hours",
+            "Yes"
+          ],
+          [
+            "Eagle Bluff",
+            "12 km",
+            "Hard",
+            "5 hours",
+            "No"
+          ],
+          [
+            "Summit Trail",
+            "15 km",
+            "Hard",
+            "7 hours",
+            "No"
+          ]
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "kind": "question",
+        "template": "Which trail is the shortest? {q1}"
+      },
+      {
+        "kind": "question",
+        "template": "A hiker with a dog wants a moderate trail. Which should they choose? {q2}"
+      },
+      {
+        "kind": "question",
+        "template": "How long will Eagle Bluff and Waterfall Walk take together? {q3}"
+      },
+      {
+        "kind": "question",
+        "template": "By what time should hikers start a Hard trail? {q4}"
+      },
+      {
+        "kind": "question",
+        "template": "A group arrives in two vehicles. How much is the parking? {q5}"
+      },
+      {
+        "kind": "question",
+        "template": "How many trails do not allow dogs? {q6}"
+      },
+      {
+        "kind": "question",
+        "template": "What do 12 people need to hike together? {q7}"
+      },
+      {
+        "kind": "question",
+        "template": "What is the combined distance of Lakeshore Loop and Pine Ridge? {q8}"
+      }
+    ],
+    "items": [
+      {
+        "id": "q1",
+        "options": [
+          {
+            "id": "a",
+            "label": "Waterfall Walk"
+          },
+          {
+            "id": "b",
+            "label": "Eagle Bluff"
+          },
+          {
+            "id": "c",
+            "label": "Lakeshore Loop"
+          },
+          {
+            "id": "d",
+            "label": "Pine Ridge"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "Waterfall Walk is 2.5 km."
+      },
+      {
+        "id": "q2",
+        "options": [
+          {
+            "id": "a",
+            "label": "Pine Ridge"
+          },
+          {
+            "id": "b",
+            "label": "Eagle Bluff"
+          },
+          {
+            "id": "c",
+            "label": "Lakeshore Loop"
+          },
+          {
+            "id": "d",
+            "label": "Summit Trail"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "Pine Ridge is the only Moderate trail, and dogs are allowed."
+      },
+      {
+        "id": "q3",
+        "options": [
+          {
+            "id": "a",
+            "label": "6.5 hours"
+          },
+          {
+            "id": "b",
+            "label": "5 hours"
+          },
+          {
+            "id": "c",
+            "label": "8 hours"
+          },
+          {
+            "id": "d",
+            "label": "6 hours"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "5 + 1 = 6 hours."
+      },
+      {
+        "id": "q4",
+        "options": [
+          {
+            "id": "a",
+            "label": "Sunrise"
+          },
+          {
+            "id": "b",
+            "label": "Noon"
+          },
+          {
+            "id": "c",
+            "label": "11 a.m."
+          },
+          {
+            "id": "d",
+            "label": "8 p.m."
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "The guide asks hikers to start Hard trails before 11 a.m."
+      },
+      {
+        "id": "q5",
+        "options": [
+          {
+            "id": "a",
+            "label": "$8"
+          },
+          {
+            "id": "b",
+            "label": "$16"
+          },
+          {
+            "id": "c",
+            "label": "$24"
+          },
+          {
+            "id": "d",
+            "label": "$12"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "2 × $8 = $16."
+      },
+      {
+        "id": "q6",
+        "options": [
+          {
+            "id": "a",
+            "label": "5"
+          },
+          {
+            "id": "b",
+            "label": "3"
+          },
+          {
+            "id": "c",
+            "label": "2"
+          },
+          {
+            "id": "d",
+            "label": "1"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "Eagle Bluff and Summit Trail do not allow dogs."
+      },
+      {
+        "id": "q7",
+        "options": [
+          {
+            "id": "a",
+            "label": "A guide"
+          },
+          {
+            "id": "b",
+            "label": "A $8 pass each"
+          },
+          {
+            "id": "c",
+            "label": "Nothing"
+          },
+          {
+            "id": "d",
+            "label": "A free permit"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "Groups of more than ten need a free permit from the visitor centre."
+      },
+      {
+        "id": "q8",
+        "options": [
+          {
+            "id": "a",
+            "label": "11.5 km"
+          },
+          {
+            "id": "b",
+            "label": "13 km"
+          },
+          {
+            "id": "c",
+            "label": "12 km"
+          },
+          {
+            "id": "d",
+            "label": "16.5 km"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "4 km + 9 km = 13 km."
+      }
+    ]
+  }
 ]

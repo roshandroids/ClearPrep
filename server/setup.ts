@@ -18,7 +18,7 @@ try {
       }
     });
   } else if (process.argv[2]==='seed') {
-    const validation=validateBatch([...bank,...loadPacks()]);
+    const validation=validateBatch([...bank,...loadPacks()],1000);
     if (validation.errors.length) throw Error(validation.errors.join('\n'));
     const email=(process.env.ADMIN_EMAIL||'admin@clearprep.local').toLowerCase();
     const password=process.env.ADMIN_PASSWORD;

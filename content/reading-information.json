@@ -1,142 +1,4250 @@
 [
-{"schemaVersion":1,"id":"claude-information-01","skill":"reading","format":"information","title":"Rooftop beekeeping in the city","minutes":10,
-"blocks":[
-{"type":"paragraph","label":"A","text":"Rooftop beekeeping has grown steadily in Canadian cities over the past decade. Cities such as Vancouver and Toronto now have hundreds of registered hives. Supporters say the hives help pollinate nearby parks and community gardens, which often lack wild pollinators."},
-{"type":"paragraph","label":"B","text":"New beekeepers must first take a short course. Most courses last two weekends and teach hive inspection, safe use of smoke and how to spot common diseases. Students usually practise on a teaching hive before they are allowed to keep their own colony."},
-{"type":"paragraph","label":"C","text":"Rooftops offer some advantages. They are warm, quiet and out of the way of pedestrians. However, strong wind can be a problem, so beekeepers often build low barriers around the hives. Access also matters: a heavy hive box is difficult to carry up a narrow ladder."},
-{"type":"paragraph","label":"D","text":"City honey tastes different from rural honey because city bees visit a wide variety of plants in gardens and along streets. A single jar from a downtown hive may carry hints of linden, clover and herbs. Honey from two hives only a few blocks apart can even differ in colour."},
-{"type":"paragraph","label":"E","text":"Not everyone welcomes the trend. Some ecologists warn that large numbers of honeybees can compete with native bees for flowers. They suggest that cities should plant more wildflowers before adding more hives, so that both groups have enough food."}],
-"groups":[
-{"kind":"question","template":"Which paragraph says that some ecologists worry that honeybees may compete with native bees for food? {q1}"},
-{"kind":"question","template":"Which paragraph says that beekeeping courses usually take two weekends? {q2}"},
-{"kind":"question","template":"Which paragraph says that beekeepers must pass an exam before they may keep bees? {q3}"},
-{"kind":"question","template":"Which paragraph says that rooftop hives are unlikely to disturb people walking below? {q4}"},
-{"kind":"question","template":"Which paragraph says that hives can help pollinate community gardens? {q5}"},
-{"kind":"question","template":"Which paragraph says that honey from hives only a few blocks apart can differ in colour? {q6}"},
-{"kind":"question","template":"Which paragraph says that Vancouver has more hives than any other Canadian city? {q7}"},
-{"kind":"question","template":"Which paragraph says that strong wind can be a problem on rooftops? {q8}"},
-{"kind":"question","template":"Which paragraph says that students learn to recognize hive diseases? {q9}"}],
-"items":[
-{"id":"q1","options":[{"id":"a","label":"A"},{"id":"b","label":"B"},{"id":"c","label":"C"},{"id":"d","label":"D"},{"id":"e","label":"E"},{"id":"f","label":"Not stated"}],"correctOptionId":"e","explanation":"Paragraph E: some ecologists warn that honeybees can compete with native bees for flowers."},
-{"id":"q2","options":[{"id":"a","label":"A"},{"id":"b","label":"B"},{"id":"c","label":"C"},{"id":"d","label":"D"},{"id":"e","label":"E"},{"id":"f","label":"Not stated"}],"correctOptionId":"b","explanation":"Paragraph B: most courses last two weekends."},
-{"id":"q3","options":[{"id":"a","label":"A"},{"id":"b","label":"B"},{"id":"c","label":"C"},{"id":"d","label":"D"},{"id":"e","label":"E"},{"id":"f","label":"Not stated"}],"correctOptionId":"f","explanation":"Paragraph B mentions a course and practice on a teaching hive, but no exam is mentioned anywhere."},
-{"id":"q4","options":[{"id":"a","label":"A"},{"id":"b","label":"B"},{"id":"c","label":"C"},{"id":"d","label":"D"},{"id":"e","label":"E"},{"id":"f","label":"Not stated"}],"correctOptionId":"c","explanation":"Paragraph C says rooftops are quiet and out of the way of pedestrians."},
-{"id":"q5","options":[{"id":"a","label":"A"},{"id":"b","label":"B"},{"id":"c","label":"C"},{"id":"d","label":"D"},{"id":"e","label":"E"},{"id":"f","label":"Not stated"}],"correctOptionId":"a","explanation":"Paragraph A: supporters say hives help pollinate parks and community gardens."},
-{"id":"q6","options":[{"id":"a","label":"A"},{"id":"b","label":"B"},{"id":"c","label":"C"},{"id":"d","label":"D"},{"id":"e","label":"E"},{"id":"f","label":"Not stated"}],"correctOptionId":"d","explanation":"Paragraph D: honey from two hives a few blocks apart can differ in colour."},
-{"id":"q7","options":[{"id":"a","label":"A"},{"id":"b","label":"B"},{"id":"c","label":"C"},{"id":"d","label":"D"},{"id":"e","label":"E"},{"id":"f","label":"Not stated"}],"correctOptionId":"f","explanation":"Paragraph A says Vancouver and Toronto have hundreds of hives but never compares them with other cities."},
-{"id":"q8","options":[{"id":"a","label":"A"},{"id":"b","label":"B"},{"id":"c","label":"C"},{"id":"d","label":"D"},{"id":"e","label":"E"},{"id":"f","label":"Not stated"}],"correctOptionId":"c","explanation":"Paragraph C: strong wind can be a problem, so beekeepers build low barriers."},
-{"id":"q9","options":[{"id":"a","label":"A"},{"id":"b","label":"B"},{"id":"c","label":"C"},{"id":"d","label":"D"},{"id":"e","label":"E"},{"id":"f","label":"Not stated"}],"correctOptionId":"b","explanation":"Paragraph B: courses teach students how to spot common diseases."}
-]},
-{"schemaVersion":1,"id":"claude-information-02","skill":"reading","format":"information","title":"Borrowing tools from a tool library","minutes":10,
-"blocks":[
-{"type":"paragraph","label":"A","text":"A tool library works like a book library, except that members borrow drills, ladders and saws instead of novels. The idea began in the 1970s in the United States and has spread to many Canadian towns, where tool libraries are usually run by volunteers in donated spaces."},
-{"type":"paragraph","label":"B","text":"Most tool libraries charge a modest annual fee, often between $30 and $60. Some offer a reduced rate for students and seniors. Members can borrow items for one week, and a late fee of a few dollars per day applies if tools come back after the due date."},
-{"type":"paragraph","label":"C","text":"For many members, the main benefit is saving money. A homeowner who needs a tile saw for one weekend does not have to spend several hundred dollars. Storage is another advantage, since apartment dwellers rarely have room for a full workshop."},
-{"type":"paragraph","label":"D","text":"Safety is taken seriously. Before borrowing power tools, new members complete a short orientation, and volunteers demonstrate how to use each item properly. Safety glasses and gloves are available for free at the desk."},
-{"type":"paragraph","label":"E","text":"Tool libraries also build community. Many host weekend repair workshops where neighbours fix bicycles, lamps and small appliances together. Organizers say that these events reduce waste and help people meet others who live nearby."}],
-"groups":[
-{"kind":"question","template":"Which paragraph says that members may borrow an item for one week? {q1}"},
-{"kind":"question","template":"Which paragraph says that members leave a deposit for each tool they borrow? {q2}"},
-{"kind":"question","template":"Which paragraph says that safety gloves are provided free of charge? {q3}"},
-{"kind":"question","template":"Which paragraph says that the first tool libraries opened in the 1970s? {q4}"},
-{"kind":"question","template":"Which paragraph says that people in apartments often lack room for a workshop? {q5}"},
-{"kind":"question","template":"Which paragraph says that neighbours repair small appliances together at events? {q6}"},
-{"kind":"question","template":"Which paragraph says that many tool libraries run a shop that sells new tools? {q7}"},
-{"kind":"question","template":"Which paragraph says that volunteers show new members how to use each tool? {q8}"},
-{"kind":"question","template":"Which paragraph says that some members pay less than the regular annual fee? {q9}"}],
-"items":[
-{"id":"q1","options":[{"id":"a","label":"A"},{"id":"b","label":"B"},{"id":"c","label":"C"},{"id":"d","label":"D"},{"id":"e","label":"E"},{"id":"f","label":"Not stated"}],"correctOptionId":"b","explanation":"Paragraph B: members can borrow items for one week."},
-{"id":"q2","options":[{"id":"a","label":"A"},{"id":"b","label":"B"},{"id":"c","label":"C"},{"id":"d","label":"D"},{"id":"e","label":"E"},{"id":"f","label":"Not stated"}],"correctOptionId":"f","explanation":"Fees and late charges are mentioned, but a deposit for each tool is never mentioned."},
-{"id":"q3","options":[{"id":"a","label":"A"},{"id":"b","label":"B"},{"id":"c","label":"C"},{"id":"d","label":"D"},{"id":"e","label":"E"},{"id":"f","label":"Not stated"}],"correctOptionId":"d","explanation":"Paragraph D: safety glasses and gloves are free at the desk."},
-{"id":"q4","options":[{"id":"a","label":"A"},{"id":"b","label":"B"},{"id":"c","label":"C"},{"id":"d","label":"D"},{"id":"e","label":"E"},{"id":"f","label":"Not stated"}],"correctOptionId":"a","explanation":"Paragraph A: the idea began in the 1970s."},
-{"id":"q5","options":[{"id":"a","label":"A"},{"id":"b","label":"B"},{"id":"c","label":"C"},{"id":"d","label":"D"},{"id":"e","label":"E"},{"id":"f","label":"Not stated"}],"correctOptionId":"c","explanation":"Paragraph C: apartment dwellers rarely have room for a full workshop."},
-{"id":"q6","options":[{"id":"a","label":"A"},{"id":"b","label":"B"},{"id":"c","label":"C"},{"id":"d","label":"D"},{"id":"e","label":"E"},{"id":"f","label":"Not stated"}],"correctOptionId":"e","explanation":"Paragraph E: neighbours fix bicycles, lamps and small appliances at repair workshops."},
-{"id":"q7","options":[{"id":"a","label":"A"},{"id":"b","label":"B"},{"id":"c","label":"C"},{"id":"d","label":"D"},{"id":"e","label":"E"},{"id":"f","label":"Not stated"}],"correctOptionId":"f","explanation":"No paragraph says tool libraries sell tools."},
-{"id":"q8","options":[{"id":"a","label":"A"},{"id":"b","label":"B"},{"id":"c","label":"C"},{"id":"d","label":"D"},{"id":"e","label":"E"},{"id":"f","label":"Not stated"}],"correctOptionId":"d","explanation":"Paragraph D: volunteers demonstrate how to use each item properly."},
-{"id":"q9","options":[{"id":"a","label":"A"},{"id":"b","label":"B"},{"id":"c","label":"C"},{"id":"d","label":"D"},{"id":"e","label":"E"},{"id":"f","label":"Not stated"}],"correctOptionId":"b","explanation":"Paragraph B: some libraries offer a reduced rate for students and seniors."}
-]},
-{"schemaVersion":1,"id":"claude-information-03","skill":"reading","format":"information","title":"How cities clear winter roads","minutes":10,
-"blocks":[
-{"type":"paragraph","label":"A","text":"When a snowstorm is forecast, city road crews begin work before the first flake falls. Trucks spread brine, a mixture of salt and water, on major roads. Brine sticks to the pavement better than dry salt and stops ice from bonding to the road."},
-{"type":"paragraph","label":"B","text":"Roads are cleared in a set order. Highways and main bus routes come first, followed by hospital access roads and school zones. Residential streets are usually cleared last, which can take up to 24 hours after the snow stops."},
-{"type":"paragraph","label":"C","text":"Salt is effective only down to about –10°C. At colder temperatures, crews may switch to sand, which gives tires extra grip but does not melt ice. Sand has its own drawbacks: it clogs storm drains in spring and must be swept up afterward."},
-{"type":"paragraph","label":"D","text":"Salt also harms the environment. Runoff carries salt into streams and lakes, and some cities have found that their rivers now contain much more salt than they did fifty years ago. Several municipalities are testing beet juice as a gentler additive."},
-{"type":"paragraph","label":"E","text":"Residents can help. Many cities ask people to clear the sidewalk in front of their homes within 24 hours, and to avoid pushing snow back onto the road. Residents who park on the street during a snow emergency may have their vehicles towed."}],
-"groups":[
-{"kind":"question","template":"Which paragraph says that vehicles parked on the street during a snow emergency may be towed? {q1}"},
-{"kind":"question","template":"Which paragraph says that sand does not melt ice? {q2}"},
-{"kind":"question","template":"Which paragraph says that brine costs more than dry salt? {q3}"},
-{"kind":"question","template":"Which paragraph says that crews begin treating major roads before a storm arrives? {q4}"},
-{"kind":"question","template":"Which paragraph says that beet juice is being tested as an additive? {q5}"},
-{"kind":"question","template":"Which paragraph says that residential streets are cleared last? {q6}"},
-{"kind":"question","template":"Which paragraph says that snowplows are tracked by GPS so residents can follow them online? {q7}"},
-{"kind":"question","template":"Which paragraph says that residents are asked to clear the sidewalk in front of their homes? {q8}"},
-{"kind":"question","template":"Which paragraph says that some rivers now contain much more salt than fifty years ago? {q9}"}],
-"items":[
-{"id":"q1","options":[{"id":"a","label":"A"},{"id":"b","label":"B"},{"id":"c","label":"C"},{"id":"d","label":"D"},{"id":"e","label":"E"},{"id":"f","label":"Not stated"}],"correctOptionId":"e","explanation":"Paragraph E: vehicles parked on the street during a snow emergency may be towed."},
-{"id":"q2","options":[{"id":"a","label":"A"},{"id":"b","label":"B"},{"id":"c","label":"C"},{"id":"d","label":"D"},{"id":"e","label":"E"},{"id":"f","label":"Not stated"}],"correctOptionId":"c","explanation":"Paragraph C: sand gives grip but does not melt ice."},
-{"id":"q3","options":[{"id":"a","label":"A"},{"id":"b","label":"B"},{"id":"c","label":"C"},{"id":"d","label":"D"},{"id":"e","label":"E"},{"id":"f","label":"Not stated"}],"correctOptionId":"f","explanation":"Paragraph A says brine sticks better than dry salt but never mentions cost."},
-{"id":"q4","options":[{"id":"a","label":"A"},{"id":"b","label":"B"},{"id":"c","label":"C"},{"id":"d","label":"D"},{"id":"e","label":"E"},{"id":"f","label":"Not stated"}],"correctOptionId":"a","explanation":"Paragraph A: crews begin work before the first flake falls and spread brine on major roads."},
-{"id":"q5","options":[{"id":"a","label":"A"},{"id":"b","label":"B"},{"id":"c","label":"C"},{"id":"d","label":"D"},{"id":"e","label":"E"},{"id":"f","label":"Not stated"}],"correctOptionId":"d","explanation":"Paragraph D: several municipalities are testing beet juice as a gentler additive."},
-{"id":"q6","options":[{"id":"a","label":"A"},{"id":"b","label":"B"},{"id":"c","label":"C"},{"id":"d","label":"D"},{"id":"e","label":"E"},{"id":"f","label":"Not stated"}],"correctOptionId":"b","explanation":"Paragraph B: residential streets are usually cleared last."},
-{"id":"q7","options":[{"id":"a","label":"A"},{"id":"b","label":"B"},{"id":"c","label":"C"},{"id":"d","label":"D"},{"id":"e","label":"E"},{"id":"f","label":"Not stated"}],"correctOptionId":"f","explanation":"GPS tracking of plows is not mentioned anywhere."},
-{"id":"q8","options":[{"id":"a","label":"A"},{"id":"b","label":"B"},{"id":"c","label":"C"},{"id":"d","label":"D"},{"id":"e","label":"E"},{"id":"f","label":"Not stated"}],"correctOptionId":"e","explanation":"Paragraph E: many cities ask people to clear the sidewalk in front of their homes within 24 hours."},
-{"id":"q9","options":[{"id":"a","label":"A"},{"id":"b","label":"B"},{"id":"c","label":"C"},{"id":"d","label":"D"},{"id":"e","label":"E"},{"id":"f","label":"Not stated"}],"correctOptionId":"d","explanation":"Paragraph D: some cities have found their rivers contain much more salt than fifty years ago."}
-]},
-{"schemaVersion":1,"id":"claude-information-04","skill":"reading","format":"information","title":"Teenagers and sleep","minutes":10,
-"blocks":[
-{"type":"paragraph","label":"A","text":"Teenagers need between eight and ten hours of sleep each night, yet surveys suggest that most get far less. Researchers say that this gap is not just laziness. During adolescence, the body clock shifts later, making it natural for teens to feel sleepy around 11 p.m. or later."},
-{"type":"paragraph","label":"B","text":"Early school start times collide with this shift. A school that begins at 8:00 a.m. forces many students to wake before 6:30. A study of schools in Seattle found that when the first bell moved to 8:45, students slept an average of 34 minutes more per night."},
-{"type":"paragraph","label":"C","text":"Screens are another factor. Blue light from phones may delay the release of melatonin, a hormone that signals the body it is time to sleep. Even so, some researchers believe that the content of what teens watch, such as exciting videos, matters as much as the light itself."},
-{"type":"paragraph","label":"D","text":"Poor sleep affects more than mood. Tired students find it harder to concentrate, and their reaction times slow, which is a particular concern for new drivers. Some studies also link long-term sleep loss to weight gain and weaker immunity."},
-{"type":"paragraph","label":"E","text":"Experts suggest a few simple habits: keep a regular bedtime, avoid caffeine after lunch, and charge phones outside the bedroom. Families who set these rules together often find them easier to follow than rules imposed by parents alone."}],
-"groups":[
-{"kind":"question","template":"Which paragraph says that tired teenagers have slower reaction times? {q1}"},
-{"kind":"question","template":"Which paragraph says that short naps during the day improve students’ test scores? {q2}"},
-{"kind":"question","template":"Which paragraph says that teenagers’ body clocks shift later during adolescence? {q3}"},
-{"kind":"question","template":"Which paragraph says that people should avoid caffeine after lunch? {q4}"},
-{"kind":"question","template":"Which paragraph says that a later school start time gave students more than half an hour of extra sleep? {q5}"},
-{"kind":"question","template":"Which paragraph says that melatonin is a hormone that signals when it is time to sleep? {q6}"},
-{"kind":"question","template":"Which paragraph says that parents should take phones away from teenagers at night? {q7}"},
-{"kind":"question","template":"Which paragraph says that the content teens watch may matter as much as screen light? {q8}"},
-{"kind":"question","template":"Which paragraph says that long-term sleep loss has been linked to weaker immunity? {q9}"}],
-"items":[
-{"id":"q1","options":[{"id":"a","label":"A"},{"id":"b","label":"B"},{"id":"c","label":"C"},{"id":"d","label":"D"},{"id":"e","label":"E"},{"id":"f","label":"Not stated"}],"correctOptionId":"d","explanation":"Paragraph D: tired students’ reaction times slow."},
-{"id":"q2","options":[{"id":"a","label":"A"},{"id":"b","label":"B"},{"id":"c","label":"C"},{"id":"d","label":"D"},{"id":"e","label":"E"},{"id":"f","label":"Not stated"}],"correctOptionId":"f","explanation":"Naps and test scores are not discussed."},
-{"id":"q3","options":[{"id":"a","label":"A"},{"id":"b","label":"B"},{"id":"c","label":"C"},{"id":"d","label":"D"},{"id":"e","label":"E"},{"id":"f","label":"Not stated"}],"correctOptionId":"a","explanation":"Paragraph A: during adolescence, the body clock shifts later."},
-{"id":"q4","options":[{"id":"a","label":"A"},{"id":"b","label":"B"},{"id":"c","label":"C"},{"id":"d","label":"D"},{"id":"e","label":"E"},{"id":"f","label":"Not stated"}],"correctOptionId":"e","explanation":"Paragraph E suggests avoiding caffeine after lunch."},
-{"id":"q5","options":[{"id":"a","label":"A"},{"id":"b","label":"B"},{"id":"c","label":"C"},{"id":"d","label":"D"},{"id":"e","label":"E"},{"id":"f","label":"Not stated"}],"correctOptionId":"b","explanation":"Paragraph B: when the first bell moved to 8:45, students slept 34 minutes more, which is more than half an hour."},
-{"id":"q6","options":[{"id":"a","label":"A"},{"id":"b","label":"B"},{"id":"c","label":"C"},{"id":"d","label":"D"},{"id":"e","label":"E"},{"id":"f","label":"Not stated"}],"correctOptionId":"c","explanation":"Paragraph C defines melatonin as a hormone that signals the body it is time to sleep."},
-{"id":"q7","options":[{"id":"a","label":"A"},{"id":"b","label":"B"},{"id":"c","label":"C"},{"id":"d","label":"D"},{"id":"e","label":"E"},{"id":"f","label":"Not stated"}],"correctOptionId":"f","explanation":"Paragraph E suggests charging phones outside the bedroom and says families set rules together, but it never says parents should take phones away."},
-{"id":"q8","options":[{"id":"a","label":"A"},{"id":"b","label":"B"},{"id":"c","label":"C"},{"id":"d","label":"D"},{"id":"e","label":"E"},{"id":"f","label":"Not stated"}],"correctOptionId":"c","explanation":"Paragraph C: some researchers believe content matters as much as the light itself."},
-{"id":"q9","options":[{"id":"a","label":"A"},{"id":"b","label":"B"},{"id":"c","label":"C"},{"id":"d","label":"D"},{"id":"e","label":"E"},{"id":"f","label":"Not stated"}],"correctOptionId":"d","explanation":"Paragraph D: studies link long-term sleep loss to weight gain and weaker immunity."}
-]},
-{"schemaVersion":1,"id":"claude-information-05","skill":"reading","format":"information","title":"Community fridges","minutes":10,
-"blocks":[
-{"type":"paragraph","label":"A","text":"A community fridge is a refrigerator placed on a public sidewalk or outside a shop, stocked by neighbours and open to anyone who needs food. There are no forms to fill out and no questions asked. The first Canadian fridges appeared in 2020, when many families lost income."},
-{"type":"paragraph","label":"B","text":"Anyone can donate, but there are rules. Food must be sealed or whole, such as unopened yogurt or fresh fruit. Homemade meals and raw meat are not accepted, and donors should write the date on anything they leave. Volunteers check the fridge daily and throw out anything past its date."},
-{"type":"paragraph","label":"C","text":"Running a fridge costs less than most people expect. A used refrigerator can often be donated, and a local business may supply the electricity. The largest cost is usually a weatherproof shelter, which can run about $800 if built from new lumber."},
-{"type":"paragraph","label":"D","text":"Critics raise concerns. Some neighbours worry about noise, pests and litter around the fridge. Organizers respond by cleaning the area each morning and by putting up signs that remind people to take only what they need."},
-{"type":"paragraph","label":"E","text":"Supporters argue the fridges do more than feed people. They keep edible food out of landfills, since stores and restaurants can donate surplus items instead of throwing them away, and they give neighbours a way to help one another without any paperwork."}],
-"groups":[
-{"kind":"question","template":"Which paragraph says that raw meat cannot be donated? {q1}"},
-{"kind":"question","template":"Which paragraph says that most community fridges are located inside schools? {q2}"},
-{"kind":"question","template":"Which paragraph says that signs remind people to take only what they need? {q3}"},
-{"kind":"question","template":"Which paragraph says that the first Canadian community fridges appeared in 2020? {q4}"},
-{"kind":"question","template":"Which paragraph says that a weatherproof shelter can cost about $800? {q5}"},
-{"kind":"question","template":"Which paragraph says that stores and restaurants can donate surplus food instead of throwing it away? {q6}"},
-{"kind":"question","template":"Which paragraph says that donors must show identification before leaving food? {q7}"},
-{"kind":"question","template":"Which paragraph says that volunteers throw out food that is past its date? {q8}"},
-{"kind":"question","template":"Which paragraph says that people who use the fridge do not have to fill out forms? {q9}"}],
-"items":[
-{"id":"q1","options":[{"id":"a","label":"A"},{"id":"b","label":"B"},{"id":"c","label":"C"},{"id":"d","label":"D"},{"id":"e","label":"E"},{"id":"f","label":"Not stated"}],"correctOptionId":"b","explanation":"Paragraph B: homemade meals and raw meat are not accepted."},
-{"id":"q2","options":[{"id":"a","label":"A"},{"id":"b","label":"B"},{"id":"c","label":"C"},{"id":"d","label":"D"},{"id":"e","label":"E"},{"id":"f","label":"Not stated"}],"correctOptionId":"f","explanation":"Fridges are described as being on sidewalks or outside shops. Schools are never mentioned."},
-{"id":"q3","options":[{"id":"a","label":"A"},{"id":"b","label":"B"},{"id":"c","label":"C"},{"id":"d","label":"D"},{"id":"e","label":"E"},{"id":"f","label":"Not stated"}],"correctOptionId":"d","explanation":"Paragraph D: organizers put up signs reminding people to take only what they need."},
-{"id":"q4","options":[{"id":"a","label":"A"},{"id":"b","label":"B"},{"id":"c","label":"C"},{"id":"d","label":"D"},{"id":"e","label":"E"},{"id":"f","label":"Not stated"}],"correctOptionId":"a","explanation":"Paragraph A: the first Canadian fridges appeared in 2020."},
-{"id":"q5","options":[{"id":"a","label":"A"},{"id":"b","label":"B"},{"id":"c","label":"C"},{"id":"d","label":"D"},{"id":"e","label":"E"},{"id":"f","label":"Not stated"}],"correctOptionId":"c","explanation":"Paragraph C: a weatherproof shelter can run about $800 if built from new lumber."},
-{"id":"q6","options":[{"id":"a","label":"A"},{"id":"b","label":"B"},{"id":"c","label":"C"},{"id":"d","label":"D"},{"id":"e","label":"E"},{"id":"f","label":"Not stated"}],"correctOptionId":"e","explanation":"Paragraph E: stores and restaurants can donate surplus items instead of throwing them away."},
-{"id":"q7","options":[{"id":"a","label":"A"},{"id":"b","label":"B"},{"id":"c","label":"C"},{"id":"d","label":"D"},{"id":"e","label":"E"},{"id":"f","label":"Not stated"}],"correctOptionId":"f","explanation":"Paragraph B lists rules for donors, but identification is not among them."},
-{"id":"q8","options":[{"id":"a","label":"A"},{"id":"b","label":"B"},{"id":"c","label":"C"},{"id":"d","label":"D"},{"id":"e","label":"E"},{"id":"f","label":"Not stated"}],"correctOptionId":"b","explanation":"Paragraph B: volunteers check the fridge daily and throw out anything past its date."},
-{"id":"q9","options":[{"id":"a","label":"A"},{"id":"b","label":"B"},{"id":"c","label":"C"},{"id":"d","label":"D"},{"id":"e","label":"E"},{"id":"f","label":"Not stated"}],"correctOptionId":"a","explanation":"Paragraph A: there are no forms to fill out and no questions asked."}
-]}
+  {
+    "schemaVersion": 1,
+    "id": "claude-information-01",
+    "skill": "reading",
+    "format": "information",
+    "title": "Rooftop beekeeping in the city",
+    "minutes": 10,
+    "blocks": [
+      {
+        "type": "paragraph",
+        "label": "A",
+        "text": "Rooftop beekeeping has grown steadily in Canadian cities over the past decade. Cities such as Vancouver and Toronto now have hundreds of registered hives. Supporters say the hives help pollinate nearby parks and community gardens, which often lack wild pollinators."
+      },
+      {
+        "type": "paragraph",
+        "label": "B",
+        "text": "New beekeepers must first take a short course. Most courses last two weekends and teach hive inspection, safe use of smoke and how to spot common diseases. Students usually practise on a teaching hive before they are allowed to keep their own colony."
+      },
+      {
+        "type": "paragraph",
+        "label": "C",
+        "text": "Rooftops offer some advantages. They are warm, quiet and out of the way of pedestrians. However, strong wind can be a problem, so beekeepers often build low barriers around the hives. Access also matters: a heavy hive box is difficult to carry up a narrow ladder."
+      },
+      {
+        "type": "paragraph",
+        "label": "D",
+        "text": "City honey tastes different from rural honey because city bees visit a wide variety of plants in gardens and along streets. A single jar from a downtown hive may carry hints of linden, clover and herbs. Honey from two hives only a few blocks apart can even differ in colour."
+      },
+      {
+        "type": "paragraph",
+        "label": "E",
+        "text": "Not everyone welcomes the trend. Some ecologists warn that large numbers of honeybees can compete with native bees for flowers. They suggest that cities should plant more wildflowers before adding more hives, so that both groups have enough food."
+      }
+    ],
+    "groups": [
+      {
+        "kind": "question",
+        "template": "Which paragraph says that some ecologists worry that honeybees may compete with native bees for food? {q1}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that beekeeping courses usually take two weekends? {q2}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that beekeepers must pass an exam before they may keep bees? {q3}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that rooftop hives are unlikely to disturb people walking below? {q4}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that hives can help pollinate community gardens? {q5}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that honey from hives only a few blocks apart can differ in colour? {q6}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that Vancouver has more hives than any other Canadian city? {q7}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that strong wind can be a problem on rooftops? {q8}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that students learn to recognize hive diseases? {q9}"
+      }
+    ],
+    "items": [
+      {
+        "id": "q1",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "e",
+        "explanation": "Paragraph E: some ecologists warn that honeybees can compete with native bees for flowers."
+      },
+      {
+        "id": "q2",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Paragraph B: most courses last two weekends."
+      },
+      {
+        "id": "q3",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "f",
+        "explanation": "Paragraph B mentions a course and practice on a teaching hive, but no exam is mentioned anywhere."
+      },
+      {
+        "id": "q4",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "Paragraph C says rooftops are quiet and out of the way of pedestrians."
+      },
+      {
+        "id": "q5",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "Paragraph A: supporters say hives help pollinate parks and community gardens."
+      },
+      {
+        "id": "q6",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "Paragraph D: honey from two hives a few blocks apart can differ in colour."
+      },
+      {
+        "id": "q7",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "f",
+        "explanation": "Paragraph A says Vancouver and Toronto have hundreds of hives but never compares them with other cities."
+      },
+      {
+        "id": "q8",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "Paragraph C: strong wind can be a problem, so beekeepers build low barriers."
+      },
+      {
+        "id": "q9",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Paragraph B: courses teach students how to spot common diseases."
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-information-02",
+    "skill": "reading",
+    "format": "information",
+    "title": "Borrowing tools from a tool library",
+    "minutes": 10,
+    "blocks": [
+      {
+        "type": "paragraph",
+        "label": "A",
+        "text": "A tool library works like a book library, except that members borrow drills, ladders and saws instead of novels. The idea began in the 1970s in the United States and has spread to many Canadian towns, where tool libraries are usually run by volunteers in donated spaces."
+      },
+      {
+        "type": "paragraph",
+        "label": "B",
+        "text": "Most tool libraries charge a modest annual fee, often between $30 and $60. Some offer a reduced rate for students and seniors. Members can borrow items for one week, and a late fee of a few dollars per day applies if tools come back after the due date."
+      },
+      {
+        "type": "paragraph",
+        "label": "C",
+        "text": "For many members, the main benefit is saving money. A homeowner who needs a tile saw for one weekend does not have to spend several hundred dollars. Storage is another advantage, since apartment dwellers rarely have room for a full workshop."
+      },
+      {
+        "type": "paragraph",
+        "label": "D",
+        "text": "Safety is taken seriously. Before borrowing power tools, new members complete a short orientation, and volunteers demonstrate how to use each item properly. Safety glasses and gloves are available for free at the desk."
+      },
+      {
+        "type": "paragraph",
+        "label": "E",
+        "text": "Tool libraries also build community. Many host weekend repair workshops where neighbours fix bicycles, lamps and small appliances together. Organizers say that these events reduce waste and help people meet others who live nearby."
+      }
+    ],
+    "groups": [
+      {
+        "kind": "question",
+        "template": "Which paragraph says that members may borrow an item for one week? {q1}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that members leave a deposit for each tool they borrow? {q2}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that safety gloves are provided free of charge? {q3}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that the first tool libraries opened in the 1970s? {q4}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that people in apartments often lack room for a workshop? {q5}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that neighbours repair small appliances together at events? {q6}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that many tool libraries run a shop that sells new tools? {q7}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that volunteers show new members how to use each tool? {q8}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that some members pay less than the regular annual fee? {q9}"
+      }
+    ],
+    "items": [
+      {
+        "id": "q1",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Paragraph B: members can borrow items for one week."
+      },
+      {
+        "id": "q2",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "f",
+        "explanation": "Fees and late charges are mentioned, but a deposit for each tool is never mentioned."
+      },
+      {
+        "id": "q3",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "Paragraph D: safety glasses and gloves are free at the desk."
+      },
+      {
+        "id": "q4",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "Paragraph A: the idea began in the 1970s."
+      },
+      {
+        "id": "q5",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "Paragraph C: apartment dwellers rarely have room for a full workshop."
+      },
+      {
+        "id": "q6",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "e",
+        "explanation": "Paragraph E: neighbours fix bicycles, lamps and small appliances at repair workshops."
+      },
+      {
+        "id": "q7",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "f",
+        "explanation": "No paragraph says tool libraries sell tools."
+      },
+      {
+        "id": "q8",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "Paragraph D: volunteers demonstrate how to use each item properly."
+      },
+      {
+        "id": "q9",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Paragraph B: some libraries offer a reduced rate for students and seniors."
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-information-03",
+    "skill": "reading",
+    "format": "information",
+    "title": "How cities clear winter roads",
+    "minutes": 10,
+    "blocks": [
+      {
+        "type": "paragraph",
+        "label": "A",
+        "text": "When a snowstorm is forecast, city road crews begin work before the first flake falls. Trucks spread brine, a mixture of salt and water, on major roads. Brine sticks to the pavement better than dry salt and stops ice from bonding to the road."
+      },
+      {
+        "type": "paragraph",
+        "label": "B",
+        "text": "Roads are cleared in a set order. Highways and main bus routes come first, followed by hospital access roads and school zones. Residential streets are usually cleared last, which can take up to 24 hours after the snow stops."
+      },
+      {
+        "type": "paragraph",
+        "label": "C",
+        "text": "Salt is effective only down to about –10°C. At colder temperatures, crews may switch to sand, which gives tires extra grip but does not melt ice. Sand has its own drawbacks: it clogs storm drains in spring and must be swept up afterward."
+      },
+      {
+        "type": "paragraph",
+        "label": "D",
+        "text": "Salt also harms the environment. Runoff carries salt into streams and lakes, and some cities have found that their rivers now contain much more salt than they did fifty years ago. Several municipalities are testing beet juice as a gentler additive."
+      },
+      {
+        "type": "paragraph",
+        "label": "E",
+        "text": "Residents can help. Many cities ask people to clear the sidewalk in front of their homes within 24 hours, and to avoid pushing snow back onto the road. Residents who park on the street during a snow emergency may have their vehicles towed."
+      }
+    ],
+    "groups": [
+      {
+        "kind": "question",
+        "template": "Which paragraph says that vehicles parked on the street during a snow emergency may be towed? {q1}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that sand does not melt ice? {q2}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that brine costs more than dry salt? {q3}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that crews begin treating major roads before a storm arrives? {q4}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that beet juice is being tested as an additive? {q5}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that residential streets are cleared last? {q6}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that snowplows are tracked by GPS so residents can follow them online? {q7}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that residents are asked to clear the sidewalk in front of their homes? {q8}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that some rivers now contain much more salt than fifty years ago? {q9}"
+      }
+    ],
+    "items": [
+      {
+        "id": "q1",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "e",
+        "explanation": "Paragraph E: vehicles parked on the street during a snow emergency may be towed."
+      },
+      {
+        "id": "q2",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "Paragraph C: sand gives grip but does not melt ice."
+      },
+      {
+        "id": "q3",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "f",
+        "explanation": "Paragraph A says brine sticks better than dry salt but never mentions cost."
+      },
+      {
+        "id": "q4",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "Paragraph A: crews begin work before the first flake falls and spread brine on major roads."
+      },
+      {
+        "id": "q5",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "Paragraph D: several municipalities are testing beet juice as a gentler additive."
+      },
+      {
+        "id": "q6",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Paragraph B: residential streets are usually cleared last."
+      },
+      {
+        "id": "q7",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "f",
+        "explanation": "GPS tracking of plows is not mentioned anywhere."
+      },
+      {
+        "id": "q8",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "e",
+        "explanation": "Paragraph E: many cities ask people to clear the sidewalk in front of their homes within 24 hours."
+      },
+      {
+        "id": "q9",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "Paragraph D: some cities have found their rivers contain much more salt than fifty years ago."
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-information-04",
+    "skill": "reading",
+    "format": "information",
+    "title": "Teenagers and sleep",
+    "minutes": 10,
+    "blocks": [
+      {
+        "type": "paragraph",
+        "label": "A",
+        "text": "Teenagers need between eight and ten hours of sleep each night, yet surveys suggest that most get far less. Researchers say that this gap is not just laziness. During adolescence, the body clock shifts later, making it natural for teens to feel sleepy around 11 p.m. or later."
+      },
+      {
+        "type": "paragraph",
+        "label": "B",
+        "text": "Early school start times collide with this shift. A school that begins at 8:00 a.m. forces many students to wake before 6:30. A study of schools in Seattle found that when the first bell moved to 8:45, students slept an average of 34 minutes more per night."
+      },
+      {
+        "type": "paragraph",
+        "label": "C",
+        "text": "Screens are another factor. Blue light from phones may delay the release of melatonin, a hormone that signals the body it is time to sleep. Even so, some researchers believe that the content of what teens watch, such as exciting videos, matters as much as the light itself."
+      },
+      {
+        "type": "paragraph",
+        "label": "D",
+        "text": "Poor sleep affects more than mood. Tired students find it harder to concentrate, and their reaction times slow, which is a particular concern for new drivers. Some studies also link long-term sleep loss to weight gain and weaker immunity."
+      },
+      {
+        "type": "paragraph",
+        "label": "E",
+        "text": "Experts suggest a few simple habits: keep a regular bedtime, avoid caffeine after lunch, and charge phones outside the bedroom. Families who set these rules together often find them easier to follow than rules imposed by parents alone."
+      }
+    ],
+    "groups": [
+      {
+        "kind": "question",
+        "template": "Which paragraph says that tired teenagers have slower reaction times? {q1}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that short naps during the day improve students’ test scores? {q2}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that teenagers’ body clocks shift later during adolescence? {q3}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that people should avoid caffeine after lunch? {q4}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that a later school start time gave students more than half an hour of extra sleep? {q5}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that melatonin is a hormone that signals when it is time to sleep? {q6}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that parents should take phones away from teenagers at night? {q7}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that the content teens watch may matter as much as screen light? {q8}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that long-term sleep loss has been linked to weaker immunity? {q9}"
+      }
+    ],
+    "items": [
+      {
+        "id": "q1",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "Paragraph D: tired students’ reaction times slow."
+      },
+      {
+        "id": "q2",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "f",
+        "explanation": "Naps and test scores are not discussed."
+      },
+      {
+        "id": "q3",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "Paragraph A: during adolescence, the body clock shifts later."
+      },
+      {
+        "id": "q4",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "e",
+        "explanation": "Paragraph E suggests avoiding caffeine after lunch."
+      },
+      {
+        "id": "q5",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Paragraph B: when the first bell moved to 8:45, students slept 34 minutes more, which is more than half an hour."
+      },
+      {
+        "id": "q6",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "Paragraph C defines melatonin as a hormone that signals the body it is time to sleep."
+      },
+      {
+        "id": "q7",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "f",
+        "explanation": "Paragraph E suggests charging phones outside the bedroom and says families set rules together, but it never says parents should take phones away."
+      },
+      {
+        "id": "q8",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "Paragraph C: some researchers believe content matters as much as the light itself."
+      },
+      {
+        "id": "q9",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "Paragraph D: studies link long-term sleep loss to weight gain and weaker immunity."
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-information-05",
+    "skill": "reading",
+    "format": "information",
+    "title": "Community fridges",
+    "minutes": 10,
+    "blocks": [
+      {
+        "type": "paragraph",
+        "label": "A",
+        "text": "A community fridge is a refrigerator placed on a public sidewalk or outside a shop, stocked by neighbours and open to anyone who needs food. There are no forms to fill out and no questions asked. The first Canadian fridges appeared in 2020, when many families lost income."
+      },
+      {
+        "type": "paragraph",
+        "label": "B",
+        "text": "Anyone can donate, but there are rules. Food must be sealed or whole, such as unopened yogurt or fresh fruit. Homemade meals and raw meat are not accepted, and donors should write the date on anything they leave. Volunteers check the fridge daily and throw out anything past its date."
+      },
+      {
+        "type": "paragraph",
+        "label": "C",
+        "text": "Running a fridge costs less than most people expect. A used refrigerator can often be donated, and a local business may supply the electricity. The largest cost is usually a weatherproof shelter, which can run about $800 if built from new lumber."
+      },
+      {
+        "type": "paragraph",
+        "label": "D",
+        "text": "Critics raise concerns. Some neighbours worry about noise, pests and litter around the fridge. Organizers respond by cleaning the area each morning and by putting up signs that remind people to take only what they need."
+      },
+      {
+        "type": "paragraph",
+        "label": "E",
+        "text": "Supporters argue the fridges do more than feed people. They keep edible food out of landfills, since stores and restaurants can donate surplus items instead of throwing them away, and they give neighbours a way to help one another without any paperwork."
+      }
+    ],
+    "groups": [
+      {
+        "kind": "question",
+        "template": "Which paragraph says that raw meat cannot be donated? {q1}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that most community fridges are located inside schools? {q2}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that signs remind people to take only what they need? {q3}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that the first Canadian community fridges appeared in 2020? {q4}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that a weatherproof shelter can cost about $800? {q5}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that stores and restaurants can donate surplus food instead of throwing it away? {q6}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that donors must show identification before leaving food? {q7}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that volunteers throw out food that is past its date? {q8}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that people who use the fridge do not have to fill out forms? {q9}"
+      }
+    ],
+    "items": [
+      {
+        "id": "q1",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Paragraph B: homemade meals and raw meat are not accepted."
+      },
+      {
+        "id": "q2",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "f",
+        "explanation": "Fridges are described as being on sidewalks or outside shops. Schools are never mentioned."
+      },
+      {
+        "id": "q3",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "Paragraph D: organizers put up signs reminding people to take only what they need."
+      },
+      {
+        "id": "q4",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "Paragraph A: the first Canadian fridges appeared in 2020."
+      },
+      {
+        "id": "q5",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "Paragraph C: a weatherproof shelter can run about $800 if built from new lumber."
+      },
+      {
+        "id": "q6",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "e",
+        "explanation": "Paragraph E: stores and restaurants can donate surplus items instead of throwing them away."
+      },
+      {
+        "id": "q7",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "f",
+        "explanation": "Paragraph B lists rules for donors, but identification is not among them."
+      },
+      {
+        "id": "q8",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Paragraph B: volunteers check the fridge daily and throw out anything past its date."
+      },
+      {
+        "id": "q9",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "Paragraph A: there are no forms to fill out and no questions asked."
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-information-06",
+    "skill": "reading",
+    "format": "information",
+    "title": "Growing the urban tree canopy",
+    "minutes": 10,
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Many Canadian cities have set targets to expand their urban tree canopy. Trees shade streets, absorb rainwater and lower summer temperatures. Planners say that a neighbourhood with mature trees can be several degrees cooler on a hot afternoon than a nearby street with few trees.",
+        "label": "A"
+      },
+      {
+        "type": "paragraph",
+        "text": "Planting a street tree is harder than digging a hole. Young trees need enough soil to spread their roots, but sidewalks and pipes leave little room. Crews now replace packed soil with a looser mix, and some cities build shared trenches that let roots connect beneath the pavement.",
+        "label": "B"
+      },
+      {
+        "type": "paragraph",
+        "text": "Choosing which trees to plant also matters. When the emerald ash borer destroyed ash trees across eastern Canada, streets lined with a single species lost nearly every tree. Foresters now recommend a mix of native and hardy species so that one pest cannot wipe out an entire street.",
+        "label": "C"
+      },
+      {
+        "type": "paragraph",
+        "text": "Residents play a part as well. Young trees need regular watering for their first three years, and city crews cannot reach every one. In some cities, homeowners who agree to water and mulch a tree can receive it for free during spring giveaway events.",
+        "label": "D"
+      },
+      {
+        "type": "paragraph",
+        "text": "Not everyone welcomes new trees. Roots can lift sidewalks, fallen leaves clog drains, and pruning must be done in cycles. Some residents complain about the cost of cleanup, though city staff argue that the benefits for health and comfort outweigh these problems.",
+        "label": "E"
+      }
+    ],
+    "groups": [
+      {
+        "kind": "question",
+        "template": "Which paragraph says that young trees need regular watering in their first three years? {q1}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that roots can lift sidewalks? {q2}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that planting only one species leaves a street at risk from a single pest? {q3}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that some homeowners can receive a tree for free? {q4}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that planting a tree raises the value of nearby homes? {q5}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that neighbourhoods with mature trees can be several degrees cooler? {q6}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that crews plant trees at night to avoid traffic? {q7}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that shared trenches let roots connect under pavement? {q8}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that the tallest street trees in Canada are in Vancouver? {q9}"
+      }
+    ],
+    "items": [
+      {
+        "id": "q1",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "Paragraph D says young trees need watering for three years."
+      },
+      {
+        "id": "q2",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "e",
+        "explanation": "Paragraph E lists lifted sidewalks as one problem with trees."
+      },
+      {
+        "id": "q3",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "Paragraph C explains that streets with a single species lost nearly every tree to the emerald ash borer."
+      },
+      {
+        "id": "q4",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "Paragraph D says homeowners who agree to water and mulch can get free trees."
+      },
+      {
+        "id": "q5",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "f",
+        "explanation": "Property values are not mentioned in any paragraph."
+      },
+      {
+        "id": "q6",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "Paragraph A says a neighbourhood with mature trees can be several degrees cooler."
+      },
+      {
+        "id": "q7",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "f",
+        "explanation": "Nighttime planting is not mentioned."
+      },
+      {
+        "id": "q8",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Paragraph B describes shared trenches that connect roots beneath the pavement."
+      },
+      {
+        "id": "q9",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "f",
+        "explanation": "No paragraph names any city or the tallest trees."
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-information-07",
+    "skill": "reading",
+    "format": "information",
+    "title": "E-bikes and the daily commute",
+    "minutes": 10,
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "An e-bike has a small electric motor that helps the rider while pedalling. In most provinces the motor is limited to 500 watts and assistance stops at 32 km/h. Because of these limits, riders are treated like cyclists and do not need a driver’s licence.",
+        "label": "A"
+      },
+      {
+        "type": "paragraph",
+        "text": "Commuters say the main benefit is arriving without being soaked in sweat. A 10 km trip that takes about 45 minutes on a regular bicycle takes roughly 30 minutes on an e-bike. Many riders say they now use their bikes in place of short car trips.",
+        "label": "B"
+      },
+      {
+        "type": "paragraph",
+        "text": "An e-bike costs between $1,500 and $4,000, and the battery typically lasts about five years. Charging costs only a few cents per trip, which is far less than fuel and parking. Some cities offer rebates to help residents with the purchase price.",
+        "label": "C"
+      },
+      {
+        "type": "paragraph",
+        "text": "Safety is a concern. Higher speeds mean longer stopping distances, and hospitals report more bicycle injuries as e-bike use grows. Most injuries are minor, however, and cities are building protected lanes to separate riders from traffic. Helmets are strongly recommended.",
+        "label": "D"
+      },
+      {
+        "type": "paragraph",
+        "text": "Theft is another issue because e-bikes are valuable. Owners are advised to use two different locks and to register the serial number with the police. Some employers provide secure bike rooms, and many home insurance companies offer low-cost coverage for e-bikes.",
+        "label": "E"
+      }
+    ],
+    "groups": [
+      {
+        "kind": "question",
+        "template": "Which paragraph says that e-bike riders do not need a driver’s licence? {q1}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that owners should register the serial number? {q2}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that a 10 km commute takes about 30 minutes? {q3}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that batteries typically last about five years? {q4}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that most e-bike injuries are minor? {q5}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that some cities offer rebates? {q6}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that cities are building protected bike lanes? {q7}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that e-bikes are allowed on all hiking trails? {q8}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that employers pay for replacement batteries? {q9}"
+      }
+    ],
+    "items": [
+      {
+        "id": "q1",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "Paragraph A says riders are treated like cyclists and need no licence."
+      },
+      {
+        "id": "q2",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "e",
+        "explanation": "Paragraph E advises registering the serial number with the police."
+      },
+      {
+        "id": "q3",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Paragraph B gives 30 minutes on an e-bike versus 45 on a bicycle."
+      },
+      {
+        "id": "q4",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "Paragraph C gives about five years for the battery."
+      },
+      {
+        "id": "q5",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "Paragraph D states that most injuries are minor."
+      },
+      {
+        "id": "q6",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "Paragraph C says some cities offer rebates on the purchase price."
+      },
+      {
+        "id": "q7",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "Paragraph D mentions protected lanes."
+      },
+      {
+        "id": "q8",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "f",
+        "explanation": "Trail access is not mentioned."
+      },
+      {
+        "id": "q9",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "f",
+        "explanation": "Paragraph E mentions secure bike rooms, not battery costs."
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-information-08",
+    "skill": "reading",
+    "format": "information",
+    "title": "Restoring the old train station",
+    "minutes": 10,
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "The Millbrook train station was built in 1912 and served the town for more than fifty years. After passenger service ended, the building stood empty for three decades. When the owner offered it for sale, the town council bought it for one dollar.",
+        "label": "A"
+      },
+      {
+        "type": "paragraph",
+        "text": "Early inspections showed that restoration would be harder than expected. The roof leaked, and workers found asbestos in the walls. As a result, the cost of the project doubled from two million dollars to four million, and the opening was delayed by a year.",
+        "label": "B"
+      },
+      {
+        "type": "paragraph",
+        "text": "Local residents contributed in many ways. About 200 volunteers donated their time. A local carpenter rebuilt the ticket windows using old photographs as a guide, and students at the elementary school designed and painted tiles for the entrance hall.",
+        "label": "C"
+      },
+      {
+        "type": "paragraph",
+        "text": "The restored station now holds a café, a small museum and a visitor centre. On Saturdays a farmers’ market is held in the former freight shed, which draws shoppers from nearby villages as well as from town.",
+        "label": "D"
+      },
+      {
+        "type": "paragraph",
+        "text": "The project has its critics. Some residents argued that the money should have gone to a new arena. Supporters point out that tourism has grown by 15 percent since the reopening. The council has promised to review the project’s finances in two years.",
+        "label": "E"
+      }
+    ],
+    "groups": [
+      {
+        "kind": "question",
+        "template": "Which paragraph says that the station will soon be used again by passenger trains? {q1}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that students made tiles for the entrance hall? {q2}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that the town paid only one dollar for the building? {q3}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that a farmers’ market takes place in the former freight shed? {q4}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that the original architect came from Montréal? {q5}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that the project cost twice the original estimate? {q6}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that some residents wanted money spent on an arena? {q7}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that the council will review the finances after two years? {q8}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that old photographs helped a carpenter rebuild the ticket windows? {q9}"
+      }
+    ],
+    "items": [
+      {
+        "id": "q1",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "f",
+        "explanation": "No paragraph mentions future train service."
+      },
+      {
+        "id": "q2",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "Paragraph C says elementary students painted tiles."
+      },
+      {
+        "id": "q3",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "Paragraph A says the council bought the station for one dollar."
+      },
+      {
+        "id": "q4",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "Paragraph D describes a Saturday market in the freight shed."
+      },
+      {
+        "id": "q5",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "f",
+        "explanation": "The architect is never mentioned."
+      },
+      {
+        "id": "q6",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Paragraph B says the cost doubled to four million dollars."
+      },
+      {
+        "id": "q7",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "e",
+        "explanation": "Paragraph E reports that some residents preferred an arena."
+      },
+      {
+        "id": "q8",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "e",
+        "explanation": "Paragraph E says the council promised a review in two years."
+      },
+      {
+        "id": "q9",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "Paragraph C says the carpenter used old photographs."
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-information-09",
+    "skill": "reading",
+    "format": "information",
+    "title": "Learning a language with apps",
+    "minutes": 10,
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Language apps have been downloaded hundreds of millions of times. Most break lessons into short sessions of five to ten minutes, which suits busy learners. To keep people returning, many use game features such as points, rewards and daily streaks.",
+        "label": "A"
+      },
+      {
+        "type": "paragraph",
+        "text": "Researchers who followed learners for twelve weeks found that app users improved their vocabulary and reading skills. Gains in speaking, however, were small. Experts therefore suggest that learners combine an app with real conversation, such as a weekly chat with a native speaker.",
+        "label": "B"
+      },
+      {
+        "type": "paragraph",
+        "text": "Newer apps use speech recognition and artificial intelligence. A learner can practise ordering a meal or booking a hotel with a virtual partner. Critics warn that the feedback can be inaccurate, especially for accents the software has not been trained to understand.",
+        "label": "C"
+      },
+      {
+        "type": "paragraph",
+        "text": "Most apps offer a free version supported by advertising. A paid subscription, usually around ten dollars a month, removes the ads and adds extra lessons. Some public libraries give members free access to a paid app through their library cards.",
+        "label": "D"
+      },
+      {
+        "type": "paragraph",
+        "text": "Keeping going is the real challenge. Surveys suggest about half of users stop within a month. Learners who succeed tend to set a fixed time each day and join an online group. Teachers also recommend studying with a friend to stay motivated.",
+        "label": "E"
+      }
+    ],
+    "groups": [
+      {
+        "kind": "question",
+        "template": "Which paragraph says that app users improved vocabulary more than speaking? {q1}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that about half of users quit within a month? {q2}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that apps are more effective than classroom courses? {q3}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that app lessons are usually five to ten minutes long? {q4}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that feedback from speech tools may be inaccurate? {q5}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that learners who set a fixed daily time tend to succeed? {q6}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that library members can use a paid app for free? {q7}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that most app users are under 25? {q8}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that a virtual partner can help learners practise ordering a meal? {q9}"
+      }
+    ],
+    "items": [
+      {
+        "id": "q1",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Paragraph B reports that vocabulary improved but speaking gains were small."
+      },
+      {
+        "id": "q2",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "e",
+        "explanation": "Paragraph E says about half stop within a month."
+      },
+      {
+        "id": "q3",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "f",
+        "explanation": "No paragraph compares apps with classes."
+      },
+      {
+        "id": "q4",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "Paragraph A says most lessons are five to ten minutes."
+      },
+      {
+        "id": "q5",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "Paragraph C says critics warn about inaccurate feedback."
+      },
+      {
+        "id": "q6",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "e",
+        "explanation": "Paragraph E says successful learners set a fixed time each day."
+      },
+      {
+        "id": "q7",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "Paragraph D says some libraries give free access through library cards."
+      },
+      {
+        "id": "q8",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "f",
+        "explanation": "User age is not mentioned."
+      },
+      {
+        "id": "q9",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "Paragraph C gives ordering a meal as an example."
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-information-10",
+    "skill": "reading",
+    "format": "information",
+    "title": "The modern public library",
+    "minutes": 10,
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Today’s public libraries are much more than places to borrow books. Many lend tools, garden seeds, board games and musical instruments. A resident who needs a hammer for one afternoon or a guitar for one month can simply borrow it with a library card.",
+        "label": "A"
+      },
+      {
+        "type": "paragraph",
+        "text": "Digital services have grown quickly. Borrowers can download e-books and audiobooks through a library app, and several large systems now report that they lend more digital items than printed ones. Libraries also offer streaming music and online learning courses at no charge.",
+        "label": "B"
+      },
+      {
+        "type": "paragraph",
+        "text": "Libraries help people in practical ways. They run computer classes for seniors, free tax clinics each spring and workshops for job seekers. Newcomers to Canada can join conversation circles to practise English with volunteers in a relaxed setting.",
+        "label": "C"
+      },
+      {
+        "type": "paragraph",
+        "text": "Many branches have been redesigned. New floor plans include quiet study rooms, maker labs with 3D printers and small recording studios. During exam periods, some libraries stay open late so that students have a calm place to study.",
+        "label": "D"
+      },
+      {
+        "type": "paragraph",
+        "text": "Most libraries are funded through municipal taxes, with some help from donations. Library boards often ask for stable funding so they can plan ahead. Volunteer groups known as Friends of the Library raise extra money by holding used-book sales.",
+        "label": "E"
+      }
+    ],
+    "groups": [
+      {
+        "kind": "question",
+        "template": "Which paragraph says that used-book sales are held by volunteer groups? {q1}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that some libraries stay open late during exams? {q2}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that libraries charge a fee to use 3D printers? {q3}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that some systems lend more digital items than printed ones? {q4}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that recording studios have been added to some branches? {q5}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that a library card works at any library in the country? {q6}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that newcomers can practise English at conversation circles? {q7}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that tax clinics are offered each spring? {q8}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that borrowers can take home musical instruments? {q9}"
+      }
+    ],
+    "items": [
+      {
+        "id": "q1",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "e",
+        "explanation": "Paragraph E says Friends of the Library hold used-book sales."
+      },
+      {
+        "id": "q2",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "Paragraph D says some libraries extend hours during exam periods."
+      },
+      {
+        "id": "q3",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "f",
+        "explanation": "Fees for 3D printers are not mentioned."
+      },
+      {
+        "id": "q4",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Paragraph B says several large systems lend more digital than printed items."
+      },
+      {
+        "id": "q5",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "Paragraph D lists recording studios in new floor plans."
+      },
+      {
+        "id": "q6",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "f",
+        "explanation": "No paragraph discusses cards across the country."
+      },
+      {
+        "id": "q7",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "Paragraph C describes conversation circles with volunteers."
+      },
+      {
+        "id": "q8",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "Paragraph C mentions free tax clinics each spring."
+      },
+      {
+        "id": "q9",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "Paragraph A lists musical instruments among the items lent."
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-information-11",
+    "skill": "reading",
+    "format": "information",
+    "title": "Reducing food waste in supermarkets",
+    "minutes": 10,
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "A large share of the food produced in Canada is never eaten. Supermarkets are responsible for part of this waste, most of which comes from fresh produce, bread and dairy products. Managers say that even small improvements can save thousands of dollars each year.",
+        "label": "A"
+      },
+      {
+        "type": "paragraph",
+        "text": "One cause of waste is confusion over “best before” dates. These dates describe quality, not safety, and many foods are fine to eat after the date has passed. Some stores now put discount stickers on items that are close to the date rather than throwing them away.",
+        "label": "B"
+      },
+      {
+        "type": "paragraph",
+        "text": "New services help move food before it spoils. Phone apps let shoppers buy discounted food at the end of the day, and some chains sell misshapen but perfectly good fruit and vegetables at about 30 percent less than regular produce.",
+        "label": "C"
+      },
+      {
+        "type": "paragraph",
+        "text": "Stores also donate unsold food to food banks. Some managers hesitated because they feared being sued if someone became ill. In several provinces, donor-protection laws now reduce that risk. Refrigerated trucks are essential for moving donated meat and dairy safely.",
+        "label": "D"
+      },
+      {
+        "type": "paragraph",
+        "text": "Food that cannot be eaten does not need to go to the landfill. Some stores send scraps to composting facilities or to biogas plants that produce energy, and others pass bread and vegetables to local farms as animal feed. Staff are trained to sort waste correctly.",
+        "label": "E"
+      }
+    ],
+    "groups": [
+      {
+        "kind": "question",
+        "template": "Which paragraph says that donor-protection laws exist in several provinces? {q1}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that smaller deliveries are the cheapest way to cut waste? {q2}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that refrigerated trucks are needed to move donated meat and dairy? {q3}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that misshapen produce is sold at a lower price? {q4}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that shoppers can use apps to buy discounted food at the end of the day? {q5}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that produce, bread and dairy create most of the waste? {q6}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that some scraps are sent to biogas plants? {q7}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that best-before dates describe quality rather than safety? {q8}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that most food waste occurs in homes, not stores? {q9}"
+      }
+    ],
+    "items": [
+      {
+        "id": "q1",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "Paragraph D says several provinces have laws that reduce the risk of being sued."
+      },
+      {
+        "id": "q2",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "f",
+        "explanation": "Delivery size is not discussed."
+      },
+      {
+        "id": "q3",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "Paragraph D says refrigerated trucks are essential."
+      },
+      {
+        "id": "q4",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "Paragraph C says it is about 30 percent cheaper."
+      },
+      {
+        "id": "q5",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "Paragraph C describes phone apps that sell discounted food."
+      },
+      {
+        "id": "q6",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "Paragraph A lists these as the main sources."
+      },
+      {
+        "id": "q7",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "e",
+        "explanation": "Paragraph E mentions biogas plants."
+      },
+      {
+        "id": "q8",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Paragraph B explains that dates describe quality, not safety."
+      },
+      {
+        "id": "q9",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "f",
+        "explanation": "Paragraph A says supermarkets cause part of the waste but does not compare them with homes."
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-information-12",
+    "skill": "reading",
+    "format": "information",
+    "title": "Working from home and the city",
+    "minutes": 10,
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Since 2020, many companies have adopted remote or hybrid work. In a hybrid arrangement, employees come to the office for two or three days a week and work from home on the other days. Surveys suggest the hybrid model has become the most popular choice.",
+        "label": "A"
+      },
+      {
+        "type": "paragraph",
+        "text": "Employees say that the biggest benefit is the time saved by not commuting, which averages about 50 minutes a day. Many use that time to sleep, exercise or be with family. Others report feeling isolated, and some managers worry that collaboration suffers.",
+        "label": "B"
+      },
+      {
+        "type": "paragraph",
+        "text": "Offices are changing in response. Companies have reduced the number of desks and added meeting rooms. Many use hot desking, in which staff book a desk for the day. In some cities, owners are converting empty office floors into apartments.",
+        "label": "C"
+      },
+      {
+        "type": "paragraph",
+        "text": "Neighbourhoods have felt the effects. Downtown cafés lost customers while shops in suburbs gained them. Co-working spaces have opened in small towns, and a few towns now offer cash incentives to attract remote workers to move there.",
+        "label": "D"
+      },
+      {
+        "type": "paragraph",
+        "text": "Experts offer tips for working at home. They suggest ending the workday at a fixed time, setting up a dedicated workspace and joining regular video check-ins. They also advise managers to judge results rather than the number of hours worked.",
+        "label": "E"
+      }
+    ],
+    "groups": [
+      {
+        "kind": "question",
+        "template": "Which paragraph says that some towns offer cash to attract remote workers? {q1}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that managers should judge results rather than hours? {q2}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that downtown cafés lost customers? {q3}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that most companies plan to end remote work next year? {q4}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that commuting time saved averages about 50 minutes? {q5}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that hybrid employees go to the office two or three days a week? {q6}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that some empty office floors are becoming apartments? {q7}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that staff book desks for the day? {q8}"
+      },
+      {
+        "kind": "question",
+        "template": "Which paragraph says that remote workers earn more than office workers? {q9}"
+      }
+    ],
+    "items": [
+      {
+        "id": "q1",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "Paragraph D says a few towns offer cash incentives."
+      },
+      {
+        "id": "q2",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "e",
+        "explanation": "Paragraph E advises judging results rather than hours."
+      },
+      {
+        "id": "q3",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "Paragraph D says downtown cafés lost customers."
+      },
+      {
+        "id": "q4",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "f",
+        "explanation": "Company plans for the next year are not mentioned."
+      },
+      {
+        "id": "q5",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Paragraph B gives 50 minutes a day."
+      },
+      {
+        "id": "q6",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "Paragraph A defines hybrid work this way."
+      },
+      {
+        "id": "q7",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "Paragraph C mentions conversions into apartments."
+      },
+      {
+        "id": "q8",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "Paragraph C describes hot desking."
+      },
+      {
+        "id": "q9",
+        "options": [
+          {
+            "id": "a",
+            "label": "A"
+          },
+          {
+            "id": "b",
+            "label": "B"
+          },
+          {
+            "id": "c",
+            "label": "C"
+          },
+          {
+            "id": "d",
+            "label": "D"
+          },
+          {
+            "id": "e",
+            "label": "E"
+          },
+          {
+            "id": "f",
+            "label": "Not stated"
+          }
+        ],
+        "correctOptionId": "f",
+        "explanation": "Pay is not discussed."
+      }
+    ]
+  }
 ]

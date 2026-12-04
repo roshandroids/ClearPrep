@@ -44,8 +44,9 @@ test('admin API rejects unauthenticated requests and validates login shape',asyn
 });
 test('shipped content packs validate and do not collide with the seed bank',()=>{
   const packs=loadPacks();
-  assert.deepEqual(validateBatch([...bank,...packs]).errors,[]);
-  assert.equal(packs.length,20);
+  assert.deepEqual(validateBatch([...bank,...packs],1000).errors,[]);
+  const count=(format:string)=>packs.filter((p:any)=>p.format===format).length;
+  assert.deepEqual(['correspondence','diagram','information','viewpoints','email','survey'].map(count),[13,12,12,13,25,25]);
 });
 test('diagram, information and viewpoints sets must have the exact item count',()=>{
   const short=structuredClone(readingBank.find(set=>set.format==='diagram')!);

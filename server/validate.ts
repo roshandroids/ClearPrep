@@ -3,12 +3,12 @@ import {schemaFor,placeholderPattern,type Exercise} from '../shared/content';
 const ajv = new Ajv({allErrors:true});
 const validators = {reading:ajv.compile(schemaFor.reading),writing:ajv.compile(schemaFor.writing)};
 const duplicate = (values:string[]) => values.find((value,index)=>values.indexOf(value)!==index);
-export function validateBatch(input:unknown): {exercises:Exercise[]; errors:string[]} {
+export function validateBatch(input:unknown,limit=100): {exercises:Exercise[]; errors:string[]} {
   const entries = Array.isArray(input) ? input : [input];
   const errors:string[] = [];
   const exercises:Exercise[] = [];
   const ids = new Set<string>();
-  if (!entries.length || entries.length>100) errors.push('Provide between 1 and 100 exercises.');
+  if (!entries.length || entries.length>limit) errors.push('Provide between 1 and '+limit+' exercises.');
   for (const [index,entry] of entries.entries()) {
     const prefix = 'Exercise '+(index+1);
     const error = (message:string)=>errors.push(prefix+': '+message);

@@ -30,7 +30,7 @@ Open http://127.0.0.1:3001. Sign in at `/admin`. The server binds to loopback by
 
 The seed provides 50 scored Reading items across two 11-item Correspondence sets, an 8-item diagram set, a 9-item information set, a 10-item viewpoints set and a separate single-item bonus. Writing has 25 email tasks and 25 survey tasks.
 
-Extra exercise packs live in `content/*.json` (same format as the admin import). `npm run seed` validates them and adds any exercise whose ID is not in the database yet. The current packs add 20 Reading sets (5 per format) with `claude-*` IDs.
+Extra exercise packs live in `content/*.json` (same format as the admin import). `npm run seed` validates them and adds any exercise whose ID is not in the database yet. The current packs add 50 Reading sets (13 Correspondence, 12 Apply a Diagram, 12 Reading for Information, 13 Reading for Viewpoints) and 50 Writing prompts (25 email, 25 survey) with `claude-*` IDs.
 
 In the admin dashboard, open **Import JSON** for downloadable examples and generation prompts. Validate and preview a single exercise or a batch, save it as drafts, then publish through the question bank. Edit the JSON of an existing exercise to save a new version. Publishing switches the active version. Archiving removes the exercise from the library. Previously started exercises use their local snapshot and can still be graded against their original published version.
 
