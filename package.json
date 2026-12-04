@@ -11,7 +11,8 @@
     "build": "npm run validate:speaking && tsc && vite build",
     "start": "tsx server/index.ts --production",
     "start:local": "node --import tsx server/local.ts",
-    "validate:speaking": "node scripts/validate-speaking.mjs"
+    "validate:speaking": "node scripts/validate-speaking.mjs",
+    "restart:local": "bash scripts/restart-local.sh"
   },
   "type": "module",
   "dependencies": {

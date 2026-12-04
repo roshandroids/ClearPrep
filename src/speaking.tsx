@@ -1,3 +1,4 @@
+import {Transcript} from './transcript';
 import {useEffect,useRef,useState} from 'react';
 import {ArrowLeft,Mic,Square,Timer} from 'lucide-react';
 import {Link,useParams} from 'react-router-dom';
@@ -17,6 +18,8 @@ type Task={part:number;prompt:string;visualDescription?:string;options?:string[]
 type SpeakingSet={id:string;title:string;tasks:Task[]};
 type Phase='idle'|'choose'|'prep'|'speaking'|'done';
 const sets=Object.values(import.meta.glob<SpeakingSet|SpeakingSet[]>('../content/speaking/*.json',{eager:true,import:'default'})).flat();
+
+export const speakingSetCount=sets.length;
 
 export function SpeakingLibrary() {
   return <><header className="page-heading"><p className="eyebrow">Practice library</p><h1>Speaking</h1>
@@ -41,7 +44,7 @@ function SpeakingTask({set,task}:{set:SpeakingSet;task:Task}) {
   const [deadline,setDeadline]=useState(0);
   const [now,setNow]=useState(0);
   const [choice,setChoice]=useState<number|null>(null);
-  const [recording,setRecording]=useState<{url:string;extension:string}>();
+  const [recording,setRecording]=useState<{url:string;extension:string;blob:Blob}>();
   const [error,setError]=useState('');
   const [requesting,setRequesting]=useState(false);
   const recorder=useRef<MediaRecorder|null>(null);
@@ -107,9 +110,10 @@ function SpeakingTask({set,task}:{set:SpeakingSet;task:Task}) {
         if(!mounted.current||recorder.current!==current||!chunks.length) return;
         if(objectUrl.current) URL.revokeObjectURL(objectUrl.current);
         const type=current.mimeType||chunks[0].type;
-        const url=URL.createObjectURL(new Blob(chunks,{type}));
+        const blob=new Blob(chunks,{type});
+        const url=URL.createObjectURL(blob);
         objectUrl.current=url;
-        setRecording({url,extension:type.includes('mp4')?'m4a':type.includes('ogg')?'ogg':'webm'});
+        setRecording({url,blob,extension:type.includes('mp4')?'m4a':type.includes('ogg')?'ogg':'webm'});
       };
       current.onerror=()=>{
         current.stream.getTracks().forEach(track=>track.stop());
@@ -158,7 +162,8 @@ function SpeakingTask({set,task}:{set:SpeakingSet;task:Task}) {
         {error&&<p className="error" role="alert">{error}</p>}
         {phase==='done'&&<><p role="status">Response finished</p>
           {recording&&<><audio controls src={recording.url} aria-label="Your recorded response"/>
-            <p><a href={recording.url} download={set.id+'-task-'+task.part+'.'+recording.extension}>Download recording</a></p></>}
+            <p><a href={recording.url} download={set.id+'-task-'+task.part+'.'+recording.extension}>Download recording</a></p>
+            <Transcript key={recording.url} recording={recording.blob}/></>}
           <div className="speaking-buttons"><button className="secondary" onClick={()=>{
             recorder.current=null;
             setRecording(undefined);

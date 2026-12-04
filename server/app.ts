@@ -1,3 +1,4 @@
+import {registerTranscription} from './transcription';
 import Fastify from 'fastify';
 import staticFiles from '@fastify/static';
 import cookie from '@fastify/cookie';
@@ -21,6 +22,7 @@ const fallbackHash=hashPassword(token());
 export async function createApp(serveStatic=false) {
   const app=Fastify({logger:true,bodyLimit:1024*1024,ajv:{customOptions:{removeAdditional:false}}});
   await app.register(cookie);
+  if(process.env.CLEARPREP_LOCAL==='1') await app.register(registerTranscription);
   app.setErrorHandler((error,request,reply)=>{
     const err=error as {statusCode?:number;code?:string;message:string};
     if(err.code==='23505') return reply.code(409).send({error:'An exercise with this ID already exists. Edit it in the bank.'});

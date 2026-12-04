@@ -50,7 +50,7 @@ try {
 
 const sql = new PGlite(resolve(dataDirectory, 'clearprep'));
 const socket = new PGLiteSocketServer({ db: sql, path: socketPath, maxConnections: 20 });
-const env = { ...process.env, DATABASE_URL: 'postgresql://postgres@/postgres?host=' + encodeURIComponent(dataDirectory) };
+const env = { ...process.env, CLEARPREP_LOCAL: '1', DATABASE_URL: 'postgresql://postgres@/postgres?host=' + encodeURIComponent(dataDirectory) };
 let child: ReturnType<typeof spawn> | undefined;
 let stopping = false;
 const stop = () => {

@@ -8,7 +8,7 @@ import {ExercisePage} from './practice';
 import {Admin} from './admin';
 
 import './style.css';
-import {SpeakingLibrary,SpeakingPage} from './speaking';
+import {SpeakingLibrary,SpeakingPage,speakingSetCount} from './speaking';
 
 const ListeningLibrary=lazy(()=>import('./listening').then(module=>({default:module.ListeningLibrary})));
 const ListeningPage=lazy(()=>import('./listening').then(module=>({default:module.ListeningPage})));
@@ -21,8 +21,8 @@ function Home() {
   return <><section className="hero"><p className="eyebrow">CELPIP Practice</p><h1>Make practice<br/>part of your day.</h1><p>Practise Listening, Reading, Writing, and Speaking. Pick up where you left off on this browser.</p>
     {recent&&<Link className="button" to={attemptUrl(recent)}>{recent.review?'Review':'Resume'} {recent.exercise.title}</Link>}</section>
     {error&&<p role="alert" className="error">{error}</p>}
-    <div className="home-grid">{[['Reading',reading,'questions','Study a passage, answer at your own pace, and see explanations after you submit.'],['Writing',writing,'prompts','Practise email and survey responses with a timer and a live word count.'],['Listening',10,'tests','Listen to conversations, reports and discussions, then review your answers.'],['Speaking',undefined,'','Prepare and record responses across eight speaking tasks.']].map(([title,count,unit,description])=>
-      <section className="card skill-card" key={title}><div className="eyebrow">{unit&&(count??'…')+' '+unit}</div><h2>{title}</h2><p>{description}</p><Link className="button secondary" to={'/'+String(title).toLowerCase()}>Start {title}</Link></section>)}</div></>;
+    <div className="home-grid">{[['Reading',reading,'questions','Study a passage, answer at your own pace, and see explanations after you submit.'],['Writing',writing,'prompts','Practise email and survey responses with a timer and a live word count.'],['Listening',10,'tests','Listen to conversations, reports and discussions, then review your answers.'],['Speaking',speakingSetCount,'sets','Prepare and record responses across eight speaking tasks.']].map(([title,count,unit,description])=>
+      <section className="card skill-card" key={title}><div className="eyebrow">{count??'…'} {unit}</div><h2>{title}</h2><p>{description}</p><Link className="button secondary" to={'/'+String(title).toLowerCase()}>Start {title}</Link></section>)}</div></>;
 }
 function Library({skill}:{skill:'reading'|'writing'}) {
   const {data,error}=useApi<LibraryItem[]>('/library');
