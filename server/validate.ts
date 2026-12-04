@@ -3,12 +3,12 @@ import {schemaFor,placeholderPattern,type Exercise} from '../shared/content';
 const ajv = new Ajv({allErrors:true});
 const validators = {reading:ajv.compile(schemaFor.reading),writing:ajv.compile(schemaFor.writing)};
 const duplicate = (values:string[]) => values.find((value,index)=>values.indexOf(value)!==index);
-export function validateBatch(input:unknown): {exercises:Exercise[]; errors:string[]} {
+export function validateBatch(input:unknown,limit=100): {exercises:Exercise[]; errors:string[]} {
   const entries = Array.isArray(input) ? input : [input];
   const errors:string[] = [];
   const exercises:Exercise[] = [];
   const ids = new Set<string>();
-  if (!entries.length || entries.length>100) errors.push('Provide between 1 and 100 exercises.');
+  if (!entries.length || entries.length>limit) errors.push('Provide between 1 and '+limit+' exercises.');
   for (const [index,entry] of entries.entries()) {
     const prefix = 'Exercise '+(index+1);
     const error = (message:string)=>errors.push(prefix+': '+message);
@@ -52,6 +52,8 @@ export function validateBatch(input:unknown): {exercises:Exercise[]; errors:stri
     }
     for (const block of item.blocks) if (block.type==='table' && block.rows.some(row=>row.length!==block.headers.length)) error('/blocks table rows must match the header width');
     if (item.format==='correspondence' && (questions!==6 || replies!==1 || blanks!==5)) error('Correspondence requires six standalone questions and one reply with five blanks');
+    const required = {diagram:8,information:9,viewpoints:10}[item.format as 'diagram'];
+    if (required && item.items.length!==required) error('A '+item.format+' set requires exactly '+required+' items');
     if (item.format==='bonus' && item.items.length!==1) error('A standalone bonus must have exactly one item');
   }
   return {exercises,errors};

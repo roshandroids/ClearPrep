@@ -1,0 +1,402 @@
+[
+  {
+    "schemaVersion": 1,
+    "id": "claude-survey-01",
+    "skill": "writing",
+    "format": "survey",
+    "title": "Park improvements",
+    "minutes": 26,
+    "scenario": "The city has funds to improve one thing in your neighbourhood park.",
+    "options": [
+      "Upgrade the playground",
+      "Add lighting along the walking path"
+    ],
+    "instructions": [
+      "Write 150–200 words. State your preferred option and justify your choice with specific reasons and examples."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-survey-02",
+    "skill": "writing",
+    "format": "survey",
+    "title": "Neighbourhood festival",
+    "minutes": 26,
+    "scenario": "Your community association will hold one event at the annual summer festival.",
+    "options": [
+      "An evening of live music",
+      "An outdoor movie night"
+    ],
+    "instructions": [
+      "Write 150–200 words. State your preferred option and justify your choice with specific reasons and examples."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-survey-03",
+    "skill": "writing",
+    "format": "survey",
+    "title": "Work schedule",
+    "minutes": 26,
+    "scenario": "Your employer is offering a new schedule option for all staff.",
+    "options": [
+      "Four ten-hour days a week",
+      "Five eight-hour days a week"
+    ],
+    "instructions": [
+      "Write 150–200 words. State your preferred option and justify your choice with specific reasons and examples."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-survey-04",
+    "skill": "writing",
+    "format": "survey",
+    "title": "Company retreat",
+    "minutes": 26,
+    "scenario": "Your company is planning a two-day retreat for the whole team.",
+    "options": [
+      "A workshop in the city",
+      "A lakeside retreat in the countryside"
+    ],
+    "instructions": [
+      "Write 150–200 words. State your preferred option and justify your choice with specific reasons and examples."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-survey-05",
+    "skill": "writing",
+    "format": "survey",
+    "title": "Community grant",
+    "minutes": 26,
+    "scenario": "A local grant of $10,000 will be given to one community project.",
+    "options": [
+      "A new community garden",
+      "Sports equipment for youth teams"
+    ],
+    "instructions": [
+      "Write 150–200 words. State your preferred option and justify your choice with specific reasons and examples."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-survey-06",
+    "skill": "writing",
+    "format": "survey",
+    "title": "Public transit",
+    "minutes": 26,
+    "scenario": "The transit authority can improve service in one way this year.",
+    "options": [
+      "Run buses more often on existing routes",
+      "Add new routes to underserved areas"
+    ],
+    "instructions": [
+      "Write 150–200 words. State your preferred option and justify your choice with specific reasons and examples."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-survey-07",
+    "skill": "writing",
+    "format": "survey",
+    "title": "A reading programme",
+    "minutes": 26,
+    "scenario": "Your library is launching a new programme for adult readers.",
+    "options": [
+      "A monthly book club",
+      "A weekly short story discussion"
+    ],
+    "instructions": [
+      "Write 150–200 words. State your preferred option and justify your choice with specific reasons and examples."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-survey-08",
+    "skill": "writing",
+    "format": "survey",
+    "title": "An old building",
+    "minutes": 26,
+    "scenario": "The town owns a 90-year-old building and must decide what to do with it.",
+    "options": [
+      "Renovate and keep the building",
+      "Replace it with a new building"
+    ],
+    "instructions": [
+      "Write 150–200 words. State your preferred option and justify your choice with specific reasons and examples."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-survey-09",
+    "skill": "writing",
+    "format": "survey",
+    "title": "The lunch break",
+    "minutes": 26,
+    "scenario": "Your workplace allows staff to choose between two lunch arrangements.",
+    "options": [
+      "A 30-minute lunch and an early finish",
+      "A one-hour lunch and a regular finish"
+    ],
+    "instructions": [
+      "Write 150–200 words. State your preferred option and justify your choice with specific reasons and examples."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-survey-10",
+    "skill": "writing",
+    "format": "survey",
+    "title": "Learning a new skill",
+    "minutes": 26,
+    "scenario": "Your company will pay for one training format for new software skills.",
+    "options": [
+      "A self-paced online course",
+      "An in-person workshop"
+    ],
+    "instructions": [
+      "Write 150–200 words. State your preferred option and justify your choice with specific reasons and examples."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-survey-11",
+    "skill": "writing",
+    "format": "survey",
+    "title": "Neighbourhood safety",
+    "minutes": 26,
+    "scenario": "Residents are worried about safety after dark and the council has one budget item.",
+    "options": [
+      "Install more street lights",
+      "Start a neighbourhood watch programme"
+    ],
+    "instructions": [
+      "Write 150–200 words. State your preferred option and justify your choice with specific reasons and examples."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-survey-12",
+    "skill": "writing",
+    "format": "survey",
+    "title": "Pets in the building",
+    "minutes": 26,
+    "scenario": "Your apartment building is voting on a new pet policy.",
+    "options": [
+      "Allow pets with a deposit",
+      "Keep the no-pets policy"
+    ],
+    "instructions": [
+      "Write 150–200 words. State your preferred option and justify your choice with specific reasons and examples."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-survey-13",
+    "skill": "writing",
+    "format": "survey",
+    "title": "A school fundraiser",
+    "minutes": 26,
+    "scenario": "A school needs to raise money for new library books.",
+    "options": [
+      "Hold a bake sale",
+      "Organize a fun run"
+    ],
+    "instructions": [
+      "Write 150–200 words. State your preferred option and justify your choice with specific reasons and examples."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-survey-14",
+    "skill": "writing",
+    "format": "survey",
+    "title": "A teenager’s first phone",
+    "minutes": 26,
+    "scenario": "A parent is deciding what kind of phone to buy for a 13-year-old.",
+    "options": [
+      "A basic phone for calls and texts",
+      "A smartphone with parental controls"
+    ],
+    "instructions": [
+      "Write 150–200 words. State your preferred option and justify your choice with specific reasons and examples."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-survey-15",
+    "skill": "writing",
+    "format": "survey",
+    "title": "Winter recreation",
+    "minutes": 26,
+    "scenario": "The city can fund one new winter activity for residents.",
+    "options": [
+      "An outdoor skating rink",
+      "Extra hours at the indoor swimming pool"
+    ],
+    "instructions": [
+      "Write 150–200 words. State your preferred option and justify your choice with specific reasons and examples."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-survey-16",
+    "skill": "writing",
+    "format": "survey",
+    "title": "Office design",
+    "minutes": 26,
+    "scenario": "Your company is redesigning its office floor.",
+    "options": [
+      "An open-plan layout",
+      "Private offices and meeting rooms"
+    ],
+    "instructions": [
+      "Write 150–200 words. State your preferred option and justify your choice with specific reasons and examples."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-survey-17",
+    "skill": "writing",
+    "format": "survey",
+    "title": "A weekly market",
+    "minutes": 26,
+    "scenario": "The town centre will host one new weekly event this summer.",
+    "options": [
+      "A farmers’ market",
+      "A food-truck evening"
+    ],
+    "instructions": [
+      "Write 150–200 words. State your preferred option and justify your choice with specific reasons and examples."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-survey-18",
+    "skill": "writing",
+    "format": "survey",
+    "title": "Public art",
+    "minutes": 26,
+    "scenario": "The city will commission one piece of art for a new public square.",
+    "options": [
+      "A large mural",
+      "A sculpture"
+    ],
+    "instructions": [
+      "Write 150–200 words. State your preferred option and justify your choice with specific reasons and examples."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-survey-19",
+    "skill": "writing",
+    "format": "survey",
+    "title": "Recycling services",
+    "minutes": 26,
+    "scenario": "The city is changing its recycling programme.",
+    "options": [
+      "Expanded curbside pickup",
+      "Neighbourhood drop-off depots"
+    ],
+    "instructions": [
+      "Write 150–200 words. State your preferred option and justify your choice with specific reasons and examples."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-survey-20",
+    "skill": "writing",
+    "format": "survey",
+    "title": "Volunteering",
+    "minutes": 26,
+    "scenario": "A volunteer organization is changing how it schedules its volunteers.",
+    "options": [
+      "One-day weekend events",
+      "A weekly evening commitment"
+    ],
+    "instructions": [
+      "Write 150–200 words. State your preferred option and justify your choice with specific reasons and examples."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-survey-21",
+    "skill": "writing",
+    "format": "survey",
+    "title": "Staff appreciation",
+    "minutes": 26,
+    "scenario": "Your manager is asking staff how to celebrate a successful year.",
+    "options": [
+      "Gift cards for every employee",
+      "An extra day off"
+    ],
+    "instructions": [
+      "Write 150–200 words. State your preferred option and justify your choice with specific reasons and examples."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-survey-22",
+    "skill": "writing",
+    "format": "survey",
+    "title": "Adult education",
+    "minutes": 26,
+    "scenario": "A college is deciding how to schedule a new certificate course.",
+    "options": [
+      "Evening classes during the week",
+      "An intensive weekend programme"
+    ],
+    "instructions": [
+      "Write 150–200 words. State your preferred option and justify your choice with specific reasons and examples."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-survey-23",
+    "skill": "writing",
+    "format": "survey",
+    "title": "City spending",
+    "minutes": 26,
+    "scenario": "The city has money to spend on one transportation project.",
+    "options": [
+      "Repair the roads",
+      "Build new bike lanes"
+    ],
+    "instructions": [
+      "Write 150–200 words. State your preferred option and justify your choice with specific reasons and examples."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-survey-24",
+    "skill": "writing",
+    "format": "survey",
+    "title": "A seniors’ centre",
+    "minutes": 26,
+    "scenario": "A seniors’ centre can add one new service.",
+    "options": [
+      "Computer and smartphone classes",
+      "A daily low-cost lunch programme"
+    ],
+    "instructions": [
+      "Write 150–200 words. State your preferred option and justify your choice with specific reasons and examples."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-survey-25",
+    "skill": "writing",
+    "format": "survey",
+    "title": "Learning languages in school",
+    "minutes": 26,
+    "scenario": "A school board is considering how to teach a second language to young children.",
+    "options": [
+      "Add language lessons to the school day",
+      "Offer after-school language clubs"
+    ],
+    "instructions": [
+      "Write 150–200 words. State your preferred option and justify your choice with specific reasons and examples."
+    ]
+  }
+]

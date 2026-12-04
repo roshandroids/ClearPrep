@@ -1,0 +1,377 @@
+[
+  {
+    "schemaVersion": 1,
+    "id": "claude-email-01",
+    "skill": "writing",
+    "format": "email",
+    "title": "Noise from the apartment above",
+    "minutes": 27,
+    "scenario": "You live in an apartment where the neighbour upstairs has been playing loud music late at night for two weeks. You want the building manager to help you resolve the problem.",
+    "instructions": [
+      "Write an email of 150–200 words.",
+      "Describe the noise and when it happens",
+      "Explain how it is affecting you",
+      "Ask the manager to take a specific action"
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-email-02",
+    "skill": "writing",
+    "format": "email",
+    "title": "A refund that has not arrived",
+    "minutes": 27,
+    "scenario": "You returned a jacket to an online store three weeks ago, but the refund has not appeared on your card. The store promised refunds within ten days.",
+    "instructions": [
+      "Write an email of 150–200 words.",
+      "Give the order and return details",
+      "Explain what the store promised",
+      "Ask for the refund by a specific date"
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-email-03",
+    "skill": "writing",
+    "format": "email",
+    "title": "Time off for a family event",
+    "minutes": 27,
+    "scenario": "Your cousin is getting married in another province next month, and you would like to take three days off work. You are writing to your supervisor.",
+    "instructions": [
+      "Write an email of 150–200 words.",
+      "State the dates you need off",
+      "Explain how you will cover your work",
+      "Ask when you can expect a decision"
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-email-04",
+    "skill": "writing",
+    "format": "email",
+    "title": "The wrong groceries delivered",
+    "minutes": 27,
+    "scenario": "A grocery delivery service brought another customer’s order to your door. Some of the food you ordered was for a dinner you are hosting tonight.",
+    "instructions": [
+      "Write an email of 150–200 words.",
+      "Explain what was delivered",
+      "Describe how this affects your plans",
+      "Request a fix before this evening"
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-email-05",
+    "skill": "writing",
+    "format": "email",
+    "title": "A leaking kitchen tap",
+    "minutes": 27,
+    "scenario": "The tap in your rental kitchen has been dripping for several days, and the water bill is higher. You are writing to your landlord.",
+    "instructions": [
+      "Write an email of 150–200 words.",
+      "Describe the problem and when it began",
+      "Explain what you have already tried",
+      "Suggest when a repair person can come"
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-email-06",
+    "skill": "writing",
+    "format": "email",
+    "title": "A farewell lunch for a colleague",
+    "minutes": 27,
+    "scenario": "A coworker who has worked with your team for six years is leaving next month. You are organizing a surprise farewell lunch.",
+    "instructions": [
+      "Write an email of 150–200 words.",
+      "Invite your colleagues and give the details",
+      "Explain how people can contribute to a gift",
+      "Ask them to keep the plan secret"
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-email-07",
+    "skill": "writing",
+    "format": "email",
+    "title": "A change of fitness instructor",
+    "minutes": 27,
+    "scenario": "Your favourite evening yoga class now has a new instructor, and the classes have become much faster and more difficult. You are writing to the gym’s manager.",
+    "instructions": [
+      "Write an email of 150–200 words.",
+      "Describe what has changed",
+      "Explain why it matters to you",
+      "Suggest a solution"
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-email-08",
+    "skill": "writing",
+    "format": "email",
+    "title": "Make-up work after an illness",
+    "minutes": 27,
+    "scenario": "Your daughter missed four days of school with the flu. You are writing to her teacher to ask for help catching up.",
+    "instructions": [
+      "Write an email of 150–200 words.",
+      "Explain why she was absent",
+      "Ask what she has missed",
+      "Suggest how she can catch up"
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-email-09",
+    "skill": "writing",
+    "format": "email",
+    "title": "A reference letter",
+    "minutes": 27,
+    "scenario": "You are applying for a new job and would like your former manager to write a reference. You have not been in touch for a year.",
+    "instructions": [
+      "Write an email of 150–200 words.",
+      "Remind the manager of your work together",
+      "Explain the job you are applying for",
+      "Ask for the letter by a specific date"
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-email-10",
+    "skill": "writing",
+    "format": "email",
+    "title": "Cancelling a subscription",
+    "minutes": 27,
+    "scenario": "You subscribed to a streaming service for a full year but are moving abroad next month. You paid for the year in advance.",
+    "instructions": [
+      "Write an email of 150–200 words.",
+      "State when you subscribed and what you paid",
+      "Explain why you must cancel",
+      "Ask for a partial refund"
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-email-11",
+    "skill": "writing",
+    "format": "email",
+    "title": "A branch over the fence",
+    "minutes": 27,
+    "scenario": "A large branch from your neighbour’s tree fell onto your fence after a storm and damaged two panels. You want to handle the problem politely.",
+    "instructions": [
+      "Write an email of 150–200 words.",
+      "Describe what happened",
+      "Explain the damage",
+      "Propose how to repair the fence"
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-email-12",
+    "skill": "writing",
+    "format": "email",
+    "title": "A language class enquiry",
+    "minutes": 27,
+    "scenario": "You want to learn Spanish and found a class at your local community centre. You are writing to the centre to get more information.",
+    "instructions": [
+      "Write an email of 150–200 words.",
+      "Introduce yourself and your level",
+      "Ask about the schedule and cost",
+      "Ask how to register"
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-email-13",
+    "skill": "writing",
+    "format": "email",
+    "title": "A lost wallet at a café",
+    "minutes": 27,
+    "scenario": "You believe you left your wallet at a café yesterday afternoon. It contains your driver’s licence and two bank cards.",
+    "instructions": [
+      "Write an email of 150–200 words.",
+      "Describe the wallet and when you were there",
+      "Explain why it is urgent",
+      "Ask what to do next"
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-email-14",
+    "skill": "writing",
+    "format": "email",
+    "title": "Rescheduling a dental appointment",
+    "minutes": 27,
+    "scenario": "You have a dental appointment on Thursday morning, but your work has scheduled an important meeting at the same time.",
+    "instructions": [
+      "Write an email of 150–200 words.",
+      "Explain the conflict",
+      "Offer two other times",
+      "Ask for a confirmation"
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-email-15",
+    "skill": "writing",
+    "format": "email",
+    "title": "Thanking a mentor",
+    "minutes": 27,
+    "scenario": "A senior colleague spent several months guiding you through your first year at work. You want to thank them and ask one more favour.",
+    "instructions": [
+      "Write an email of 150–200 words.",
+      "Thank them with specific examples",
+      "Describe what you have achieved",
+      "Ask for advice on your next step"
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-email-16",
+    "skill": "writing",
+    "format": "email",
+    "title": "A balcony garden request",
+    "minutes": 27,
+    "scenario": "You live in a condominium and would like to place planters along your balcony railing. The condo rules say you need the board’s approval.",
+    "instructions": [
+      "Write an email of 150–200 words.",
+      "Describe your plan",
+      "Explain how you will protect the building",
+      "Ask for a decision before spring"
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-email-17",
+    "skill": "writing",
+    "format": "email",
+    "title": "A change of travel plans",
+    "minutes": 27,
+    "scenario": "You and your friend planned a weekend trip, but you must cancel because of a family emergency. You are writing to your friend.",
+    "instructions": [
+      "Write an email of 150–200 words.",
+      "Explain what happened",
+      "Apologize and mention the costs",
+      "Suggest another time"
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-email-18",
+    "skill": "writing",
+    "format": "email",
+    "title": "An error on a phone bill",
+    "minutes": 27,
+    "scenario": "Your phone bill includes a $45 charge for international roaming, but you did not leave the country last month.",
+    "instructions": [
+      "Write an email of 150–200 words.",
+      "Identify the charge on your bill",
+      "Explain why it is wrong",
+      "Ask the company to correct it"
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-email-19",
+    "skill": "writing",
+    "format": "email",
+    "title": "A quieter place to work",
+    "minutes": 27,
+    "scenario": "Your office has moved to an open layout, and the noise makes it hard to finish detailed reports. You are writing to your manager.",
+    "instructions": [
+      "Write an email of 150–200 words.",
+      "Describe the difficulty",
+      "Explain how it affects your work",
+      "Propose a solution"
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-email-20",
+    "skill": "writing",
+    "format": "email",
+    "title": "An extension for an assignment",
+    "minutes": 27,
+    "scenario": "You have been sick for a week and cannot finish your college essay by Friday. You are writing to your instructor.",
+    "instructions": [
+      "Write an email of 150–200 words.",
+      "Explain your situation",
+      "Say how much of the essay is complete",
+      "Ask for a new deadline"
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-email-21",
+    "skill": "writing",
+    "format": "email",
+    "title": "A bus stop request",
+    "minutes": 27,
+    "scenario": "The bus stop closest to your neighbourhood was removed, and seniors must now walk almost a kilometre. You are writing to the transit authority.",
+    "instructions": [
+      "Write an email of 150–200 words.",
+      "Describe the change and who is affected",
+      "Explain the difficulty",
+      "Ask them to restore the stop"
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-email-22",
+    "skill": "writing",
+    "format": "email",
+    "title": "A neighbourhood clean-up",
+    "minutes": 27,
+    "scenario": "Your street has a lot of litter after the winter, and you would like to organize a clean-up. You are writing to your neighbours.",
+    "instructions": [
+      "Write an email of 150–200 words.",
+      "Propose a date and a time",
+      "Explain what will be provided",
+      "Ask neighbours to reply if they can come"
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-email-23",
+    "skill": "writing",
+    "format": "email",
+    "title": "A hotel booking mistake",
+    "minutes": 27,
+    "scenario": "You booked a hotel room for two nights, but your confirmation shows only one night. You arrive next Friday.",
+    "instructions": [
+      "Write an email of 150–200 words.",
+      "State your booking details",
+      "Describe the mistake",
+      "Ask for it to be corrected"
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-email-24",
+    "skill": "writing",
+    "format": "email",
+    "title": "A request for training",
+    "minutes": 27,
+    "scenario": "You would like to attend a two-day project management course next quarter. You are writing to your manager to ask for approval.",
+    "instructions": [
+      "Write an email of 150–200 words.",
+      "Describe the course",
+      "Explain how it will help your work",
+      "Suggest how you will manage the time and cost"
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-email-25",
+    "skill": "writing",
+    "format": "email",
+    "title": "A rent increase notice",
+    "minutes": 27,
+    "scenario": "Your landlord has told you that the rent will increase by 12 percent next month. You think the increase is too large.",
+    "instructions": [
+      "Write an email of 150–200 words.",
+      "Respond to the notice",
+      "Explain why the increase is a problem",
+      "Propose a different amount"
+    ]
+  }
+]

@@ -75,11 +75,12 @@ try {
   listening = true;
   await run('--import', 'tsx', 'server/setup.ts', 'migrate');
   await run('--import', 'tsx', 'server/setup.ts', 'seed', '--guest-without-password');
-  if (!existsSync('dist/index.html')) {
+  const dev = process.argv.includes('--dev'); // API only, for Vite on :5173
+  if (!dev && !existsSync('dist/index.html')) {
     await run('node_modules/typescript/bin/tsc');
     await run('node_modules/vite/bin/vite.js', 'build');
   }
-  await run('--import', 'tsx', 'server/index.ts', '--production');
+  await run('--import', 'tsx', 'server/index.ts', ...(dev ? [] : ['--production']));
 } finally {
   if (listening) await socket.stop();
   await sql.close();

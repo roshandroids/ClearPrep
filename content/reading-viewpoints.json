@@ -1,0 +1,3889 @@
+[
+  {
+    "schemaVersion": 1,
+    "id": "claude-viewpoints-01",
+    "skill": "reading",
+    "format": "viewpoints",
+    "title": "Is a four-day work week realistic?",
+    "minutes": 13,
+    "blocks": [
+      {
+        "type": "paragraph",
+        "label": "Overview",
+        "text": "Over the past few years, several Canadian employers have tested a four-day work week. In most trials, staff worked 32 hours over four days with no cut in pay. A six-month pilot at a Halifax software firm is often cited by supporters. The firm reported that sales stayed level, sick days fell by a third, and two-thirds of staff said they felt less stressed. Whether the idea suits every workplace is still being debated."
+      },
+      {
+        "type": "paragraph",
+        "label": "Maya Chen, workplace consultant",
+        "text": "I advise companies on scheduling, and I believe the four-day week is the most promising change in a generation. People are not productive for forty hours; much of a long week is spent in meetings and checking messages. When staff know a long weekend is coming, they protect their time and drop unnecessary tasks. Employers benefit too: the Halifax firm found it easier to hire, because candidates saw the shorter week as a perk worth more than a small raise. Critics say it cannot work for service businesses, but hospitals and shops already use rotating shifts. A four-day week is simply another way of arranging them."
+      },
+      {
+        "type": "paragraph",
+        "label": "Greg Haldane, restaurant owner",
+        "text": "I respect the results from the Halifax office, but an office is not a kitchen. In my restaurants, work is tied to opening hours. Customers expect to be served on Fridays and Saturdays, and a cook who is off cannot be replaced by someone working faster. To give everyone a three-day weekend, I would need to hire more people, which would raise my labour costs by almost a fifth. My margins are thin, and I cannot pass that on to diners without losing them. I am not against the idea in principle. If the government helped with training costs, I would consider a trial. But a plan designed for software teams should not be presented as the answer for every business."
+      }
+    ],
+    "groups": [
+      {
+        "kind": "question",
+        "template": "In most of the trials described, what changed for staff? {q1}"
+      },
+      {
+        "kind": "question",
+        "template": "Who points out that hospitals and shops already use rotating shifts? {q2}"
+      },
+      {
+        "kind": "question",
+        "template": "Why does Maya believe people can be productive in a shorter week? {q3}"
+      },
+      {
+        "kind": "question",
+        "template": "Why would Greg’s labour costs rise under a four-day week? {q4}"
+      },
+      {
+        "kind": "question",
+        "template": "Which statement best summarizes Greg’s position? {q5}"
+      },
+      {
+        "kind": "question",
+        "template": "What can be inferred from Greg’s comment that “an office is not a kitchen”? {q6}"
+      },
+      {
+        "kind": "question",
+        "template": "How do Maya and Greg differ in their views of the Halifax results? {q7}"
+      },
+      {
+        "kind": "question",
+        "template": "On which point do both writers seem to agree? {q8}"
+      },
+      {
+        "kind": "question",
+        "template": "In Greg’s statement, what does “My margins are thin” mean? {q9}"
+      },
+      {
+        "kind": "question",
+        "template": "What is the main purpose of the Overview paragraph? {q10}"
+      }
+    ],
+    "items": [
+      {
+        "id": "q1",
+        "options": [
+          {
+            "id": "a",
+            "label": "They worked 32 hours over four days without a pay cut"
+          },
+          {
+            "id": "b",
+            "label": "They worked 40 hours over four days"
+          },
+          {
+            "id": "c",
+            "label": "They worked fewer days and were paid less"
+          },
+          {
+            "id": "d",
+            "label": "They worked from home on Fridays"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "The Overview says staff in most trials worked 32 hours over four days with no cut in pay."
+      },
+      {
+        "id": "q2",
+        "options": [
+          {
+            "id": "a",
+            "label": "Greg"
+          },
+          {
+            "id": "b",
+            "label": "Maya"
+          },
+          {
+            "id": "c",
+            "label": "The Halifax firm"
+          },
+          {
+            "id": "d",
+            "label": "Neither writer"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Maya says hospitals and shops already use rotating shifts."
+      },
+      {
+        "id": "q3",
+        "options": [
+          {
+            "id": "a",
+            "label": "They are paid more for fewer hours"
+          },
+          {
+            "id": "b",
+            "label": "They take shorter lunch breaks"
+          },
+          {
+            "id": "c",
+            "label": "They protect their time and drop unnecessary tasks"
+          },
+          {
+            "id": "d",
+            "label": "They are replaced by temporary workers"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "Maya argues that, knowing a long weekend is coming, staff protect their time and drop unnecessary tasks."
+      },
+      {
+        "id": "q4",
+        "options": [
+          {
+            "id": "a",
+            "label": "His customers would order less food"
+          },
+          {
+            "id": "b",
+            "label": "Cooks would demand higher wages"
+          },
+          {
+            "id": "c",
+            "label": "He would have to close on Fridays and Saturdays"
+          },
+          {
+            "id": "d",
+            "label": "He would need more staff to cover opening hours"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "Greg says that to give everyone a three-day weekend he would need to hire more people, raising labour costs by almost a fifth."
+      },
+      {
+        "id": "q5",
+        "options": [
+          {
+            "id": "a",
+            "label": "He is open to a trial if the government helps with training costs"
+          },
+          {
+            "id": "b",
+            "label": "He believes the Halifax results are false"
+          },
+          {
+            "id": "c",
+            "label": "He wants every business to adopt the idea immediately"
+          },
+          {
+            "id": "d",
+            "label": "He thinks the idea can only work in restaurants"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "Greg is not against the idea in principle and would consider a trial with government help, but he rejects the idea that it fits every business."
+      },
+      {
+        "id": "q6",
+        "options": [
+          {
+            "id": "a",
+            "label": "Greg thinks office workers are less skilled"
+          },
+          {
+            "id": "b",
+            "label": "Greg believes kitchens are more productive than offices"
+          },
+          {
+            "id": "c",
+            "label": "Greg believes some jobs depend on staff being present at set times"
+          },
+          {
+            "id": "d",
+            "label": "Greg thinks the Halifax firm used unfair methods"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "Greg explains that restaurant work is tied to opening hours and a cook who is off cannot be replaced by someone working faster."
+      },
+      {
+        "id": "q7",
+        "options": [
+          {
+            "id": "a",
+            "label": "Maya doubts the results, while Greg trusts them"
+          },
+          {
+            "id": "b",
+            "label": "Both believe the results prove the idea works everywhere"
+          },
+          {
+            "id": "c",
+            "label": "Greg claims sick days actually rose in Halifax"
+          },
+          {
+            "id": "d",
+            "label": "Maya sees them as a sign the idea can work widely, while Greg thinks they mainly apply to office jobs"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "Maya treats the Halifax pilot as support for a broad change, while Greg says an office is not a kitchen and the plan was designed for software teams."
+      },
+      {
+        "id": "q8",
+        "options": [
+          {
+            "id": "a",
+            "label": "Restaurants should close on Fridays"
+          },
+          {
+            "id": "b",
+            "label": "The Halifax pilot produced results worth taking seriously"
+          },
+          {
+            "id": "c",
+            "label": "Employers should cut pay for a shorter week"
+          },
+          {
+            "id": "d",
+            "label": "Governments should ban long work weeks"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Maya cites the Halifax pilot as evidence, and Greg says he respects its results."
+      },
+      {
+        "id": "q9",
+        "options": [
+          {
+            "id": "a",
+            "label": "I earn only a small profit on what I sell"
+          },
+          {
+            "id": "b",
+            "label": "My restaurants are small"
+          },
+          {
+            "id": "c",
+            "label": "My staff are underpaid"
+          },
+          {
+            "id": "d",
+            "label": "My menu has few items"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "Greg links thin margins to being unable to pass higher costs on to diners, which means his profit on each sale is small."
+      },
+      {
+        "id": "q10",
+        "options": [
+          {
+            "id": "a",
+            "label": "To argue that the four-day week should be adopted"
+          },
+          {
+            "id": "b",
+            "label": "To criticize the Halifax firm’s results"
+          },
+          {
+            "id": "c",
+            "label": "To introduce the debate using an example trial"
+          },
+          {
+            "id": "d",
+            "label": "To describe the costs of running a restaurant"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "The Overview describes trials and the Halifax pilot, then says whether the idea suits every workplace is still debated, which sets up the two viewpoints."
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-viewpoints-02",
+    "skill": "reading",
+    "format": "viewpoints",
+    "title": "Car-free weekends downtown",
+    "minutes": 13,
+    "blocks": [
+      {
+        "type": "paragraph",
+        "label": "Overview",
+        "text": "Last summer, a mid-sized city closed six downtown blocks to cars every Saturday and Sunday from May to September. Tables, music and bike lanes took the place of traffic. City council is now deciding whether to make the closure permanent or end the program. A survey of nearly 1,200 residents found that 58 percent supported keeping it, but support was lower among people who live more than ten kilometres from downtown."
+      },
+      {
+        "type": "paragraph",
+        "label": "Fatima Rahimi, city councillor",
+        "text": "When the street was closed, I saw families walking where I had never seen them before. Foot traffic on those blocks rose by about 40 percent, and several cafés told me their Saturday sales had never been higher. Cars take up enormous space for the few people they carry, whereas an open street can host markets, buskers and school fundraisers. I understand the worry that people will stay away, but the evidence from other cities is that visitors arrive on foot, by bike or by bus instead. If parking is the concern, there are two parkades within four blocks. A permanent closure would show that the city values people over vehicles."
+      },
+      {
+        "type": "paragraph",
+        "label": "Tom Beaulieu, hardware store owner",
+        "text": "I own a hardware store on Alder Street, and my Saturdays fell by roughly a quarter last summer. Nobody carries a bag of cement or a new toilet on a bus. Councillor Rahimi mentions cafés, but they are not the only businesses downtown. A shop that sells bulky goods depends on customers who can load a car at the door. I also think the survey tells only half the story: people who live far away were less supportive, and they are the customers I lose. I would support closing the street on a few special weekends, with deliveries and parking close by. A full permanent closure is a different matter."
+      }
+    ],
+    "groups": [
+      {
+        "kind": "question",
+        "template": "What did the survey find? {q1}"
+      },
+      {
+        "kind": "question",
+        "template": "Which writer reports that foot traffic rose on the closed blocks? {q2}"
+      },
+      {
+        "kind": "question",
+        "template": "Why does Tom believe his store was hurt more than the cafés? {q3}"
+      },
+      {
+        "kind": "question",
+        "template": "What does Fatima say about parking? {q4}"
+      },
+      {
+        "kind": "question",
+        "template": "Which proposal would Tom most likely support? {q5}"
+      },
+      {
+        "kind": "question",
+        "template": "What does Tom’s comment about the survey suggest? {q6}"
+      },
+      {
+        "kind": "question",
+        "template": "How do the writers differ in their views of how visitors travel downtown? {q7}"
+      },
+      {
+        "kind": "question",
+        "template": "What is Fatima’s main reason for supporting a permanent closure? {q8}"
+      },
+      {
+        "kind": "question",
+        "template": "Both writers refer to the closure’s effect on what? {q9}"
+      },
+      {
+        "kind": "question",
+        "template": "What is the main purpose of the Overview paragraph? {q10}"
+      }
+    ],
+    "items": [
+      {
+        "id": "q1",
+        "options": [
+          {
+            "id": "a",
+            "label": "Most residents wanted the program to end"
+          },
+          {
+            "id": "b",
+            "label": "A majority supported keeping it, with less support from people living far away"
+          },
+          {
+            "id": "c",
+            "label": "Support was highest among people living far from downtown"
+          },
+          {
+            "id": "d",
+            "label": "Residents were evenly split"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "The Overview says 58 percent supported keeping the closure, but support was lower among people who live more than ten kilometres from downtown."
+      },
+      {
+        "id": "q2",
+        "options": [
+          {
+            "id": "a",
+            "label": "Tom"
+          },
+          {
+            "id": "b",
+            "label": "Both writers"
+          },
+          {
+            "id": "c",
+            "label": "Fatima"
+          },
+          {
+            "id": "d",
+            "label": "Neither writer"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "Fatima reports that foot traffic rose by about 40 percent. Tom reports a drop in his own sales."
+      },
+      {
+        "id": "q3",
+        "options": [
+          {
+            "id": "a",
+            "label": "His customers buy bulky goods and depend on cars"
+          },
+          {
+            "id": "b",
+            "label": "Cafés receive grants from the city"
+          },
+          {
+            "id": "c",
+            "label": "His store is farther from the parkades than the cafés"
+          },
+          {
+            "id": "d",
+            "label": "He sells fewer products than the cafés"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "Tom says nobody carries cement or a toilet on a bus and that his shop depends on customers who can load a car at the door."
+      },
+      {
+        "id": "q4",
+        "options": [
+          {
+            "id": "a",
+            "label": "The city should build more parking"
+          },
+          {
+            "id": "b",
+            "label": "Visitors should pay for parking"
+          },
+          {
+            "id": "c",
+            "label": "Shops should provide their own parking"
+          },
+          {
+            "id": "d",
+            "label": "Two parkades are already within four blocks"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "Fatima says that if parking is the concern, there are two parkades within four blocks."
+      },
+      {
+        "id": "q5",
+        "options": [
+          {
+            "id": "a",
+            "label": "Closing the street permanently"
+          },
+          {
+            "id": "b",
+            "label": "Closing the street only on a few special weekends"
+          },
+          {
+            "id": "c",
+            "label": "Banning cafés from downtown"
+          },
+          {
+            "id": "d",
+            "label": "Moving his store to the closed blocks"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Tom says he would support closing the street on a few special weekends, with deliveries and parking nearby."
+      },
+      {
+        "id": "q6",
+        "options": [
+          {
+            "id": "a",
+            "label": "The survey was conducted dishonestly"
+          },
+          {
+            "id": "b",
+            "label": "Most downtown residents opposed the closure"
+          },
+          {
+            "id": "c",
+            "label": "The survey does not fully reflect the customers he depends on"
+          },
+          {
+            "id": "d",
+            "label": "The survey should be repeated every year"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "Tom notes that people who live far away were less supportive and says they are the customers he loses, implying the 58 percent figure hides his problem."
+      },
+      {
+        "id": "q7",
+        "options": [
+          {
+            "id": "a",
+            "label": "Tom thinks visitors will cycle, while Fatima thinks they will drive"
+          },
+          {
+            "id": "b",
+            "label": "Both say visitors will mainly take buses"
+          },
+          {
+            "id": "c",
+            "label": "Fatima says visitors will drive, while Tom disagrees"
+          },
+          {
+            "id": "d",
+            "label": "Fatima expects visitors to come on foot, by bike or by bus, while Tom says some customers must drive"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "Fatima says visitors arrive on foot, by bike or by bus. Tom says bulky-goods customers need a car."
+      },
+      {
+        "id": "q8",
+        "options": [
+          {
+            "id": "a",
+            "label": "A car-free street brings more people and activity than traffic does"
+          },
+          {
+            "id": "b",
+            "label": "Closing streets saves the city money"
+          },
+          {
+            "id": "c",
+            "label": "The cafés have asked the council for it"
+          },
+          {
+            "id": "d",
+            "label": "Other cities have banned cars completely"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "Fatima points to higher foot traffic and the activities an open street can host, and says a permanent closure values people over vehicles."
+      },
+      {
+        "id": "q9",
+        "options": [
+          {
+            "id": "a",
+            "label": "Parking fees"
+          },
+          {
+            "id": "b",
+            "label": "Saturday sales"
+          },
+          {
+            "id": "c",
+            "label": "School fundraisers"
+          },
+          {
+            "id": "d",
+            "label": "Delivery routes"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Fatima mentions cafés’ Saturday sales and Tom mentions his own Saturdays. Only Fatima mentions school fundraisers."
+      },
+      {
+        "id": "q10",
+        "options": [
+          {
+            "id": "a",
+            "label": "To argue that the program should end"
+          },
+          {
+            "id": "b",
+            "label": "To present Fatima’s evidence"
+          },
+          {
+            "id": "c",
+            "label": "To explain the program and the decision the council faces"
+          },
+          {
+            "id": "d",
+            "label": "To explain how the survey was conducted"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "The Overview describes the closures, the pending council decision and the survey result before the two viewpoints begin."
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-viewpoints-03",
+    "skill": "reading",
+    "format": "viewpoints",
+    "title": "Should schools ban cellphones?",
+    "minutes": 13,
+    "blocks": [
+      {
+        "type": "paragraph",
+        "label": "Overview",
+        "text": "An Ontario school board is considering a full ban on cellphones during the school day, including lunch. Several districts in other provinces have introduced limits, and early reports are mixed. A board survey found that 71 percent of teachers supported stricter rules, while only 38 percent of students did."
+      },
+      {
+        "type": "paragraph",
+        "label": "Dana Whitlock, high school principal",
+        "text": "Since our school began locking phones in pouches at the start of the day last year, I have noticed a difference I did not expect. Hallways are louder, because students talk to each other. Detentions for bullying dropped by about a third, since much of it happened through group chats during lunch. Teachers no longer lose five minutes every lesson telling students to put devices away. Some parents object that they cannot reach their children. But the school has phones at the office, and in a true emergency a call to the front desk is quicker than a text that may go unread. A clear, simple rule is easier to enforce than a patchwork of exceptions."
+      },
+      {
+        "type": "paragraph",
+        "label": "Samir Qureshi, geography teacher",
+        "text": "I use phones for mapping, translation apps and quick polls. A ban takes away a tool that costs the school nothing. I agree that unlimited use in class is a problem: students scroll when they should be listening. But a blanket ban treats every student the same, including those who rely on phones for medical alerts or language support. A better approach is for each teacher to set rules for their own classroom and for students to keep phones in bags during lessons. Students also need practice managing distractions. They will carry phones for the rest of their lives, and school is a safe place to learn restraint."
+      }
+    ],
+    "groups": [
+      {
+        "kind": "question",
+        "template": "How do teachers and students differ in the board survey? {q1}"
+      },
+      {
+        "kind": "question",
+        "template": "According to Dana, why did detentions for bullying drop? {q2}"
+      },
+      {
+        "kind": "question",
+        "template": "What does Dana say about reaching a student in an emergency? {q3}"
+      },
+      {
+        "kind": "question",
+        "template": "Why does Samir use phones in class? {q4}"
+      },
+      {
+        "kind": "question",
+        "template": "What criticism of a full ban does Samir make? {q5}"
+      },
+      {
+        "kind": "question",
+        "template": "What can be inferred about Dana’s school since the pouches were introduced? {q6}"
+      },
+      {
+        "kind": "question",
+        "template": "Which statement would Dana most likely agree with? {q7}"
+      },
+      {
+        "kind": "question",
+        "template": "What alternative to a full ban does Samir propose? {q8}"
+      },
+      {
+        "kind": "question",
+        "template": "On which point do both writers agree? {q9}"
+      },
+      {
+        "kind": "question",
+        "template": "What does Samir mean by calling school “a safe place to learn restraint”? {q10}"
+      }
+    ],
+    "items": [
+      {
+        "id": "q1",
+        "options": [
+          {
+            "id": "a",
+            "label": "More students than teachers wanted stricter rules"
+          },
+          {
+            "id": "b",
+            "label": "Teachers and students were equally supportive"
+          },
+          {
+            "id": "c",
+            "label": "71% of teachers but 38% of students supported stricter rules"
+          },
+          {
+            "id": "d",
+            "label": "Most teachers opposed any new rules"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "The Overview reports 71 percent of teachers and 38 percent of students in favour of stricter rules."
+      },
+      {
+        "id": "q2",
+        "options": [
+          {
+            "id": "a",
+            "label": "Students were closely supervised in the hallways"
+          },
+          {
+            "id": "b",
+            "label": "Much of the bullying happened in group chats at lunch, which are now blocked"
+          },
+          {
+            "id": "c",
+            "label": "The school hired more counsellors"
+          },
+          {
+            "id": "d",
+            "label": "Students were punished more severely"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Dana says much of the bullying happened through group chats during lunch."
+      },
+      {
+        "id": "q3",
+        "options": [
+          {
+            "id": "a",
+            "label": "Students should keep phones in their bags for emergencies"
+          },
+          {
+            "id": "b",
+            "label": "Parents should be allowed to text students during class"
+          },
+          {
+            "id": "c",
+            "label": "The school should install phones in every classroom"
+          },
+          {
+            "id": "d",
+            "label": "A call to the front desk is quicker than a text that may go unread"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "Dana says that in a true emergency, a call to the front desk is quicker than a text that may go unread."
+      },
+      {
+        "id": "q4",
+        "options": [
+          {
+            "id": "a",
+            "label": "They are free tools for mapping, translation and quick polls"
+          },
+          {
+            "id": "b",
+            "label": "They keep students entertained"
+          },
+          {
+            "id": "c",
+            "label": "The school board requires it"
+          },
+          {
+            "id": "d",
+            "label": "They replace textbooks"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "Samir uses phones for mapping, translation apps and quick polls, and says they cost the school nothing."
+      },
+      {
+        "id": "q5",
+        "options": [
+          {
+            "id": "a",
+            "label": "It would be too expensive to enforce"
+          },
+          {
+            "id": "b",
+            "label": "It treats every student alike, including those who rely on phones for medical alerts or language support"
+          },
+          {
+            "id": "c",
+            "label": "It would lead to more bullying"
+          },
+          {
+            "id": "d",
+            "label": "It would stop teachers from using computers"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Samir says a blanket ban treats every student the same, including those who rely on phones for medical alerts or language support."
+      },
+      {
+        "id": "q6",
+        "options": [
+          {
+            "id": "a",
+            "label": "Students now use phones secretly at lunch"
+          },
+          {
+            "id": "b",
+            "label": "Fewer students come to school"
+          },
+          {
+            "id": "c",
+            "label": "Students interact with one another more face to face"
+          },
+          {
+            "id": "d",
+            "label": "Teachers now assign more homework"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "Dana says the hallways are louder because students talk to each other, which suggests more face-to-face interaction."
+      },
+      {
+        "id": "q7",
+        "options": [
+          {
+            "id": "a",
+            "label": "A single clear rule works better than a patchwork of exceptions"
+          },
+          {
+            "id": "b",
+            "label": "Each teacher should set the phone rules for their room"
+          },
+          {
+            "id": "c",
+            "label": "Phones should be allowed at lunch"
+          },
+          {
+            "id": "d",
+            "label": "Students learn self-control best by keeping phones in class"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "Dana states that a clear, simple rule is easier to enforce than a patchwork of exceptions. Options b and d describe Samir’s view."
+      },
+      {
+        "id": "q8",
+        "options": [
+          {
+            "id": "a",
+            "label": "A ban only during lunch"
+          },
+          {
+            "id": "b",
+            "label": "Teacher-set classroom rules, with phones kept in bags during lessons"
+          },
+          {
+            "id": "c",
+            "label": "Locked pouches for all students"
+          },
+          {
+            "id": "d",
+            "label": "Allowing phones at all times"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Samir suggests each teacher set classroom rules and students keep phones in bags during lessons."
+      },
+      {
+        "id": "q9",
+        "options": [
+          {
+            "id": "a",
+            "label": "Phones should be banned from schools entirely"
+          },
+          {
+            "id": "b",
+            "label": "Parents should never contact students during the day"
+          },
+          {
+            "id": "c",
+            "label": "Unlimited phone use during lessons causes problems"
+          },
+          {
+            "id": "d",
+            "label": "Phones are useful in every subject"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "Dana says teachers lose time telling students to put devices away, and Samir agrees unlimited use in class is a problem."
+      },
+      {
+        "id": "q10",
+        "options": [
+          {
+            "id": "a",
+            "label": "Students will not need phones after school"
+          },
+          {
+            "id": "b",
+            "label": "Teachers should ban phones to keep students safe"
+          },
+          {
+            "id": "c",
+            "label": "Restraint cannot be taught in school"
+          },
+          {
+            "id": "d",
+            "label": "Students should learn to manage phones, not avoid them entirely"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "Samir says students will carry phones their whole lives, so school is a safe place to practise managing distractions."
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-viewpoints-04",
+    "skill": "reading",
+    "format": "viewpoints",
+    "title": "Service charges or tips?",
+    "minutes": 13,
+    "blocks": [
+      {
+        "type": "paragraph",
+        "label": "Overview",
+        "text": "A growing number of Canadian restaurants are replacing tips with a flat 18 percent service charge, or building higher wages into menu prices. Owners say the change creates fairer pay, but some diners and servers are not convinced. A recent poll found that 47 percent of diners prefer to choose their own tip."
+      },
+      {
+        "type": "paragraph",
+        "label": "Lena Kowalski, restaurant owner",
+        "text": "Two years ago, I moved my restaurant to a service charge, and the pay gap between our servers and dishwashers shrank. Under tipping, a server on a busy Saturday could earn three times as much as the cook who prepared the meals. Now the charge is shared among all staff, which has reduced turnover: only two employees left last year, compared with nine the year before. Diners were uneasy at first, but they adjusted once the menu explained the charge. I do not claim it works for every business. A café with quick counter service might need a different approach."
+      },
+      {
+        "type": "paragraph",
+        "label": "Marcus Ibe, server and union delegate",
+        "text": "I have waited tables for twelve years, and I am wary of service charges. When a restaurant keeps the charge in its own accounts, workers cannot always see where the money goes. Some owners use it to cover rent or other bills. Tips, whatever their flaws, go straight to the person who earned them, and good servers earn more by giving good service. I agree that kitchen staff deserve a better wage. But the answer is higher base pay for everyone, not a charge diners cannot control. If restaurants want to pay fairly, they can raise their prices and be open about it."
+      }
+    ],
+    "groups": [
+      {
+        "kind": "question",
+        "template": "According to the poll, what percentage of diners prefer to choose their own tip? {q1}"
+      },
+      {
+        "kind": "question",
+        "template": "What happened to staff turnover at Lena’s restaurant? {q2}"
+      },
+      {
+        "kind": "question",
+        "template": "According to Lena, why did the pay gap shrink? {q3}"
+      },
+      {
+        "kind": "question",
+        "template": "What is Marcus’s main concern about service charges? {q4}"
+      },
+      {
+        "kind": "question",
+        "template": "Which writer says that tips reward good service? {q5}"
+      },
+      {
+        "kind": "question",
+        "template": "What can be inferred about Lena’s view of counter-service cafés? {q6}"
+      },
+      {
+        "kind": "question",
+        "template": "What does Marcus propose instead of a service charge? {q7}"
+      },
+      {
+        "kind": "question",
+        "template": "On which point do both writers agree? {q8}"
+      },
+      {
+        "kind": "question",
+        "template": "In Marcus’s statement, what does “wary” mean? {q9}"
+      },
+      {
+        "kind": "question",
+        "template": "Which statement best describes the difference between the two writers? {q10}"
+      }
+    ],
+    "items": [
+      {
+        "id": "q1",
+        "options": [
+          {
+            "id": "a",
+            "label": "18%"
+          },
+          {
+            "id": "b",
+            "label": "38%"
+          },
+          {
+            "id": "c",
+            "label": "47%"
+          },
+          {
+            "id": "d",
+            "label": "71%"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "The Overview says 47 percent of diners prefer to choose their own tip. The 18 percent figure is the service charge."
+      },
+      {
+        "id": "q2",
+        "options": [
+          {
+            "id": "a",
+            "label": "It stayed the same"
+          },
+          {
+            "id": "b",
+            "label": "It fell from nine departures to two"
+          },
+          {
+            "id": "c",
+            "label": "It doubled"
+          },
+          {
+            "id": "d",
+            "label": "Only servers left"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Lena says only two employees left last year, compared with nine the year before."
+      },
+      {
+        "id": "q3",
+        "options": [
+          {
+            "id": "a",
+            "label": "The service charge is shared among all staff"
+          },
+          {
+            "id": "b",
+            "label": "Servers began working fewer shifts"
+          },
+          {
+            "id": "c",
+            "label": "Cooks received a separate tip jar"
+          },
+          {
+            "id": "d",
+            "label": "Menu prices were lowered"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "Lena says the charge is shared among all staff, so servers no longer earn far more than cooks."
+      },
+      {
+        "id": "q4",
+        "options": [
+          {
+            "id": "a",
+            "label": "Servers would earn too much"
+          },
+          {
+            "id": "b",
+            "label": "Diners would refuse to pay"
+          },
+          {
+            "id": "c",
+            "label": "Workers cannot always see where the money goes"
+          },
+          {
+            "id": "d",
+            "label": "Kitchen staff would quit"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "Marcus says that when a restaurant keeps the charge in its own accounts, workers cannot always see where the money goes."
+      },
+      {
+        "id": "q5",
+        "options": [
+          {
+            "id": "a",
+            "label": "Both writers"
+          },
+          {
+            "id": "b",
+            "label": "Lena"
+          },
+          {
+            "id": "c",
+            "label": "Neither writer"
+          },
+          {
+            "id": "d",
+            "label": "Marcus"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "Marcus says good servers earn more by giving good service."
+      },
+      {
+        "id": "q6",
+        "options": [
+          {
+            "id": "a",
+            "label": "She thinks cafés should copy her model exactly"
+          },
+          {
+            "id": "b",
+            "label": "She thinks a service charge may need to work differently for them"
+          },
+          {
+            "id": "c",
+            "label": "She believes cafés pay their staff too much"
+          },
+          {
+            "id": "d",
+            "label": "She thinks cafés should stop accepting tips"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Lena says a café with quick counter service might need a different approach."
+      },
+      {
+        "id": "q7",
+        "options": [
+          {
+            "id": "a",
+            "label": "Replacing servers with kitchen staff"
+          },
+          {
+            "id": "b",
+            "label": "A flat charge on every bill"
+          },
+          {
+            "id": "c",
+            "label": "Higher base pay for all staff, funded by openly higher menu prices"
+          },
+          {
+            "id": "d",
+            "label": "Letting diners vote on charges"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "Marcus says the answer is higher base pay for everyone, and that restaurants can raise prices and be open about it."
+      },
+      {
+        "id": "q8",
+        "options": [
+          {
+            "id": "a",
+            "label": "Tips should be abolished"
+          },
+          {
+            "id": "b",
+            "label": "Service charges should be illegal"
+          },
+          {
+            "id": "c",
+            "label": "Diners prefer paying service charges"
+          },
+          {
+            "id": "d",
+            "label": "Kitchen staff should earn more"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "Lena notes the pay gap with cooks and dishwashers, and Marcus says kitchen staff deserve a better wage."
+      },
+      {
+        "id": "q9",
+        "options": [
+          {
+            "id": "a",
+            "label": "cautious about"
+          },
+          {
+            "id": "b",
+            "label": "eager for"
+          },
+          {
+            "id": "c",
+            "label": "unaware of"
+          },
+          {
+            "id": "d",
+            "label": "angry about"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "Marcus gives reasons for his doubts about service charges, so “wary” means cautious about them."
+      },
+      {
+        "id": "q10",
+        "options": [
+          {
+            "id": "a",
+            "label": "Lena wants to end all tipping, while Marcus wants higher tips"
+          },
+          {
+            "id": "b",
+            "label": "Lena prefers a shared service charge, while Marcus prefers higher base pay with tips kept"
+          },
+          {
+            "id": "c",
+            "label": "Lena opposes better pay for kitchen staff, while Marcus supports it"
+          },
+          {
+            "id": "d",
+            "label": "Both prefer service charges but disagree on the percentage"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Lena uses a shared service charge. Marcus favours higher base pay and keeps tips, which go straight to the person who earned them."
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-viewpoints-05",
+    "skill": "reading",
+    "format": "viewpoints",
+    "title": "Backyard hens in town",
+    "minutes": 13,
+    "blocks": [
+      {
+        "type": "paragraph",
+        "label": "Overview",
+        "text": "A town council will vote next month on a bylaw that would allow households to keep up to four hens in their backyards. Roosters would remain banned. Several nearby towns already allow hens, and their councils report few complaints, though bylaw officers say enforcement takes time. The proposal has divided residents."
+      },
+      {
+        "type": "paragraph",
+        "label": "Priya Desai, town councillor",
+        "text": "Backyard hens give families fresh eggs and teach children where food comes from. I visited a neighbouring town last spring and found that hen owners there were careful: coops were clean, and noise complaints were rare because hens are far quieter than dogs. The bylaw I support requires a $40 permit, a coop at least three metres from a neighbour’s fence, and a yearly inspection. Those rules deal with the main worries. Residents already keep cats and dogs, which produce more waste than four hens. A reasonable bylaw is better than a ban, because people will keep hens secretly if the rules are too strict."
+      },
+      {
+        "type": "paragraph",
+        "label": "Dr. Ken Albrecht, veterinarian",
+        "text": "I treat backyard birds, and I see the problems that never appear in a council report. Hens can carry salmonella even when they look healthy, and young children are especially at risk. Coops attract rats, which then spread through the neighbourhood. People also buy chicks in spring without realizing that hens live about eight years, only two of which they lay well. Many are abandoned, and animal shelters are not set up to take them. A permit fee and one inspection a year will not solve these problems. If the council goes ahead, I would require owners to complete a short course on bird care first."
+      }
+    ],
+    "groups": [
+      {
+        "kind": "question",
+        "template": "How many hens would a household be allowed under the proposed bylaw? {q1}"
+      },
+      {
+        "kind": "question",
+        "template": "What does Priya say about noise? {q2}"
+      },
+      {
+        "kind": "question",
+        "template": "Which of these is a requirement of the bylaw Priya supports? {q3}"
+      },
+      {
+        "kind": "question",
+        "template": "Why does Priya think a ban could backfire? {q4}"
+      },
+      {
+        "kind": "question",
+        "template": "What risk to children does Ken mention? {q5}"
+      },
+      {
+        "kind": "question",
+        "template": "According to Ken, why are many hens abandoned? {q6}"
+      },
+      {
+        "kind": "question",
+        "template": "What can be inferred about Ken’s view of the permit fee and yearly inspection? {q7}"
+      },
+      {
+        "kind": "question",
+        "template": "What would Ken require if the council goes ahead? {q8}"
+      },
+      {
+        "kind": "question",
+        "template": "How do the writers differ in the evidence they use? {q9}"
+      },
+      {
+        "kind": "question",
+        "template": "What do both writers seem to accept? {q10}"
+      }
+    ],
+    "items": [
+      {
+        "id": "q1",
+        "options": [
+          {
+            "id": "a",
+            "label": "Two"
+          },
+          {
+            "id": "b",
+            "label": "Three"
+          },
+          {
+            "id": "c",
+            "label": "Four"
+          },
+          {
+            "id": "d",
+            "label": "Six"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "The Overview says the bylaw would allow up to four hens."
+      },
+      {
+        "id": "q2",
+        "options": [
+          {
+            "id": "a",
+            "label": "Hens are louder than dogs"
+          },
+          {
+            "id": "b",
+            "label": "Hens are quieter than dogs, and noise complaints were rare"
+          },
+          {
+            "id": "c",
+            "label": "Hens are silent"
+          },
+          {
+            "id": "d",
+            "label": "Noise is the main reason to ban them"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Priya says noise complaints were rare because hens are far quieter than dogs."
+      },
+      {
+        "id": "q3",
+        "options": [
+          {
+            "id": "a",
+            "label": "A $400 permit fee"
+          },
+          {
+            "id": "b",
+            "label": "Written consent from neighbours"
+          },
+          {
+            "id": "c",
+            "label": "An inspection every month"
+          },
+          {
+            "id": "d",
+            "label": "A coop at least three metres from a neighbour’s fence"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "Priya lists a $40 permit, a coop at least three metres from a neighbour’s fence, and a yearly inspection."
+      },
+      {
+        "id": "q4",
+        "options": [
+          {
+            "id": "a",
+            "label": "People would keep hens secretly if the rules were too strict"
+          },
+          {
+            "id": "b",
+            "label": "Eggs would become more expensive"
+          },
+          {
+            "id": "c",
+            "label": "Shelters would become overcrowded"
+          },
+          {
+            "id": "d",
+            "label": "Neighbours would stop complaining"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "Priya says a reasonable bylaw is better than a ban because people will keep hens secretly if the rules are too strict."
+      },
+      {
+        "id": "q5",
+        "options": [
+          {
+            "id": "a",
+            "label": "Injuries from roosters"
+          },
+          {
+            "id": "b",
+            "label": "Allergies to feathers"
+          },
+          {
+            "id": "c",
+            "label": "Salmonella carried by healthy-looking hens"
+          },
+          {
+            "id": "d",
+            "label": "Fear of birds"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "Ken says hens can carry salmonella even when they look healthy, and young children are especially at risk."
+      },
+      {
+        "id": "q6",
+        "options": [
+          {
+            "id": "a",
+            "label": "They stop laying completely after one year"
+          },
+          {
+            "id": "b",
+            "label": "Buyers do not realize hens live about eight years but lay well for only about two"
+          },
+          {
+            "id": "c",
+            "label": "Hens often escape from their coops"
+          },
+          {
+            "id": "d",
+            "label": "Neighbours force owners to give them up"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Ken says people buy chicks without realizing hens live about eight years, only two of which they lay well, and many are abandoned."
+      },
+      {
+        "id": "q7",
+        "options": [
+          {
+            "id": "a",
+            "label": "They are more than enough"
+          },
+          {
+            "id": "b",
+            "label": "They are too expensive for owners"
+          },
+          {
+            "id": "c",
+            "label": "They should be removed from the bylaw"
+          },
+          {
+            "id": "d",
+            "label": "They would not solve the problems he describes"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "Ken says a permit fee and one inspection a year will not solve the problems of disease, rats and abandonment."
+      },
+      {
+        "id": "q8",
+        "options": [
+          {
+            "id": "a",
+            "label": "A short course on bird care"
+          },
+          {
+            "id": "b",
+            "label": "A limit of two hens"
+          },
+          {
+            "id": "c",
+            "label": "Monthly veterinary visits"
+          },
+          {
+            "id": "d",
+            "label": "Written permission from neighbours"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "Ken would require owners to complete a short course on bird care first."
+      },
+      {
+        "id": "q9",
+        "options": [
+          {
+            "id": "a",
+            "label": "Both rely on a survey of residents"
+          },
+          {
+            "id": "b",
+            "label": "Priya relies on a visit to a nearby town, while Ken relies on his work treating birds"
+          },
+          {
+            "id": "c",
+            "label": "Priya relies on veterinary studies, while Ken relies on council reports"
+          },
+          {
+            "id": "d",
+            "label": "Both rely on keeping hens themselves"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Priya describes what she saw in a neighbouring town. Ken describes problems he sees as a veterinarian who treats backyard birds."
+      },
+      {
+        "id": "q10",
+        "options": [
+          {
+            "id": "a",
+            "label": "Roosters should be allowed"
+          },
+          {
+            "id": "b",
+            "label": "Hens are unsafe for every household"
+          },
+          {
+            "id": "c",
+            "label": "Hen owners should have to meet some requirements"
+          },
+          {
+            "id": "d",
+            "label": "Permits should be free"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "Priya supports permits, coop rules and inspections. Ken says that if hens are allowed, owners should take a course. Both accept requirements for owners."
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-viewpoints-06",
+    "skill": "reading",
+    "format": "viewpoints",
+    "title": "Should city buses be free?",
+    "minutes": 13,
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "The city of Rivergate is considering a two-year trial in which all city buses would be free to ride. The mayor estimates that the trial would cost $18 million a year in lost fares. Fares currently pay for about 40 percent of the system’s operating costs, and the rest comes from property taxes. Council will vote next month, and residents have been invited to share their views.",
+        "label": "Overview"
+      },
+      {
+        "type": "paragraph",
+        "text": "I ride the bus every day, and I see how a fare weighs on families with low incomes. People in that group can spend a tenth of their income on getting around. Free buses would also speed up boarding, because nobody would be fumbling for change, and in towns that tried free transit, ridership rose by about a quarter. Some of those new riders left their cars at home, which means fewer vehicles on the road. Of course we also need more frequent service, but removing fares is the fastest way to bring people onto the bus. Compared with widening a road, $18 million a year is a modest cost.",
+        "label": "Priya Nandakumar, transit advocate"
+      },
+      {
+        "type": "paragraph",
+        "text": "I understand the appeal, but I have studied the numbers. The $18 million is real money, and a city that gives up fares must raise taxes or cut something else. Experience elsewhere shows that many of the new riders were people who used to walk or cycle, not people who used to drive. A free bus that comes every thirty minutes is still a bad bus. Riders care about waiting time more than about price, so I would spend the money on running buses more often. I agree with Priya that frequent service is the key, and that is why I would not give away the fares that help pay for it.",
+        "label": "Colin Whitaker, city budget analyst"
+      }
+    ],
+    "groups": [
+      {
+        "kind": "question",
+        "template": "How much would the trial cost the city each year? {q1}"
+      },
+      {
+        "kind": "question",
+        "template": "What share of operating costs do fares currently cover? {q2}"
+      },
+      {
+        "kind": "question",
+        "template": "Who says that many new riders used to walk or cycle? {q3}"
+      },
+      {
+        "kind": "question",
+        "template": "Why does Priya think free buses would help low-income families? {q4}"
+      },
+      {
+        "kind": "question",
+        "template": "What does Colin mean by “a free bus that comes every thirty minutes is still a bad bus”? {q5}"
+      },
+      {
+        "kind": "question",
+        "template": "Which statement best summarizes Priya’s position? {q6}"
+      },
+      {
+        "kind": "question",
+        "template": "On which point do Priya and Colin agree? {q7}"
+      },
+      {
+        "kind": "question",
+        "template": "How would Colin prefer to use the money? {q8}"
+      },
+      {
+        "kind": "question",
+        "template": "According to Priya, how would free buses change boarding? {q9}"
+      },
+      {
+        "kind": "question",
+        "template": "Which new fact would most support Colin’s argument? {q10}"
+      }
+    ],
+    "items": [
+      {
+        "id": "q1",
+        "options": [
+          {
+            "id": "a",
+            "label": "$18 million in lost fares"
+          },
+          {
+            "id": "b",
+            "label": "Two million dollars in road repairs"
+          },
+          {
+            "id": "c",
+            "label": "$40 million in new buses"
+          },
+          {
+            "id": "d",
+            "label": "$18 million in property taxes"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "The Overview says the trial would cost $18 million a year in lost fares."
+      },
+      {
+        "id": "q2",
+        "options": [
+          {
+            "id": "a",
+            "label": "About 10 percent"
+          },
+          {
+            "id": "b",
+            "label": "About 60 percent"
+          },
+          {
+            "id": "c",
+            "label": "About a quarter"
+          },
+          {
+            "id": "d",
+            "label": "About 40 percent"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "The Overview says fares pay for about 40 percent."
+      },
+      {
+        "id": "q3",
+        "options": [
+          {
+            "id": "a",
+            "label": "Colin"
+          },
+          {
+            "id": "b",
+            "label": "The mayor"
+          },
+          {
+            "id": "c",
+            "label": "Priya"
+          },
+          {
+            "id": "d",
+            "label": "Both Priya and Colin"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "Colin refers to experience showing new riders were often walkers and cyclists."
+      },
+      {
+        "id": "q4",
+        "options": [
+          {
+            "id": "a",
+            "label": "Buses would go to more neighbourhoods"
+          },
+          {
+            "id": "b",
+            "label": "Transport takes a large part of their income"
+          },
+          {
+            "id": "c",
+            "label": "They would no longer need to work"
+          },
+          {
+            "id": "d",
+            "label": "They would save on property taxes"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Priya says these families can spend a tenth of their income on getting around."
+      },
+      {
+        "id": "q5",
+        "options": [
+          {
+            "id": "a",
+            "label": "Free service makes buses run late"
+          },
+          {
+            "id": "b",
+            "label": "Riders value frequent service more than a low price"
+          },
+          {
+            "id": "c",
+            "label": "Thirty minutes is too short a wait"
+          },
+          {
+            "id": "d",
+            "label": "Buses should never be free"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "He argues waiting time matters more to riders than the fare."
+      },
+      {
+        "id": "q6",
+        "options": [
+          {
+            "id": "a",
+            "label": "More buses matter more than lower fares"
+          },
+          {
+            "id": "b",
+            "label": "Roads should be widened before buses are improved"
+          },
+          {
+            "id": "c",
+            "label": "Free fares would raise ridership and ease the burden on families at a reasonable cost"
+          },
+          {
+            "id": "d",
+            "label": "Fares should stay but be cut in half"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "Priya supports removing fares because of fairness, faster boarding and ridership."
+      },
+      {
+        "id": "q7",
+        "options": [
+          {
+            "id": "a",
+            "label": "Fares should be removed"
+          },
+          {
+            "id": "b",
+            "label": "Cyclists should pay fares"
+          },
+          {
+            "id": "c",
+            "label": "Buses need to run more often"
+          },
+          {
+            "id": "d",
+            "label": "Taxes should be cut"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "Priya says more frequent service is needed, and Colin calls it the key."
+      },
+      {
+        "id": "q8",
+        "options": [
+          {
+            "id": "a",
+            "label": "To widen roads"
+          },
+          {
+            "id": "b",
+            "label": "To run buses more frequently"
+          },
+          {
+            "id": "c",
+            "label": "To make buses free for seniors"
+          },
+          {
+            "id": "d",
+            "label": "To lower property taxes"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "He would spend it on running buses more often."
+      },
+      {
+        "id": "q9",
+        "options": [
+          {
+            "id": "a",
+            "label": "It would be faster because nobody pays"
+          },
+          {
+            "id": "b",
+            "label": "It would be slower because of crowds"
+          },
+          {
+            "id": "c",
+            "label": "Riders would board at the back only"
+          },
+          {
+            "id": "d",
+            "label": "Drivers would check passes"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "Priya says nobody would be fumbling for change."
+      },
+      {
+        "id": "q10",
+        "options": [
+          {
+            "id": "a",
+            "label": "Roads are cheaper to widen than expected"
+          },
+          {
+            "id": "b",
+            "label": "Free buses reduced boarding time"
+          },
+          {
+            "id": "c",
+            "label": "Low-income families spend more on housing"
+          },
+          {
+            "id": "d",
+            "label": "Most new riders on a free system were former walkers and cyclists"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "It would back his claim that free fares do not take many cars off the road."
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-viewpoints-07",
+    "skill": "reading",
+    "format": "viewpoints",
+    "title": "Should every store accept cash?",
+    "minutes": 13,
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "More cafés and small shops are going cashless, accepting only cards and phone payments. The city council is considering a bylaw that would require every store to accept cash. Supporters say the rule would protect customers, while some business owners say it would add costs and risks. The council will hear from both sides before it votes in the fall.",
+        "label": "Overview"
+      },
+      {
+        "type": "paragraph",
+        "text": "I own a bakery, and going cashless was one of the best decisions I made. Payments are about thirty percent faster, which shortens the lines at the morning rush. I no longer carry cash to the bank at night, and since we stopped keeping a till, we have had no break-ins. My customers rarely ask to pay with cash, and the few who do can use a gift card that we sell by phone. A bylaw would force me to buy a safe and a counting machine and to train staff. Shops should be free to decide how they accept payment.",
+        "label": "Hannah Osei, bakery owner"
+      },
+      {
+        "type": "paragraph",
+        "text": "Cash is legal tender, and many people depend on it. About one adult in eight in this city does not have a bank card, including many seniors and newcomers. Some young people also use cash to budget because they can see exactly what is left. When a shop refuses cash, it shuts these customers out. I do not oppose cards, and I accept that a shop may encourage them. But a store that sells essential items should have to accept cash. Hannah’s safety concerns are fair, so the bylaw could allow businesses to limit the size of bills they take.",
+        "label": "Rahul Mehta, seniors’ advocate"
+      }
+    ],
+    "groups": [
+      {
+        "kind": "question",
+        "template": "What would the bylaw require? {q1}"
+      },
+      {
+        "kind": "question",
+        "template": "How have payments changed in Hannah’s bakery? {q2}"
+      },
+      {
+        "kind": "question",
+        "template": "Why does Hannah no longer worry about break-ins? {q3}"
+      },
+      {
+        "kind": "question",
+        "template": "What would a cash bylaw force Hannah to buy? {q4}"
+      },
+      {
+        "kind": "question",
+        "template": "Who is most likely to be shut out when a shop refuses cash, according to Rahul? {q5}"
+      },
+      {
+        "kind": "question",
+        "template": "Which statement best summarizes Rahul’s position? {q6}"
+      },
+      {
+        "kind": "question",
+        "template": "What does Rahul accept about Hannah’s concerns? {q7}"
+      },
+      {
+        "kind": "question",
+        "template": "On which point do Hannah and Rahul both agree? {q8}"
+      },
+      {
+        "kind": "question",
+        "template": "What can be inferred from Rahul’s mention of young people who use cash to budget? {q9}"
+      },
+      {
+        "kind": "question",
+        "template": "What does Hannah suggest for the few customers who want to pay with cash? {q10}"
+      }
+    ],
+    "items": [
+      {
+        "id": "q1",
+        "options": [
+          {
+            "id": "a",
+            "label": "Every store to accept cash"
+          },
+          {
+            "id": "b",
+            "label": "Every store to accept cards"
+          },
+          {
+            "id": "c",
+            "label": "Stores to sell gift cards"
+          },
+          {
+            "id": "d",
+            "label": "Stores to stay open later"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "The Overview says the bylaw would require every store to accept cash."
+      },
+      {
+        "id": "q2",
+        "options": [
+          {
+            "id": "a",
+            "label": "They are about thirty percent faster"
+          },
+          {
+            "id": "b",
+            "label": "They are limited to gift cards"
+          },
+          {
+            "id": "c",
+            "label": "They are about thirty percent cheaper"
+          },
+          {
+            "id": "d",
+            "label": "They take place by phone only"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "Hannah says payments are about thirty percent faster."
+      },
+      {
+        "id": "q3",
+        "options": [
+          {
+            "id": "a",
+            "label": "She hired a night guard"
+          },
+          {
+            "id": "b",
+            "label": "She closed earlier"
+          },
+          {
+            "id": "c",
+            "label": "She keeps no cash till"
+          },
+          {
+            "id": "d",
+            "label": "She installed a safe"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "She says there have been no break-ins since they stopped keeping a till."
+      },
+      {
+        "id": "q4",
+        "options": [
+          {
+            "id": "a",
+            "label": "A card reader"
+          },
+          {
+            "id": "b",
+            "label": "A safe and a counting machine"
+          },
+          {
+            "id": "c",
+            "label": "A larger counter"
+          },
+          {
+            "id": "d",
+            "label": "A new till and a guard"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Hannah says she would need a safe and a counting machine."
+      },
+      {
+        "id": "q5",
+        "options": [
+          {
+            "id": "a",
+            "label": "Seniors and newcomers without bank cards"
+          },
+          {
+            "id": "b",
+            "label": "Business owners"
+          },
+          {
+            "id": "c",
+            "label": "Bakery customers who prefer gift cards"
+          },
+          {
+            "id": "d",
+            "label": "Tourists and students"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "Rahul says seniors and newcomers are among those without bank cards."
+      },
+      {
+        "id": "q6",
+        "options": [
+          {
+            "id": "a",
+            "label": "Cash should be banned in stores"
+          },
+          {
+            "id": "b",
+            "label": "Only seniors should be allowed to pay with cash"
+          },
+          {
+            "id": "c",
+            "label": "Every store should be cashless"
+          },
+          {
+            "id": "d",
+            "label": "Stores selling essentials should have to accept cash, with limits to protect them"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "He supports the bylaw but suggests allowing limits on bill sizes."
+      },
+      {
+        "id": "q7",
+        "options": [
+          {
+            "id": "a",
+            "label": "Gift cards should be banned"
+          },
+          {
+            "id": "b",
+            "label": "Her safety worries are fair"
+          },
+          {
+            "id": "c",
+            "label": "Cashless stores should be fined"
+          },
+          {
+            "id": "d",
+            "label": "Her bakery should close"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "He says her safety concerns are fair and proposes limiting bill sizes."
+      },
+      {
+        "id": "q8",
+        "options": [
+          {
+            "id": "a",
+            "label": "A safe is not needed"
+          },
+          {
+            "id": "b",
+            "label": "Shops may encourage card payments"
+          },
+          {
+            "id": "c",
+            "label": "Seniors rarely use cash"
+          },
+          {
+            "id": "d",
+            "label": "Cash should be abolished"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Hannah favours cards, and Rahul says a shop may encourage them."
+      },
+      {
+        "id": "q9",
+        "options": [
+          {
+            "id": "a",
+            "label": "Budgeting is only possible with cash"
+          },
+          {
+            "id": "b",
+            "label": "Cards are unsafe for the young"
+          },
+          {
+            "id": "c",
+            "label": "Young people dislike banks"
+          },
+          {
+            "id": "d",
+            "label": "Cash users are not only seniors"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "He shows that people of different ages choose cash."
+      },
+      {
+        "id": "q10",
+        "options": [
+          {
+            "id": "a",
+            "label": "Pay at the bank"
+          },
+          {
+            "id": "b",
+            "label": "Visit another bakery"
+          },
+          {
+            "id": "c",
+            "label": "Buy a gift card by phone"
+          },
+          {
+            "id": "d",
+            "label": "Use the shop’s safe"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "She says they can use a gift card that is sold by phone."
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-viewpoints-08",
+    "skill": "reading",
+    "format": "viewpoints",
+    "title": "Should elementary students have homework?",
+    "minutes": 13,
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "A school board in northern Ontario is considering a limit on homework for students in Grades 1 to 5. Under the proposal, children would have no more than 20 minutes of assigned work a night, plus reading of their own choice. Parents and teachers are divided. The board will review feedback before deciding at its next meeting.",
+        "label": "Overview"
+      },
+      {
+        "type": "paragraph",
+        "text": "I have reviewed many studies, and for young children the evidence that homework improves learning is very weak. What children need after a long school day is time to play, eat dinner together and sleep. Some families report that homework turns evenings into arguments. A short limit would protect that time. Reading is the exception: children who read at home for even ten minutes a day make clear progress, so reading should be encouraged, not capped. I am not saying homework is always bad. For older students it has more value, but for a seven-year-old, twenty minutes is plenty.",
+        "label": "Dr. Lena Fischer, education researcher"
+      },
+      {
+        "type": "paragraph",
+        "text": "I teach Grade 4, and I think a small amount of regular homework builds habits that students will need later. Practising multiplication facts for fifteen minutes does more than one long session at school. Homework also shows parents what their children are learning. That said, I agree that too much is harmful, and I have cut my own assignments in half. I would rather see teachers use judgment than set one rule for every classroom. A struggling child may need extra practice, while a child who already understands may need none.",
+        "label": "Jacques Gagnon, Grade 4 teacher"
+      }
+    ],
+    "groups": [
+      {
+        "kind": "question",
+        "template": "What would the proposal limit? {q1}"
+      },
+      {
+        "kind": "question",
+        "template": "How much assigned work would be allowed each night under the proposal? {q2}"
+      },
+      {
+        "kind": "question",
+        "template": "What does Dr. Fischer say about the evidence for homework in young children? {q3}"
+      },
+      {
+        "kind": "question",
+        "template": "Why does Dr. Fischer want to exclude reading from the limit? {q4}"
+      },
+      {
+        "kind": "question",
+        "template": "What example does Mr. Gagnon give of useful homework? {q5}"
+      },
+      {
+        "kind": "question",
+        "template": "What does Mr. Gagnon say homework shows parents? {q6}"
+      },
+      {
+        "kind": "question",
+        "template": "What has Mr. Gagnon done about his own assignments? {q7}"
+      },
+      {
+        "kind": "question",
+        "template": "On which point do the two speakers agree? {q8}"
+      },
+      {
+        "kind": "question",
+        "template": "What does Mr. Gagnon prefer to a single board-wide rule? {q9}"
+      },
+      {
+        "kind": "question",
+        "template": "Which statement best summarizes Dr. Fischer’s position? {q10}"
+      }
+    ],
+    "items": [
+      {
+        "id": "q1",
+        "options": [
+          {
+            "id": "a",
+            "label": "Class sizes"
+          },
+          {
+            "id": "b",
+            "label": "School hours"
+          },
+          {
+            "id": "c",
+            "label": "Reading in every grade"
+          },
+          {
+            "id": "d",
+            "label": "Assigned homework in Grades 1 to 5"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "The proposal caps assigned homework for Grades 1 to 5."
+      },
+      {
+        "id": "q2",
+        "options": [
+          {
+            "id": "a",
+            "label": "No more than 10 minutes"
+          },
+          {
+            "id": "b",
+            "label": "No more than an hour"
+          },
+          {
+            "id": "c",
+            "label": "None at all"
+          },
+          {
+            "id": "d",
+            "label": "No more than 20 minutes"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "The Overview says no more than 20 minutes plus reading."
+      },
+      {
+        "id": "q3",
+        "options": [
+          {
+            "id": "a",
+            "label": "It is very weak"
+          },
+          {
+            "id": "b",
+            "label": "It is very strong"
+          },
+          {
+            "id": "c",
+            "label": "It only applies to reading"
+          },
+          {
+            "id": "d",
+            "label": "It has never been studied"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "She says the evidence that homework improves learning is very weak."
+      },
+      {
+        "id": "q4",
+        "options": [
+          {
+            "id": "a",
+            "label": "Even ten minutes a day produces clear progress"
+          },
+          {
+            "id": "b",
+            "label": "Teachers cannot assign it"
+          },
+          {
+            "id": "c",
+            "label": "Reading is never tiring"
+          },
+          {
+            "id": "d",
+            "label": "Reading is required by law"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "She says children who read ten minutes daily make clear progress."
+      },
+      {
+        "id": "q5",
+        "options": [
+          {
+            "id": "a",
+            "label": "Fifteen minutes of multiplication practice"
+          },
+          {
+            "id": "b",
+            "label": "Reading aloud for an hour"
+          },
+          {
+            "id": "c",
+            "label": "A long essay"
+          },
+          {
+            "id": "d",
+            "label": "A weekly science project"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "He mentions practising multiplication facts for fifteen minutes."
+      },
+      {
+        "id": "q6",
+        "options": [
+          {
+            "id": "a",
+            "label": "Which students need tutors"
+          },
+          {
+            "id": "b",
+            "label": "How teachers mark tests"
+          },
+          {
+            "id": "c",
+            "label": "What their children are learning"
+          },
+          {
+            "id": "d",
+            "label": "How to reduce screen time"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "He says homework shows parents what children are learning."
+      },
+      {
+        "id": "q7",
+        "options": [
+          {
+            "id": "a",
+            "label": "Doubled them"
+          },
+          {
+            "id": "b",
+            "label": "Cut them in half"
+          },
+          {
+            "id": "c",
+            "label": "Made them optional"
+          },
+          {
+            "id": "d",
+            "label": "Stopped them"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "He says he has cut his assignments in half."
+      },
+      {
+        "id": "q8",
+        "options": [
+          {
+            "id": "a",
+            "label": "Reading should be capped"
+          },
+          {
+            "id": "b",
+            "label": "Too much homework can be harmful"
+          },
+          {
+            "id": "c",
+            "label": "A single rule suits every class"
+          },
+          {
+            "id": "d",
+            "label": "No homework should be assigned"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Dr. Fischer says twenty minutes is plenty, and Mr. Gagnon agrees too much is harmful."
+      },
+      {
+        "id": "q9",
+        "options": [
+          {
+            "id": "a",
+            "label": "A longer school day"
+          },
+          {
+            "id": "b",
+            "label": "Teachers using their own judgment"
+          },
+          {
+            "id": "c",
+            "label": "No homework at all"
+          },
+          {
+            "id": "d",
+            "label": "A rule set by parents"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "He says he would rather see teachers use judgment."
+      },
+      {
+        "id": "q10",
+        "options": [
+          {
+            "id": "a",
+            "label": "Reading should be limited to ten minutes"
+          },
+          {
+            "id": "b",
+            "label": "Homework should be doubled in older grades"
+          },
+          {
+            "id": "c",
+            "label": "Young children benefit more from rest and play than from homework, apart from reading"
+          },
+          {
+            "id": "d",
+            "label": "All homework should be banned"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "She backs a limit but keeps reading outside it."
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-viewpoints-09",
+    "skill": "reading",
+    "format": "viewpoints",
+    "title": "Do zoos still have a place?",
+    "minutes": 13,
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "The city zoo has asked for $40 million to renovate its enclosures. The zoo attracts about 1.2 million visitors a year and houses more than 300 species. Animal welfare groups have asked the city to spend the money on other projects instead. Council members have invited a scientist and an animal advocate to explain their views.",
+        "label": "Overview"
+      },
+      {
+        "type": "paragraph",
+        "text": "Modern zoos are not just places to see animals. Our breeding program has helped return two endangered species to the wild, and our field researchers train local rangers in several countries. For many children, a visit to the zoo is the first time they feel connected to nature, and that connection leads to support for conservation. Nothing I have said means every zoo is good; some are poor and should close. But a well-run zoo with spacious, modern enclosures does a great deal of good, and renovation will improve conditions for our animals.",
+        "label": "Dr. Mei Tanaka, conservation biologist"
+      },
+      {
+        "type": "paragraph",
+        "text": "Many animals simply do not thrive in captivity. Elephants and polar bears, for example, need to roam long distances, and no enclosure can provide that. I do not dispute that breeding programs have saved a few species, but they account for a small part of what zoos do. I would use the $40 million to fund sanctuaries and wildlife habitat and to support virtual and nature-based education. Dr. Tanaka is right that animal welfare must come first. My concern is that renovation, however good, will not solve the problem for the largest animals.",
+        "label": "Alan Brooks, animal welfare advocate"
+      }
+    ],
+    "groups": [
+      {
+        "kind": "question",
+        "template": "How much money has the zoo requested? {q1}"
+      },
+      {
+        "kind": "question",
+        "template": "How many visitors does the zoo attract each year? {q2}"
+      },
+      {
+        "kind": "question",
+        "template": "What does Dr. Tanaka say her zoo’s breeding program has achieved? {q3}"
+      },
+      {
+        "kind": "question",
+        "template": "Why does Dr. Tanaka value zoo visits for children? {q4}"
+      },
+      {
+        "kind": "question",
+        "template": "What does Dr. Tanaka admit? {q5}"
+      },
+      {
+        "kind": "question",
+        "template": "According to Mr. Brooks, which animals suffer most in captivity? {q6}"
+      },
+      {
+        "kind": "question",
+        "template": "What would Mr. Brooks do with the $40 million? {q7}"
+      },
+      {
+        "kind": "question",
+        "template": "On which point do the two speakers agree? {q8}"
+      },
+      {
+        "kind": "question",
+        "template": "What can be inferred from Mr. Brooks’s remark that breeding accounts for “a small part” of what zoos do? {q9}"
+      },
+      {
+        "kind": "question",
+        "template": "Which statement best summarizes Mr. Brooks’s position? {q10}"
+      }
+    ],
+    "items": [
+      {
+        "id": "q1",
+        "options": [
+          {
+            "id": "a",
+            "label": "$40 million"
+          },
+          {
+            "id": "b",
+            "label": "$4 million"
+          },
+          {
+            "id": "c",
+            "label": "$300 million"
+          },
+          {
+            "id": "d",
+            "label": "$1.2 million"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "The Overview says the zoo asked for $40 million."
+      },
+      {
+        "id": "q2",
+        "options": [
+          {
+            "id": "a",
+            "label": "About 3 million"
+          },
+          {
+            "id": "b",
+            "label": "About 300,000"
+          },
+          {
+            "id": "c",
+            "label": "About 1.2 million"
+          },
+          {
+            "id": "d",
+            "label": "About 40,000"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "The Overview gives 1.2 million visitors a year."
+      },
+      {
+        "id": "q3",
+        "options": [
+          {
+            "id": "a",
+            "label": "It helped return two endangered species to the wild"
+          },
+          {
+            "id": "b",
+            "label": "It reduced renovation costs"
+          },
+          {
+            "id": "c",
+            "label": "It saved every endangered species"
+          },
+          {
+            "id": "d",
+            "label": "It increased visitor numbers"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "She says the program helped return two endangered species."
+      },
+      {
+        "id": "q4",
+        "options": [
+          {
+            "id": "a",
+            "label": "They are cheaper than school trips"
+          },
+          {
+            "id": "b",
+            "label": "They build a connection to nature that supports conservation"
+          },
+          {
+            "id": "c",
+            "label": "They teach children to care for pets"
+          },
+          {
+            "id": "d",
+            "label": "They replace classroom science"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "She says the connection leads to support for conservation."
+      },
+      {
+        "id": "q5",
+        "options": [
+          {
+            "id": "a",
+            "label": "Breeding programs have failed"
+          },
+          {
+            "id": "b",
+            "label": "Renovation is unnecessary"
+          },
+          {
+            "id": "c",
+            "label": "Elephants cannot live in zoos"
+          },
+          {
+            "id": "d",
+            "label": "Some zoos are poor and should close"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "She says some zoos are poor and should close."
+      },
+      {
+        "id": "q6",
+        "options": [
+          {
+            "id": "a",
+            "label": "Reptiles"
+          },
+          {
+            "id": "b",
+            "label": "Large animals that need to roam"
+          },
+          {
+            "id": "c",
+            "label": "Birds and small mammals"
+          },
+          {
+            "id": "d",
+            "label": "Animals bred in zoos"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "He names elephants and polar bears as needing long distances."
+      },
+      {
+        "id": "q7",
+        "options": [
+          {
+            "id": "a",
+            "label": "Buy more animals"
+          },
+          {
+            "id": "b",
+            "label": "Fund sanctuaries, habitat and nature-based education"
+          },
+          {
+            "id": "c",
+            "label": "Renovate the zoo’s gift shop"
+          },
+          {
+            "id": "d",
+            "label": "Hire more rangers for the zoo"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "He wants to fund sanctuaries, wildlife habitat and virtual or nature-based education."
+      },
+      {
+        "id": "q8",
+        "options": [
+          {
+            "id": "a",
+            "label": "Zoos should close"
+          },
+          {
+            "id": "b",
+            "label": "The zoo should receive $40 million"
+          },
+          {
+            "id": "c",
+            "label": "Elephants should be bred"
+          },
+          {
+            "id": "d",
+            "label": "Animal welfare must come first"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "Mr. Brooks says Dr. Tanaka is right that animal welfare must come first."
+      },
+      {
+        "id": "q9",
+        "options": [
+          {
+            "id": "a",
+            "label": "He wants the zoo to breed more animals"
+          },
+          {
+            "id": "b",
+            "label": "He thinks the zoo should hire more scientists"
+          },
+          {
+            "id": "c",
+            "label": "He thinks conservation does not justify most zoo activity"
+          },
+          {
+            "id": "d",
+            "label": "He thinks breeding programs are harmful"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "He admits breeding saved some species but says it is a small part of what zoos do."
+      },
+      {
+        "id": "q10",
+        "options": [
+          {
+            "id": "a",
+            "label": "Renovation will not fix the problem for the largest animals, so the money should go elsewhere"
+          },
+          {
+            "id": "b",
+            "label": "Zoos should be limited to local animals"
+          },
+          {
+            "id": "c",
+            "label": "Renovation should be paid for by visitors"
+          },
+          {
+            "id": "d",
+            "label": "Zoos should be expanded"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "He agrees welfare matters but doubts renovation helps the largest animals."
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-viewpoints-10",
+    "skill": "reading",
+    "format": "viewpoints",
+    "title": "Are self-checkouts good for shoppers?",
+    "minutes": 13,
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "A grocery chain plans to add self-checkout machines to all of its 40 stores over the next year. Each store would keep a few staffed lanes. The company says the change will reduce waiting times. A shoppers’ group and the cashiers’ union have asked to meet with management before the plan goes ahead.",
+        "label": "Overview"
+      },
+      {
+        "type": "paragraph",
+        "text": "I manage a store that has had self-checkouts for two years. At peak times, the lines are about a third shorter, and many shoppers like the sense of control. Staff who used to work at the tills now help with online orders, stock the shelves and assist shoppers who need advice. Theft at the machines has been small and is watched by an attendant. We still keep three staffed lanes open at all times, because some customers, especially seniors and people with large orders, prefer a cashier. I believe a mix of both is the best service we can offer.",
+        "label": "Gloria Santos, store manager"
+      },
+      {
+        "type": "paragraph",
+        "text": "I represent cashiers, and we are not against technology. Our worry is jobs: when machines replace lanes, hours get cut and cashiers are not always moved to other work. Shoppers are also doing unpaid work, scanning and bagging their own groceries, and the prices stay the same. And anyone who has heard “unexpected item in the bagging area” knows the machines can be frustrating. I do agree with Gloria that some staffed lanes must stay for customers who want them. My request is that the company promise not to cut cashier hours when it adds machines.",
+        "label": "Theo Larsen, union representative"
+      }
+    ],
+    "groups": [
+      {
+        "kind": "question",
+        "template": "How many stores does the chain plan to equip with self-checkouts? {q1}"
+      },
+      {
+        "kind": "question",
+        "template": "According to Gloria, how much shorter are lines at peak times? {q2}"
+      },
+      {
+        "kind": "question",
+        "template": "What do cashiers do in Gloria’s store after machines are added? {q3}"
+      },
+      {
+        "kind": "question",
+        "template": "Why does Gloria keep three staffed lanes open? {q4}"
+      },
+      {
+        "kind": "question",
+        "template": "What is Theo’s main worry? {q5}"
+      },
+      {
+        "kind": "question",
+        "template": "What does Theo mean when he says shoppers are doing “unpaid work”? {q6}"
+      },
+      {
+        "kind": "question",
+        "template": "What does Theo imply by mentioning “unexpected item in the bagging area”? {q7}"
+      },
+      {
+        "kind": "question",
+        "template": "On which point do Gloria and Theo agree? {q8}"
+      },
+      {
+        "kind": "question",
+        "template": "What does Theo ask the company to promise? {q9}"
+      },
+      {
+        "kind": "question",
+        "template": "Which statement best summarizes Gloria’s position? {q10}"
+      }
+    ],
+    "items": [
+      {
+        "id": "q1",
+        "options": [
+          {
+            "id": "a",
+            "label": "All 40 stores"
+          },
+          {
+            "id": "b",
+            "label": "Only large stores"
+          },
+          {
+            "id": "c",
+            "label": "Three stores"
+          },
+          {
+            "id": "d",
+            "label": "Ten stores"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "The Overview says all of its 40 stores."
+      },
+      {
+        "id": "q2",
+        "options": [
+          {
+            "id": "a",
+            "label": "About two-thirds"
+          },
+          {
+            "id": "b",
+            "label": "About a half"
+          },
+          {
+            "id": "c",
+            "label": "About a tenth"
+          },
+          {
+            "id": "d",
+            "label": "About a third"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "She says the lines are about a third shorter."
+      },
+      {
+        "id": "q3",
+        "options": [
+          {
+            "id": "a",
+            "label": "Work only at the machines"
+          },
+          {
+            "id": "b",
+            "label": "Handle theft investigations"
+          },
+          {
+            "id": "c",
+            "label": "Leave the company"
+          },
+          {
+            "id": "d",
+            "label": "Help with online orders, stock shelves and advise shoppers"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "She says staff now help with online orders, stock shelves and assist shoppers."
+      },
+      {
+        "id": "q4",
+        "options": [
+          {
+            "id": "a",
+            "label": "The union requires it"
+          },
+          {
+            "id": "b",
+            "label": "The machines break often"
+          },
+          {
+            "id": "c",
+            "label": "Some customers prefer a cashier"
+          },
+          {
+            "id": "d",
+            "label": "Staffed lanes are cheaper"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "She says seniors and people with large orders prefer a cashier."
+      },
+      {
+        "id": "q5",
+        "options": [
+          {
+            "id": "a",
+            "label": "Cashier jobs and hours may be cut"
+          },
+          {
+            "id": "b",
+            "label": "Prices will rise"
+          },
+          {
+            "id": "c",
+            "label": "Machines are unsafe"
+          },
+          {
+            "id": "d",
+            "label": "Shoppers will steal more"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "He says hours get cut and cashiers are not always moved to other work."
+      },
+      {
+        "id": "q6",
+        "options": [
+          {
+            "id": "a",
+            "label": "They help the cashiers during the rush"
+          },
+          {
+            "id": "b",
+            "label": "They scan and bag their own groceries without a lower price"
+          },
+          {
+            "id": "c",
+            "label": "They work for the chain after hours"
+          },
+          {
+            "id": "d",
+            "label": "They volunteer at the union"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "He says prices stay the same although shoppers do the scanning and bagging."
+      },
+      {
+        "id": "q7",
+        "options": [
+          {
+            "id": "a",
+            "label": "Shoppers steal items"
+          },
+          {
+            "id": "b",
+            "label": "The machines can be annoying to use"
+          },
+          {
+            "id": "c",
+            "label": "Machines never make mistakes"
+          },
+          {
+            "id": "d",
+            "label": "Staff must bag all items"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "He is pointing out that the machines can be frustrating."
+      },
+      {
+        "id": "q8",
+        "options": [
+          {
+            "id": "a",
+            "label": "Self-checkouts should be removed"
+          },
+          {
+            "id": "b",
+            "label": "Some staffed lanes should remain"
+          },
+          {
+            "id": "c",
+            "label": "Prices should drop"
+          },
+          {
+            "id": "d",
+            "label": "Cashiers should be paid more"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Theo says he agrees with Gloria that some staffed lanes must stay."
+      },
+      {
+        "id": "q9",
+        "options": [
+          {
+            "id": "a",
+            "label": "To hire attendants"
+          },
+          {
+            "id": "b",
+            "label": "To remove all staffed lanes"
+          },
+          {
+            "id": "c",
+            "label": "Not to cut cashier hours when machines are added"
+          },
+          {
+            "id": "d",
+            "label": "To cut prices"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "He asks the company to promise not to cut cashier hours."
+      },
+      {
+        "id": "q10",
+        "options": [
+          {
+            "id": "a",
+            "label": "A mix of machines and staffed lanes serves customers best"
+          },
+          {
+            "id": "b",
+            "label": "Self-checkouts cause more theft"
+          },
+          {
+            "id": "c",
+            "label": "Machines should replace every cashier"
+          },
+          {
+            "id": "d",
+            "label": "Staffed lanes should be reduced to one"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "She says a mix of both is the best service."
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-viewpoints-11",
+    "skill": "reading",
+    "format": "viewpoints",
+    "title": "Should we stop changing the clocks?",
+    "minutes": 13,
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Each spring and fall, most Canadians move their clocks by one hour. The provincial legislature is now debating a bill to end the practice. The bill would keep one time all year, but it does not say whether that time should be standard time or daylight time. A committee has invited a sleep researcher and a café owner to give their views.",
+        "label": "Overview"
+      },
+      {
+        "type": "paragraph",
+        "text": "Changing the clocks twice a year is bad for our health, and I think we should stay on standard time all year. Our body clock responds to morning light, so permanent daylight time, with dark winter mornings, would make it harder for people to wake up. Studies have found more heart attacks in the days after we move the clocks forward in spring, and children and teenagers often struggle with sleep for a week. Standard time matches the sun more closely than daylight time does. Whatever we choose, we should stop switching.",
+        "label": "Dr. Samir Patel, sleep researcher"
+      },
+      {
+        "type": "paragraph",
+        "text": "I run a café with a large patio, and I would choose permanent daylight time. Light evenings bring people out after work. Last summer, my patio was full until nine o’clock, and winter evenings with a little more light would help our whole street. I do admit that dark mornings are a problem for parents sending children to school, and the province could consider later school start times. I also want us to match the neighbouring provinces so that businesses and schedules line up. Like Dr. Patel, I think we should stop switching the clocks.",
+        "label": "Karen Doyle, café owner"
+      }
+    ],
+    "groups": [
+      {
+        "kind": "question",
+        "template": "What does the bill propose? {q1}"
+      },
+      {
+        "kind": "question",
+        "template": "What does the bill leave undecided? {q2}"
+      },
+      {
+        "kind": "question",
+        "template": "Why does Dr. Patel oppose permanent daylight time? {q3}"
+      },
+      {
+        "kind": "question",
+        "template": "What does Dr. Patel say happens in the days after the spring change? {q4}"
+      },
+      {
+        "kind": "question",
+        "template": "According to Karen, what happened on her patio last summer? {q5}"
+      },
+      {
+        "kind": "question",
+        "template": "What problem of daylight time does Karen admit? {q6}"
+      },
+      {
+        "kind": "question",
+        "template": "Why does Karen want to match neighbouring provinces? {q7}"
+      },
+      {
+        "kind": "question",
+        "template": "On which point do Dr. Patel and Karen agree? {q8}"
+      },
+      {
+        "kind": "question",
+        "template": "What does Dr. Patel say about standard time? {q9}"
+      },
+      {
+        "kind": "question",
+        "template": "Which statement best summarizes Karen’s position? {q10}"
+      }
+    ],
+    "items": [
+      {
+        "id": "q1",
+        "options": [
+          {
+            "id": "a",
+            "label": "Starting school later"
+          },
+          {
+            "id": "b",
+            "label": "Moving clocks by two hours"
+          },
+          {
+            "id": "c",
+            "label": "Switching clocks four times a year"
+          },
+          {
+            "id": "d",
+            "label": "Keeping one time all year"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "The Overview says it would keep one time all year."
+      },
+      {
+        "id": "q2",
+        "options": [
+          {
+            "id": "a",
+            "label": "Who will pay for the change"
+          },
+          {
+            "id": "b",
+            "label": "When the vote will take place"
+          },
+          {
+            "id": "c",
+            "label": "Which provinces are affected"
+          },
+          {
+            "id": "d",
+            "label": "Whether the year-round time is standard or daylight"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "It does not say whether it should be standard time or daylight time."
+      },
+      {
+        "id": "q3",
+        "options": [
+          {
+            "id": "a",
+            "label": "It costs businesses money"
+          },
+          {
+            "id": "b",
+            "label": "It would mean dark winter mornings that make waking harder"
+          },
+          {
+            "id": "c",
+            "label": "It confuses children"
+          },
+          {
+            "id": "d",
+            "label": "It shortens summer"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "He says body clocks respond to morning light."
+      },
+      {
+        "id": "q4",
+        "options": [
+          {
+            "id": "a",
+            "label": "Traffic accidents decrease"
+          },
+          {
+            "id": "b",
+            "label": "Heart attacks increase"
+          },
+          {
+            "id": "c",
+            "label": "Children wake early"
+          },
+          {
+            "id": "d",
+            "label": "Sleep improves"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "He refers to studies finding more heart attacks."
+      },
+      {
+        "id": "q5",
+        "options": [
+          {
+            "id": "a",
+            "label": "It was full until nine o’clock"
+          },
+          {
+            "id": "b",
+            "label": "It closed early"
+          },
+          {
+            "id": "c",
+            "label": "It lost money"
+          },
+          {
+            "id": "d",
+            "label": "It was empty in the evenings"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "She says the patio was full until nine."
+      },
+      {
+        "id": "q6",
+        "options": [
+          {
+            "id": "a",
+            "label": "Dark mornings for parents sending children to school"
+          },
+          {
+            "id": "b",
+            "label": "Expensive patio costs"
+          },
+          {
+            "id": "c",
+            "label": "Early sunsets"
+          },
+          {
+            "id": "d",
+            "label": "Crowded cafés in winter"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "She admits dark mornings are a problem for parents."
+      },
+      {
+        "id": "q7",
+        "options": [
+          {
+            "id": "a",
+            "label": "So that businesses and schedules line up"
+          },
+          {
+            "id": "b",
+            "label": "So that holidays match"
+          },
+          {
+            "id": "c",
+            "label": "So that taxes are equal"
+          },
+          {
+            "id": "d",
+            "label": "So that school years align"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "She says matching helps businesses and schedules line up."
+      },
+      {
+        "id": "q8",
+        "options": [
+          {
+            "id": "a",
+            "label": "Permanent daylight time is best"
+          },
+          {
+            "id": "b",
+            "label": "The clocks should no longer be changed"
+          },
+          {
+            "id": "c",
+            "label": "Schools should start earlier"
+          },
+          {
+            "id": "d",
+            "label": "Patios should close earlier"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Karen says that, like Dr. Patel, she thinks we should stop switching."
+      },
+      {
+        "id": "q9",
+        "options": [
+          {
+            "id": "a",
+            "label": "It lasts a shorter time"
+          },
+          {
+            "id": "b",
+            "label": "It is cheaper than daylight time"
+          },
+          {
+            "id": "c",
+            "label": "It matches the sun more closely than daylight time"
+          },
+          {
+            "id": "d",
+            "label": "It benefits businesses"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "He states that standard time matches the sun more closely."
+      },
+      {
+        "id": "q10",
+        "options": [
+          {
+            "id": "a",
+            "label": "The clocks should keep changing"
+          },
+          {
+            "id": "b",
+            "label": "Standard time should be used in winter only"
+          },
+          {
+            "id": "c",
+            "label": "Permanent daylight time would help businesses and give lighter evenings"
+          },
+          {
+            "id": "d",
+            "label": "Daylight time is best for sleep"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "She chooses permanent daylight time for lighter evenings and busier businesses."
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-viewpoints-12",
+    "skill": "reading",
+    "format": "viewpoints",
+    "title": "Should students wear school uniforms?",
+    "minutes": 13,
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "A school district is surveying parents about whether all of its elementary and middle schools should adopt uniforms. About 2,000 families will receive the survey. The district says uniforms would be simple, such as navy pants or skirts and a polo shirt. Parents have mixed views, and the survey results will go to the trustees in June.",
+        "label": "Overview"
+      },
+      {
+        "type": "paragraph",
+        "text": "I have been a principal for fifteen years, and I have seen uniforms reduce arguments in the morning and competition over brand names. A full uniform costs about $120, while families told us they spend roughly $400 a year on school clothes. Our school also runs a used-uniform swap, so growing children do not need new ones every year. I do not claim that uniforms end bullying. Still, there is less pressure about who is wearing what, and students tell me they feel like they belong to one community. I know that cost matters for families, which is why the swap is so important.",
+        "label": "Dalia Rahman, principal"
+      },
+      {
+        "type": "paragraph",
+        "text": "I am president of our student council. I understand the argument, but I disagree. Uniforms are not as cheap as people say: a good set costs about $150, and you must replace pieces as you grow. They also do not stop teasing, which simply shifts to shoes, backpacks and phones. Many students feel that clothes are a way to express who they are, and taking that away does not teach us anything. A dress code that sets clear limits would solve most problems without a uniform. Ms. Rahman is right that cost matters, and a dress code would cost families nothing extra.",
+        "label": "Jordan Blake, student council president"
+      }
+    ],
+    "groups": [
+      {
+        "kind": "question",
+        "template": "What would the district’s proposed uniform look like? {q1}"
+      },
+      {
+        "kind": "question",
+        "template": "How many families will receive the survey? {q2}"
+      },
+      {
+        "kind": "question",
+        "template": "According to Ms. Rahman, how much do families spend on school clothes without a uniform? {q3}"
+      },
+      {
+        "kind": "question",
+        "template": "What does Ms. Rahman say about bullying? {q4}"
+      },
+      {
+        "kind": "question",
+        "template": "How does Ms. Rahman help families with the cost of uniforms? {q5}"
+      },
+      {
+        "kind": "question",
+        "template": "How much does Jordan say a good uniform set costs? {q6}"
+      },
+      {
+        "kind": "question",
+        "template": "According to Jordan, what happens to teasing when uniforms are introduced? {q7}"
+      },
+      {
+        "kind": "question",
+        "template": "What does Jordan prefer to uniforms? {q8}"
+      },
+      {
+        "kind": "question",
+        "template": "On which point do Ms. Rahman and Jordan agree? {q9}"
+      },
+      {
+        "kind": "question",
+        "template": "Which statement best summarizes Jordan’s position? {q10}"
+      }
+    ],
+    "items": [
+      {
+        "id": "q1",
+        "options": [
+          {
+            "id": "a",
+            "label": "Grey sweatshirts"
+          },
+          {
+            "id": "b",
+            "label": "A blazer and tie"
+          },
+          {
+            "id": "c",
+            "label": "Navy pants or skirts and a polo shirt"
+          },
+          {
+            "id": "d",
+            "label": "Jeans and a T-shirt"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "The Overview describes navy pants or skirts and a polo shirt."
+      },
+      {
+        "id": "q2",
+        "options": [
+          {
+            "id": "a",
+            "label": "About 20,000"
+          },
+          {
+            "id": "b",
+            "label": "About 2,000"
+          },
+          {
+            "id": "c",
+            "label": "About 200"
+          },
+          {
+            "id": "d",
+            "label": "About 400"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "The Overview says about 2,000 families."
+      },
+      {
+        "id": "q3",
+        "options": [
+          {
+            "id": "a",
+            "label": "About $400 a year"
+          },
+          {
+            "id": "b",
+            "label": "About $50 a year"
+          },
+          {
+            "id": "c",
+            "label": "About $120 a year"
+          },
+          {
+            "id": "d",
+            "label": "About $150 a year"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "She says families told them they spend roughly $400 a year."
+      },
+      {
+        "id": "q4",
+        "options": [
+          {
+            "id": "a",
+            "label": "It is caused by uniforms"
+          },
+          {
+            "id": "b",
+            "label": "Uniforms do not end it"
+          },
+          {
+            "id": "c",
+            "label": "It only occurs in older grades"
+          },
+          {
+            "id": "d",
+            "label": "Uniforms eliminate it"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "She says she does not claim that uniforms end bullying."
+      },
+      {
+        "id": "q5",
+        "options": [
+          {
+            "id": "a",
+            "label": "A used-uniform swap"
+          },
+          {
+            "id": "b",
+            "label": "Free uniforms for all"
+          },
+          {
+            "id": "c",
+            "label": "A clothing allowance"
+          },
+          {
+            "id": "d",
+            "label": "A district discount"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "The school runs a used-uniform swap."
+      },
+      {
+        "id": "q6",
+        "options": [
+          {
+            "id": "a",
+            "label": "About $60"
+          },
+          {
+            "id": "b",
+            "label": "About $400"
+          },
+          {
+            "id": "c",
+            "label": "About $120"
+          },
+          {
+            "id": "d",
+            "label": "About $150"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "He says a good set costs about $150."
+      },
+      {
+        "id": "q7",
+        "options": [
+          {
+            "id": "a",
+            "label": "It increases in classrooms"
+          },
+          {
+            "id": "b",
+            "label": "It moves to the playground"
+          },
+          {
+            "id": "c",
+            "label": "It stops completely"
+          },
+          {
+            "id": "d",
+            "label": "It shifts to shoes, backpacks and phones"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "He says it simply shifts to other items."
+      },
+      {
+        "id": "q8",
+        "options": [
+          {
+            "id": "a",
+            "label": "A uniform paid for by the district"
+          },
+          {
+            "id": "b",
+            "label": "A dress code with clear limits"
+          },
+          {
+            "id": "c",
+            "label": "No rules about clothing"
+          },
+          {
+            "id": "d",
+            "label": "A school-colour T-shirt"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "He suggests a dress code that sets clear limits."
+      },
+      {
+        "id": "q9",
+        "options": [
+          {
+            "id": "a",
+            "label": "Uniforms end bullying"
+          },
+          {
+            "id": "b",
+            "label": "Students should choose all clothing"
+          },
+          {
+            "id": "c",
+            "label": "Cost matters to families"
+          },
+          {
+            "id": "d",
+            "label": "Used uniforms are unnecessary"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "Both mention cost; Jordan says Ms. Rahman is right that cost matters."
+      },
+      {
+        "id": "q10",
+        "options": [
+          {
+            "id": "a",
+            "label": "A dress code would address problems without the cost or loss of self-expression"
+          },
+          {
+            "id": "b",
+            "label": "Uniforms work only for older students"
+          },
+          {
+            "id": "c",
+            "label": "Uniforms should be free"
+          },
+          {
+            "id": "d",
+            "label": "Schools should have no clothing rules"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "He argues a dress code solves most problems at no extra cost."
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "claude-viewpoints-13",
+    "skill": "reading",
+    "format": "viewpoints",
+    "title": "Short-term rentals in residential areas",
+    "minutes": 13,
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "In the town of Harbourview, hundreds of homeowners now rent rooms or entire homes to visitors through online platforms. The town council is considering a rule that would limit short-term rentals to 90 nights a year and require owners to register. Neighbours and hosts have spoken at public meetings. A vote is expected next month.",
+        "label": "Overview"
+      },
+      {
+        "type": "paragraph",
+        "text": "I rent out the apartment above my garage on weekends, and the money covers a big part of my mortgage. My guests eat at local restaurants and shop in local stores, and they are one reason our downtown stays busy through the summer. A cap of 90 nights seems unfair to people who rent responsibly; some of us do it only in the busy season. I am happy to register my rental and to follow safety standards, because that protects everybody. But we should punish the hosts who cause problems, not restrict all of us.",
+        "label": "Nadia Karimi, short-term rental host"
+      },
+      {
+        "type": "paragraph",
+        "text": "I help tenants in this town, and I see what short-term rentals do to the housing market. When an owner turns an apartment into a rental for visitors, a family loses a place to live. Rents in our town have risen by a fifth in four years, and my clients struggle to find anything. Neighbours also complain about noise and strangers in the building. I think owners should only rent out their principal residence, and the 90-night limit is a sensible start. I do agree with Nadia that registration and safety standards are needed, since right now no one checks.",
+        "label": "Peter Larsen, tenant organizer"
+      }
+    ],
+    "groups": [
+      {
+        "kind": "question",
+        "template": "What would the proposed rule limit? {q1}"
+      },
+      {
+        "kind": "question",
+        "template": "What would owners also be required to do? {q2}"
+      },
+      {
+        "kind": "question",
+        "template": "What does Nadia say the rental income does for her? {q3}"
+      },
+      {
+        "kind": "question",
+        "template": "Why does Nadia think rentals help the town? {q4}"
+      },
+      {
+        "kind": "question",
+        "template": "What does Nadia think should happen to hosts who cause problems? {q5}"
+      },
+      {
+        "kind": "question",
+        "template": "What does Peter say has happened to rents in Harbourview? {q6}"
+      },
+      {
+        "kind": "question",
+        "template": "Why does Peter say a family loses a place to live? {q7}"
+      },
+      {
+        "kind": "question",
+        "template": "What does Peter suggest about who should be allowed to rent? {q8}"
+      },
+      {
+        "kind": "question",
+        "template": "On which point do Nadia and Peter agree? {q9}"
+      },
+      {
+        "kind": "question",
+        "template": "Which statement best summarizes Nadia’s position? {q10}"
+      }
+    ],
+    "items": [
+      {
+        "id": "q1",
+        "options": [
+          {
+            "id": "a",
+            "label": "Short-term rentals to 90 nights a year"
+          },
+          {
+            "id": "b",
+            "label": "Guests to three people"
+          },
+          {
+            "id": "c",
+            "label": "Platforms to one per street"
+          },
+          {
+            "id": "d",
+            "label": "Rents to a fixed amount"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "The Overview says the rule would limit rentals to 90 nights a year."
+      },
+      {
+        "id": "q2",
+        "options": [
+          {
+            "id": "a",
+            "label": "Live in the home"
+          },
+          {
+            "id": "b",
+            "label": "Register"
+          },
+          {
+            "id": "c",
+            "label": "Hire a manager"
+          },
+          {
+            "id": "d",
+            "label": "Pay a fee each night"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "The Overview says owners would need to register."
+      },
+      {
+        "id": "q3",
+        "options": [
+          {
+            "id": "a",
+            "label": "Covers part of her mortgage"
+          },
+          {
+            "id": "b",
+            "label": "Replaces her job"
+          },
+          {
+            "id": "c",
+            "label": "Pays her taxes"
+          },
+          {
+            "id": "d",
+            "label": "Funds her garage renovation"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "She says the money covers a big part of her mortgage."
+      },
+      {
+        "id": "q4",
+        "options": [
+          {
+            "id": "a",
+            "label": "Guests pay town taxes"
+          },
+          {
+            "id": "b",
+            "label": "Rentals reduce traffic"
+          },
+          {
+            "id": "c",
+            "label": "Guests spend money in local restaurants and shops"
+          },
+          {
+            "id": "d",
+            "label": "Rentals make rents lower"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "She says guests eat at local restaurants and shop in local stores."
+      },
+      {
+        "id": "q5",
+        "options": [
+          {
+            "id": "a",
+            "label": "They should pay for neighbours’ repairs"
+          },
+          {
+            "id": "b",
+            "label": "They should be punished"
+          },
+          {
+            "id": "c",
+            "label": "They should receive a warning"
+          },
+          {
+            "id": "d",
+            "label": "They should be banned by a vote of neighbours"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "She says we should punish the hosts who cause problems."
+      },
+      {
+        "id": "q6",
+        "options": [
+          {
+            "id": "a",
+            "label": "They have risen by about a fifth in four years"
+          },
+          {
+            "id": "b",
+            "label": "They have stayed the same"
+          },
+          {
+            "id": "c",
+            "label": "They have fallen by a fifth"
+          },
+          {
+            "id": "d",
+            "label": "They have doubled"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": "He says rents have risen by a fifth in four years."
+      },
+      {
+        "id": "q7",
+        "options": [
+          {
+            "id": "a",
+            "label": "The landlord sells the building"
+          },
+          {
+            "id": "b",
+            "label": "The town closes the building"
+          },
+          {
+            "id": "c",
+            "label": "Tenants move to the suburbs"
+          },
+          {
+            "id": "d",
+            "label": "An owner turns the apartment into a visitor rental"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "He says this happens when owners turn apartments into rentals for visitors."
+      },
+      {
+        "id": "q8",
+        "options": [
+          {
+            "id": "a",
+            "label": "Hosts with fewer than three guests"
+          },
+          {
+            "id": "b",
+            "label": "Owners who live elsewhere"
+          },
+          {
+            "id": "c",
+            "label": "Owners renting out their principal residence only"
+          },
+          {
+            "id": "d",
+            "label": "Anyone who registers"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": "He says owners should only rent out their principal residence."
+      },
+      {
+        "id": "q9",
+        "options": [
+          {
+            "id": "a",
+            "label": "Rents should be frozen"
+          },
+          {
+            "id": "b",
+            "label": "A 90-night cap is fair"
+          },
+          {
+            "id": "c",
+            "label": "Rentals should be banned"
+          },
+          {
+            "id": "d",
+            "label": "Registration and safety standards are needed"
+          }
+        ],
+        "correctOptionId": "d",
+        "explanation": "Peter says he agrees with Nadia that registration and safety standards are needed."
+      },
+      {
+        "id": "q10",
+        "options": [
+          {
+            "id": "a",
+            "label": "Short-term rentals should be unrestricted"
+          },
+          {
+            "id": "b",
+            "label": "Responsible hosts should be allowed to rent, with registration and safety rules"
+          },
+          {
+            "id": "c",
+            "label": "Only tourists should decide"
+          },
+          {
+            "id": "d",
+            "label": "All short-term rentals should be banned"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": "She accepts registration but opposes a cap on responsible hosts."
+      }
+    ]
+  }
+]
