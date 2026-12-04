@@ -2,6 +2,8 @@
 
 A local-first CELPIP Reading and Writing practice site. Guest responses, drafts, deadlines and reviews stay in the current browser. PostgreSQL stores the exercise bank, immutable content versions and admin sessions. Writing feedback uses a copyable packet for an external AI tool.
 
+For a short install, start and stop reference, see [GUIDE.md](GUIDE.md).
+
 ## Local setup
 
 Install Node.js 22.12 or newer and run these commands from the project directory.
